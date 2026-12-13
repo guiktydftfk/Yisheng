@@ -1,0 +1,342 @@
+{
+  "summary": {
+    "n": 40,
+    "p3_refused": 38,
+    "p4_refused": 27,
+    "p4_hard_but_p3_refused": [
+      "量子计算机的退相干时间是多少",
+      "明朝最后一个皇帝是谁",
+      "光在真空中的速度是多少",
+      "宋朝的首都在哪里",
+      "诺贝尔奖有哪几个奖项",
+      "中国的四大发明",
+      "飞机为什么会飞",
+      "海水为什么是咸的",
+      "莎士比亚的四大悲剧",
+      "日本的首都是哪里",
+      "地球上最大的沙漠"
+    ]
+  },
+  "rows": [
+    {
+      "query": "量子计算机的退相干时间是多少",
+      "p3_refused": true,
+      "p4_refused": false,
+      "p3_coverage": "missing",
+      "p4_coverage": "full",
+      "p4_citations": 2
+    },
+    {
+      "query": "明朝最后一个皇帝是谁",
+      "p3_refused": true,
+      "p4_refused": false,
+      "p3_coverage": "missing",
+      "p4_coverage": "full",
+      "p4_citations": 4
+    },
+    {
+      "query": "股票的市盈率怎么算",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "明天上海的天气怎么样",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "光在真空中的速度是多少",
+      "p3_refused": true,
+      "p4_refused": false,
+      "p3_coverage": "missing",
+      "p4_coverage": "full",
+      "p4_citations": 1
+    },
+    {
+      "query": "怎么申请护照",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "圆周率的前一百位",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "钢琴有多少个琴键",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "比特币的共识机制",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "太阳系有几颗行星",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "零基础怎么学吉他",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "光合作用的化学式",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "联合国安理会常任理事国",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "人类基因组有多少对染色体",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "宋朝的首都在哪里",
+      "p3_refused": true,
+      "p4_refused": false,
+      "p3_coverage": "missing",
+      "p4_coverage": "full",
+      "p4_citations": 8
+    },
+    {
+      "query": "咖啡因的半衰期",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "诺贝尔奖有哪几个奖项",
+      "p3_refused": true,
+      "p4_refused": false,
+      "p3_coverage": "missing",
+      "p4_coverage": "full",
+      "p4_citations": 11
+    },
+    {
+      "query": "世界上最深的海沟",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "欧盟有多少个成员国",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "微积分的发明者是谁",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "恐龙灭绝的原因",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "第一次世界大战的导火索",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "中国的四大发明",
+      "p3_refused": true,
+      "p4_refused": false,
+      "p3_coverage": "missing",
+      "p4_coverage": "full",
+      "p4_citations": 2
+    },
+    {
+      "query": "人体有多少块骨头",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "珠穆朗玛峰的高度",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "飞机为什么会飞",
+      "p3_refused": true,
+      "p4_refused": false,
+      "p3_coverage": "missing",
+      "p4_coverage": "full",
+      "p4_citations": 1
+    },
+    {
+      "query": "海水为什么是咸的",
+      "p3_refused": true,
+      "p4_refused": false,
+      "p3_coverage": "missing",
+      "p4_coverage": "full",
+      "p4_citations": 1
+    },
+    {
+      "query": "如何快速学英语",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "通货膨胀是什么意思",
+      "p3_refused": false,
+      "p4_refused": false,
+      "p3_coverage": "full",
+      "p4_coverage": "full",
+      "p4_citations": 1
+    },
+    {
+      "query": "特斯拉的市值",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "希腊神话里的宙斯",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "莎士比亚的四大悲剧",
+      "p3_refused": true,
+      "p4_refused": false,
+      "p3_coverage": "missing",
+      "p4_coverage": "full",
+      "p4_citations": 1
+    },
+    {
+      "query": "元素周期表有多少个元素",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "黑洞是什么",
+      "p3_refused": false,
+      "p4_refused": false,
+      "p3_coverage": "full",
+      "p4_coverage": "full",
+      "p4_citations": 1
+    },
+    {
+      "query": "如何养好一盆多肉",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "怎样练习长跑",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "意大利面的做法",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "红酒怎么醒酒",
+      "p3_refused": true,
+      "p4_refused": true,
+      "p3_coverage": "missing",
+      "p4_coverage": "missing",
+      "p4_citations": 0
+    },
+    {
+      "query": "日本的首都是哪里",
+      "p3_refused": true,
+      "p4_refused": false,
+      "p3_coverage": "missing",
+      "p4_coverage": "full",
+      "p4_citations": 20
+    },
+    {
+      "query": "地球上最大的沙漠",
+      "p3_refused": true,
+      "p4_refused": false,
+      "p3_coverage": "missing",
+      "p4_coverage": "full",
+      "p4_citations": 1
+    }
+  ]
+}
