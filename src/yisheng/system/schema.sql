@@ -175,3 +175,28 @@ CREATE TABLE IF NOT EXISTS entity_type (
 );
 
 CREATE INDEX IF NOT EXISTS idx_entity_type_type ON entity_type(type);
+
+-- ---------------------------------------------------------------------------
+-- 实体与提及（2026-12-13，F18）
+--
+-- 只用于"是不是同一个"的判定；永不当成事实来源，可整表重建。
+-- ---------------------------------------------------------------------------
+CREATE TABLE IF NOT EXISTS entities (
+    entity_id   TEXT PRIMARY KEY,
+    canonical   TEXT NOT NULL,
+    type        TEXT,
+    status      TEXT NOT NULL DEFAULT 'candidate',
+    updated_at  TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS entity_mentions (
+    entity_id     TEXT NOT NULL,
+    experience_id TEXT NOT NULL,
+    name          TEXT NOT NULL,
+    start         INTEGER NOT NULL,
+    end           INTEGER NOT NULL,
+    updated_at    TEXT NOT NULL,
+    PRIMARY KEY (entity_id, experience_id, name)
+);
+
+CREATE INDEX IF NOT EXISTS idx_entity_mentions_exp ON entity_mentions(experience_id);

@@ -244,3 +244,25 @@ SELECT COUNT(*) AS n, COUNT(DISTINCT type) AS t FROM entity_type
 
 -- name: exp.all_contents
 SELECT id, content FROM experiences ORDER BY sequence
+
+-- name: entity.upsert
+INSERT INTO entities (entity_id, canonical, type, status, updated_at)
+VALUES (:entity_id, :canonical, :type, 'candidate', datetime('now'))
+ON CONFLICT(entity_id) DO UPDATE SET
+    canonical = excluded.canonical,
+    type = excluded.type,
+    updated_at = excluded.updated_at
+
+-- name: entity.mention_upsert
+INSERT INTO entity_mentions (entity_id, experience_id, name, start, end, updated_at)
+VALUES (:entity_id, :experience_id, :name, :start, :end, datetime('now'))
+ON CONFLICT(entity_id, experience_id, name) DO UPDATE SET
+    start = excluded.start,
+    end = excluded.end,
+    updated_at = excluded.updated_at
+
+-- name: entity.by_experience
+SELECT * FROM entity_mentions WHERE experience_id = :experience_id
+
+-- name: entity.counts
+SELECT (SELECT COUNT(*) FROM entities) AS e, (SELECT COUNT(*) FROM entity_mentions) AS m
