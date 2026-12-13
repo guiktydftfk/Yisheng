@@ -1,0 +1,13 @@
+{
+  "docs": 17,
+  "pairs": 17,
+  "by_label": {
+    "different_object": 15,
+    "same_object": 2
+  },
+  "by_split": {
+    "dev": 12,
+    "blind": 5
+  },
+  "common_filtered": []
+}

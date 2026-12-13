@@ -1,0 +1,17 @@
+{"id": "real-02+real-05", "left": "real-02", "right": "real-05", "label": "different_object", "reason": "同类型 耳机 / 不同型号", "split": "blind"}
+{"id": "real-02+real-08", "left": "real-02", "right": "real-08", "label": "different_object", "reason": "同类型 耳机 / 不同型号", "split": "dev"}
+{"id": "real-02+real-09", "left": "real-02", "right": "real-09", "label": "different_object", "reason": "同类型 耳机 / 不同型号", "split": "dev"}
+{"id": "real-02+real-14", "left": "real-02", "right": "real-14", "label": "different_object", "reason": "同类型 耳机 / 不同型号", "split": "dev"}
+{"id": "real-04+real-07", "left": "real-04", "right": "real-07", "label": "different_object", "reason": "同类型 显卡 / 不同型号", "split": "blind"}
+{"id": "real-04+real-09", "left": "real-04", "right": "real-09", "label": "same_object", "reason": "共享型号 AIDA64", "split": "dev"}
+{"id": "real-04+real-10", "left": "real-04", "right": "real-10", "label": "different_object", "reason": "同类型 笔记本 / 不同型号", "split": "dev"}
+{"id": "real-04+real-14", "left": "real-04", "right": "real-14", "label": "different_object", "reason": "同类型 笔记本 / 不同型号", "split": "dev"}
+{"id": "real-05+real-08", "left": "real-05", "right": "real-08", "label": "different_object", "reason": "同类型 耳机 / 不同型号", "split": "dev"}
+{"id": "real-05+real-09", "left": "real-05", "right": "real-09", "label": "different_object", "reason": "同类型 耳机 / 不同型号", "split": "dev"}
+{"id": "real-05+real-14", "left": "real-05", "right": "real-14", "label": "same_object", "reason": "共享型号 Buds2", "split": "dev"}
+{"id": "real-08+real-09", "left": "real-08", "right": "real-09", "label": "different_object", "reason": "同类型 耳机 / 不同型号", "split": "blind"}
+{"id": "real-08+real-14", "left": "real-08", "right": "real-14", "label": "different_object", "reason": "同类型 手机 / 不同型号", "split": "blind"}
+{"id": "real-09+real-10", "left": "real-09", "right": "real-10", "label": "different_object", "reason": "同类型 笔记本 / 不同型号", "split": "dev"}
+{"id": "real-09+real-14", "left": "real-09", "right": "real-14", "label": "different_object", "reason": "同类型 笔记本 / 不同型号", "split": "dev"}
+{"id": "real-09+real-17", "left": "real-09", "right": "real-17", "label": "different_object", "reason": "同类型 机身 / 不同型号", "split": "dev"}
+{"id": "real-10+real-14", "left": "real-10", "right": "real-14", "label": "different_object", "reason": "同类型 笔记本 / 不同型号", "split": "blind"}

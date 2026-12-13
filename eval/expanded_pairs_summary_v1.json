@@ -2,8 +2,8 @@
   "docs": 27,
   "pairs": 58,
   "by_label": {
-    "same_object": 17,
-    "same_event": 26,
+    "same_object": 15,
+    "same_event": 28,
     "different_object": 15
   },
   "by_split": {

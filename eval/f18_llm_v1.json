@@ -1,0 +1,740 @@
+{
+  "summary": {
+    "entities": 57,
+    "mentions": 58,
+    "n": 58,
+    "accuracy": 0.207,
+    "by_label": {
+      "same_object": {
+        "n": 17,
+        "correct": 1,
+        "relations": {
+          "unknown": 14,
+          "same_object_candidate": 1,
+          "different_object": 2
+        },
+        "accuracy": 0.059
+      },
+      "same_event": {
+        "n": 26,
+        "correct": 0,
+        "relations": {
+          "unknown": 26
+        },
+        "accuracy": 0.0
+      },
+      "different_object": {
+        "n": 15,
+        "correct": 11,
+        "relations": {
+          "unconfirmable": 4,
+          "different_object": 11
+        },
+        "accuracy": 0.733
+      }
+    },
+    "by_split": {
+      "dev": 0.235,
+      "blind": 0.167
+    }
+  },
+  "rows": [
+    {
+      "id": "朱自清_匆匆+朱自清_背影",
+      "label": "same_object",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_匆匆+朱自清_荷塘月色",
+      "label": "same_object",
+      "split": "dev",
+      "relation": "same_object_candidate",
+      "confidence": "high",
+      "correct": true,
+      "evidence": [
+        "共享实体：朱自清"
+      ]
+    },
+    {
+      "id": "朱自清_匆匆+楊華_晨光集",
+      "label": "same_event",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_匆匆+鲁迅_故鄉",
+      "label": "same_event",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_匆匆+鲁迅_狂人日記",
+      "label": "same_event",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_匆匆+鲁迅_社戲",
+      "label": "same_event",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_匆匆+鲁迅_阿Q正傳",
+      "label": "same_event",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_背影+朱自清_荷塘月色",
+      "label": "same_object",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_背影+楊華_晨光集",
+      "label": "same_object",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_背影+郁达夫_北平的四季",
+      "label": "same_event",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_背影+鲁迅_故鄉",
+      "label": "same_event",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_背影+鲁迅_狂人日記",
+      "label": "same_event",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_背影+鲁迅_社戲",
+      "label": "same_object",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_背影+鲁迅_阿Q正傳",
+      "label": "same_event",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_背影+real-05",
+      "label": "same_event",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_荷塘月色+楊華_晨光集",
+      "label": "same_event",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_荷塘月色+胡適_少年中國之精神",
+      "label": "same_event",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_荷塘月色+鲁迅_故鄉",
+      "label": "same_event",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_荷塘月色+鲁迅_狂人日記",
+      "label": "same_event",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_荷塘月色+鲁迅_社戲",
+      "label": "same_event",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "朱自清_荷塘月色+鲁迅_阿Q正傳",
+      "label": "same_event",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "楊華_晨光集+鲁迅_故鄉",
+      "label": "same_object",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "楊華_晨光集+鲁迅_狂人日記",
+      "label": "same_object",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "楊華_晨光集+鲁迅_社戲",
+      "label": "same_object",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "楊華_晨光集+鲁迅_阿Q正傳",
+      "label": "same_object",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "郁达夫_北平的四季+鲁迅_故鄉",
+      "label": "same_event",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "郁达夫_北平的四季+鲁迅_狂人日記",
+      "label": "same_event",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "郁达夫_北平的四季+鲁迅_社戲",
+      "label": "same_event",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "郁达夫_北平的四季+鲁迅_阿Q正傳",
+      "label": "same_event",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "郁达夫_北平的四季+real-05",
+      "label": "same_event",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "郁达夫_北平的四季+real-08",
+      "label": "same_event",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "郁达夫_北平的四季+real-14",
+      "label": "same_event",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "鲁迅_故鄉+鲁迅_狂人日記",
+      "label": "same_object",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "鲁迅_故鄉+鲁迅_社戲",
+      "label": "same_object",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "鲁迅_故鄉+鲁迅_阿Q正傳",
+      "label": "same_object",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "鲁迅_故鄉+real-08",
+      "label": "same_event",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "鲁迅_故鄉+real-14",
+      "label": "same_event",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "鲁迅_狂人日記+鲁迅_社戲",
+      "label": "same_object",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "鲁迅_狂人日記+鲁迅_阿Q正傳",
+      "label": "same_object",
+      "split": "blind",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "鲁迅_社戲+鲁迅_阿Q正傳",
+      "label": "same_object",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "鲁迅_社戲+real-05",
+      "label": "same_event",
+      "split": "dev",
+      "relation": "unknown",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "real-02+real-05",
+      "label": "different_object",
+      "split": "blind",
+      "relation": "unconfirmable",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "同类型 耳机，缺少型号证据"
+      ]
+    },
+    {
+      "id": "real-02+real-08",
+      "label": "different_object",
+      "split": "dev",
+      "relation": "unconfirmable",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "同类型 耳机，缺少型号证据"
+      ]
+    },
+    {
+      "id": "real-02+real-09",
+      "label": "different_object",
+      "split": "dev",
+      "relation": "unconfirmable",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "同类型 耳机，缺少型号证据"
+      ]
+    },
+    {
+      "id": "real-02+real-14",
+      "label": "different_object",
+      "split": "dev",
+      "relation": "unconfirmable",
+      "confidence": "low",
+      "correct": false,
+      "evidence": [
+        "同类型 耳机，缺少型号证据"
+      ]
+    },
+    {
+      "id": "real-04+real-07",
+      "label": "different_object",
+      "split": "blind",
+      "relation": "different_object",
+      "confidence": "medium",
+      "correct": true,
+      "evidence": [
+        "同类型 显卡 但型号不同",
+        "数字不一致：1299, 16, 24, 250, 32"
+      ]
+    },
+    {
+      "id": "real-04+real-09",
+      "label": "same_object",
+      "split": "dev",
+      "relation": "different_object",
+      "confidence": "medium",
+      "correct": false,
+      "evidence": [
+        "同类型 笔记本 但型号不同",
+        "数字不一致：10, 1260, 1299, 13, 16"
+      ]
+    },
+    {
+      "id": "real-04+real-10",
+      "label": "different_object",
+      "split": "dev",
+      "relation": "different_object",
+      "confidence": "medium",
+      "correct": true,
+      "evidence": [
+        "同类型 笔记本 但型号不同",
+        "数字不一致：11, 1299, 16, 24, 25"
+      ]
+    },
+    {
+      "id": "real-04+real-14",
+      "label": "different_object",
+      "split": "dev",
+      "relation": "different_object",
+      "confidence": "medium",
+      "correct": true,
+      "evidence": [
+        "同类型 笔记本 但型号不同",
+        "数字不一致：100, 105, 119, 12, 1299"
+      ]
+    },
+    {
+      "id": "real-05+real-08",
+      "label": "different_object",
+      "split": "dev",
+      "relation": "different_object",
+      "confidence": "medium",
+      "correct": true,
+      "evidence": [
+        "同类型 耳机 但型号不同",
+        "数字不一致：116, 13, 14522, 20, 2025"
+      ]
+    },
+    {
+      "id": "real-05+real-09",
+      "label": "different_object",
+      "split": "dev",
+      "relation": "different_object",
+      "confidence": "medium",
+      "correct": true,
+      "evidence": [
+        "同类型 耳机 但型号不同",
+        "数字不一致：10, 1260, 13, 1650, 18"
+      ]
+    },
+    {
+      "id": "real-05+real-14",
+      "label": "same_object",
+      "split": "dev",
+      "relation": "different_object",
+      "confidence": "medium",
+      "correct": false,
+      "evidence": [
+        "同类型 耳机 但型号不同",
+        "数字不一致：100, 105, 119, 12, 149"
+      ]
+    },
+    {
+      "id": "real-08+real-09",
+      "label": "different_object",
+      "split": "blind",
+      "relation": "different_object",
+      "confidence": "medium",
+      "correct": true,
+      "evidence": [
+        "同类型 耳机 但型号不同",
+        "数字不一致：10, 116, 1260, 14522, 1650"
+      ]
+    },
+    {
+      "id": "real-08+real-14",
+      "label": "different_object",
+      "split": "blind",
+      "relation": "different_object",
+      "confidence": "medium",
+      "correct": true,
+      "evidence": [
+        "同类型 手机 但型号不同",
+        "数字不一致：100, 105, 116, 119, 12"
+      ]
+    },
+    {
+      "id": "real-09+real-10",
+      "label": "different_object",
+      "split": "dev",
+      "relation": "different_object",
+      "confidence": "medium",
+      "correct": true,
+      "evidence": [
+        "同类型 笔记本 但型号不同",
+        "数字不一致：10, 11, 1260, 13, 1650"
+      ]
+    },
+    {
+      "id": "real-09+real-14",
+      "label": "different_object",
+      "split": "dev",
+      "relation": "different_object",
+      "confidence": "medium",
+      "correct": true,
+      "evidence": [
+        "同类型 笔记本 但型号不同",
+        "数字不一致：10, 100, 105, 119, 12"
+      ]
+    },
+    {
+      "id": "real-09+real-17",
+      "label": "different_object",
+      "split": "dev",
+      "relation": "different_object",
+      "confidence": "medium",
+      "correct": true,
+      "evidence": [
+        "同类型 机身 但型号不同",
+        "数字不一致：10, 100, 105, 122, 1260"
+      ]
+    },
+    {
+      "id": "real-10+real-14",
+      "label": "different_object",
+      "split": "blind",
+      "relation": "different_object",
+      "confidence": "medium",
+      "correct": true,
+      "evidence": [
+        "同类型 笔记本 但型号不同",
+        "数字不一致：100, 105, 11, 119, 12"
+      ]
+    }
+  ],
+  "uncertain": [
+    {
+      "id": "b04",
+      "verdict": "different_object",
+      "evidence": [
+        "同类型 笔记本 但型号不同",
+        "数字不一致：10, 11, 1260, 13, 1650"
+      ]
+    },
+    {
+      "id": "b05",
+      "verdict": "unknown",
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "b07",
+      "verdict": "unknown",
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "b12",
+      "verdict": "unknown",
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    },
+    {
+      "id": "b25",
+      "verdict": "different_object",
+      "evidence": [
+        "同类型 手机 但型号不同",
+        "数字不一致：100, 105, 116, 119, 12"
+      ]
+    },
+    {
+      "id": "b26",
+      "verdict": "unknown",
+      "evidence": [
+        "无共同实体/类型/时间"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+[
+  {
+    "key": "朱自清_匆匆",
+    "ok": true,
+    "entities": [
+      "朱自清"
+    ],
+    "seconds": 39
+  },
+  {
+    "key": "朱自清_背影",
+    "ok": true,
+    "entities": [
+      "茶房",
+      "脚夫"
+    ],
+    "seconds": 38
+  },
+  {
+    "key": "朱自清_荷塘月色",
+    "ok": true,
+    "entities": [
+      "朱自清",
+      "荷塘",
+      "杨柳",
+      "妻",
+      "闰儿"
+    ],
+    "seconds": 32
+  },
+  {
+    "key": "楊華_晨光集",
+    "ok": false,
+    "error": "ModelOutputInvalidError"
+  },
+  {
+    "key": "胡適_少年中國之精神",
+    "ok": true,
+    "entities": [
+      "太炎先生",
+      "胡适",
+      "盛德坛"
+    ],
+    "seconds": 21
+  },
+  {
+    "key": "郁达夫_北平的四季",
+    "ok": true,
+    "entities": [
+      "四合房",
+      "暖炕",
+      "回廊",
+      "西山",
+      "兄弟"
+    ],
+    "seconds": 27
+  },
+  {
+    "key": "鲁迅_故鄉",
+    "ok": true,
+    "entities": [
+      "阿Ｑ",
+      "鲁迅"
+    ],
+    "seconds": 22
+  },
+  {
+    "key": "鲁迅_狂人日記",
+    "ok": false,
+    "error": "ModelOutputInvalidError"
+  },
+  {
+    "key": "鲁迅_社戲",
+    "ok": false,
+    "error": "ModelOutputInvalidError"
+  },
+  {
+    "key": "鲁迅_阿Q正傳",
+    "ok": true,
+    "entities": [],
+    "seconds": 28
+  },
+  {
+    "key": "real-01",
+    "ok": true,
+    "entities": [
+      "衰仔",
+      "女主",
+      "大皮卡"
+    ],
+    "seconds": 21
+  },
+  {
+    "key": "real-02",
+    "ok": true,
+    "entities": [],
+    "seconds": 17
+  },
+  {
+    "key": "real-03",
+    "ok": true,
+    "entities": [
+      "国网",
+      "上海",
+      "北京",
+      "深圳"
+    ],
+    "seconds": 18
+  },
+  {
+    "key": "real-04",
+    "ok": true,
+    "entities": [
+      "戴尔游匣G16 7630",
+      "4060",
+      "Nvidanspector"
+    ],
+    "seconds": 27
+  },
+  {
+    "key": "real-05",
+    "ok": true,
+    "entities": [
+      "心理老师",
+      "耳道",
+      "Galaxy Buds2"
+    ],
+    "seconds": 27
+  },
+  {
+    "key": "real-06",
+    "ok": true,
+    "entities": [
+      "xAI",
+      "豆包",
+      "文心一言",
+      "deepseek"
+    ],
+    "seconds": 21
+  },
+  {
+    "key": "real-07",
+    "ok": true,
+    "entities": [
+      "REMACRI模型",
+      "ULTRAMIA BALANCED模型",
+      "ULTRASHARP模型",
+      "FAST REAL-ESRGAN模型"
+    ],
+    "seconds": 29
+  },
+  {
+    "key": "real-08",
+    "ok": true,
+    "entities": [
+      "兴戈EM6l",
+      "水月雨星野2",
+      "狗东旗舰店",
+      "耳机线"
+    ],
+    "seconds": 36
+  },
+  {
+    "key": "real-09",
+    "ok": true,
+    "entities": [
+      "XPS13Pro9320",
+      "田牌SurfacePro",
+      "戴尔"
+    ],
+    "seconds": 24
+  },
+  {
+    "key": "real-10",
+    "ok": true,
+    "entities": [
+      "SAO Utils 2: Progressive",
+      "枫の桌面美化工具箱"
+    ],
+    "seconds": 33
+  },
+  {
+    "key": "real-11",
+    "ok": false,
+    "error": "ModelOutputInvalidError"
+  },
+  {
+    "key": "real-12",
+    "ok": true,
+    "entities": [
+      "俄陆军24小时标准军粮"
+    ],
+    "seconds": 24
+  },
+  {
+    "key": "real-13",
+    "ok": true,
+    "entities": [
+      "拼多多"
+    ],
+    "seconds": 34
+  },
+  {
+    "key": "real-14",
+    "ok": true,
+    "entities": [
+      "弱水时砂i5"
+    ],
+    "seconds": 48
+  },
+  {
+    "key": "real-15",
+    "ok": true,
+    "entities": [
+      "阿里云",
+      "腾讯云"
+    ],
+    "seconds": 28
+  },
+  {
+    "key": "real-16",
+    "ok": false,
+    "error": "ModelOutputInvalidError"
+  },
+  {
+    "key": "real-17",
+    "ok": true,
+    "entities": [
+      "永诺35定",
+      "佳能三代50定",
+      "佳能一代24-150红圈",
+      "佳能一代100-400",
+      "铭匠500定",
+      "佳能650D",
+      "佳能6D2"
+    ],
+    "seconds": 41
+  }
+]

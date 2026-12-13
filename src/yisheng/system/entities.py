@@ -15,6 +15,7 @@
 
 from __future__ import annotations
 
+import json
 import re
 from typing import Any
 
@@ -122,6 +123,68 @@ def build(conn: Any, sysconn: Any, *, limit: int = 500) -> dict:
     return {"entities": len(entities), "mentions": sum(len(item["mentions"]) for item in entities.values())}
 
 
+def build_from_interpretations(conn: Any, sysconn: Any, *, limit: int = 500) -> dict:
+    """从当前解释的 `entities` 建库（带逐字证据校验）。
+
+    为什么不用正则：正则会把"死亡后50年"截成"亡后50"（见 F18 第一版文档）。
+    解释里的实体是模型从原文抽的，且每条带 evidence 区间，可以逐字校验。
+    """
+    rows = conn.execute(sql.get("audit.interpretation_entities")).fetchall()[:limit]
+    created: dict[str, dict] = {}
+    for row in rows:
+        content = conn.execute(
+            sql.get("assoc.experience_by_id"), {"id": row["experience_id"]}
+        ).fetchone()
+        if content is None:
+            continue
+        text = str(content["content"])
+        try:
+            payload = json.loads(row["content"])
+        except (TypeError, ValueError):
+            continue
+        for entity in payload.get("entities") or []:
+            name = str(entity.get("name") or "").strip()
+            if len(name) < 2 or len(name) > 20:
+                continue
+            key = _normalize(name)
+            entry = created.setdefault(key, {"canonical": name, "type": str(entity.get("type") or "other"), "mentions": []})
+            for evidence in entity.get("evidence") or []:
+                start, end = evidence.get("start"), evidence.get("end")
+                quote = evidence.get("quote")
+                if not (isinstance(start, int) and isinstance(end, int) and isinstance(quote, str)):
+                    continue
+                if text[start:end] != quote:
+                    continue
+                entry["mentions"].append(
+                    {"experience_id": row["experience_id"], "name": name, "start": start, "end": end}
+                )
+    for key, entry in created.items():
+        entity_id = f"ent_{key}"
+        sysconn.execute(
+            sql.get("entity.upsert"),
+            {"entity_id": entity_id, "canonical": entry["canonical"], "type": entry["type"]},
+        )
+        seen = set()
+        for mention in entry["mentions"]:
+            if (mention["experience_id"], mention["name"]) in seen:
+                continue
+            seen.add((mention["experience_id"], mention["name"]))
+            sysconn.execute(
+                sql.get("entity.mention_upsert"),
+                {
+                    "entity_id": entity_id,
+                    "experience_id": mention["experience_id"],
+                    "name": mention["name"],
+                    "start": mention["start"],
+                    "end": mention["end"],
+                },
+            )
+    return {
+        "entities": len(created),
+        "mentions": sum(len(item["mentions"]) for item in created.values()),
+    }
+
+
 def entities_of(sysconn: Any, experience_id: str) -> list[dict]:
     rows = sysconn.execute(sql.get("entity.by_experience"), {"experience_id": experience_id}).fetchall()
     return [dict(row) for row in rows]
@@ -193,4 +256,4 @@ def counts(sysconn: Any) -> dict[str, int]:
     return {"entities": int(row["e"] or 0), "mentions": int(row["m"] or 0)}
 
 
-__all__ = ["build", "counts", "entities_of", "verdict"]
+__all__ = ["build", "build_from_interpretations", "counts", "entities_of", "verdict"]
