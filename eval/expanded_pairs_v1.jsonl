@@ -1,0 +1,58 @@
+{"id": "朱自清_匆匆+朱自清_背影", "left": "朱自清_匆匆", "right": "朱自清_背影", "label": "same_object", "reason": "同名型号 作者1948", "split": "dev"}
+{"id": "朱自清_匆匆+朱自清_荷塘月色", "left": "朱自清_匆匆", "right": "朱自清_荷塘月色", "label": "same_object", "reason": "同名型号 作者1948", "split": "dev"}
+{"id": "朱自清_匆匆+楊華_晨光集", "left": "朱自清_匆匆", "right": "楊華_晨光集", "label": "same_event", "reason": "同月 1月 + 同动作 去", "split": "dev"}
+{"id": "朱自清_匆匆+鲁迅_故鄉", "left": "朱自清_匆匆", "right": "鲁迅_故鄉", "label": "same_event", "reason": "同月 1月 + 同动作 写", "split": "blind"}
+{"id": "朱自清_匆匆+鲁迅_狂人日記", "left": "朱自清_匆匆", "right": "鲁迅_狂人日記", "label": "same_event", "reason": "同月 1月 + 同动作 写", "split": "blind"}
+{"id": "朱自清_匆匆+鲁迅_社戲", "left": "朱自清_匆匆", "right": "鲁迅_社戲", "label": "same_event", "reason": "同月 1月 + 同动作 写", "split": "blind"}
+{"id": "朱自清_匆匆+鲁迅_阿Q正傳", "left": "朱自清_匆匆", "right": "鲁迅_阿Q正傳", "label": "same_event", "reason": "同月 1月 + 同动作 写", "split": "dev"}
+{"id": "朱自清_背影+朱自清_荷塘月色", "left": "朱自清_背影", "right": "朱自清_荷塘月色", "label": "same_object", "reason": "同名型号 作者1948", "split": "blind"}
+{"id": "朱自清_背影+楊華_晨光集", "left": "朱自清_背影", "right": "楊華_晨光集", "label": "same_object", "reason": "同名型号 年11", "split": "blind"}
+{"id": "朱自清_背影+郁达夫_北平的四季", "left": "朱自清_背影", "right": "郁达夫_北平的四季", "label": "same_event", "reason": "同月 十月 + 同动作 写", "split": "blind"}
+{"id": "朱自清_背影+鲁迅_故鄉", "left": "朱自清_背影", "right": "鲁迅_故鄉", "label": "same_event", "reason": "同月 1月 + 同动作 买", "split": "dev"}
+{"id": "朱自清_背影+鲁迅_狂人日記", "left": "朱自清_背影", "right": "鲁迅_狂人日記", "label": "same_event", "reason": "同月 1月 + 同动作 写", "split": "dev"}
+{"id": "朱自清_背影+鲁迅_社戲", "left": "朱自清_背影", "right": "鲁迅_社戲", "label": "same_object", "reason": "同名型号 年10", "split": "blind"}
+{"id": "朱自清_背影+鲁迅_阿Q正傳", "left": "朱自清_背影", "right": "鲁迅_阿Q正傳", "label": "same_event", "reason": "同月 1月 + 同动作 买", "split": "dev"}
+{"id": "朱自清_背影+real-05", "left": "朱自清_背影", "right": "real-05", "label": "same_event", "reason": "同月 十月 + 同动作 去", "split": "dev"}
+{"id": "朱自清_荷塘月色+楊華_晨光集", "left": "朱自清_荷塘月色", "right": "楊華_晨光集", "label": "same_event", "reason": "同月 1月 + 同动作 去", "split": "blind"}
+{"id": "朱自清_荷塘月色+胡適_少年中國之精神", "left": "朱自清_荷塘月色", "right": "胡適_少年中國之精神", "label": "same_event", "reason": "同月 7月 + 同动作 去", "split": "blind"}
+{"id": "朱自清_荷塘月色+鲁迅_故鄉", "left": "朱自清_荷塘月色", "right": "鲁迅_故鄉", "label": "same_event", "reason": "同月 1月 + 同动作 去", "split": "dev"}
+{"id": "朱自清_荷塘月色+鲁迅_狂人日記", "left": "朱自清_荷塘月色", "right": "鲁迅_狂人日記", "label": "same_event", "reason": "同月 1月 + 同动作 去", "split": "blind"}
+{"id": "朱自清_荷塘月色+鲁迅_社戲", "left": "朱自清_荷塘月色", "right": "鲁迅_社戲", "label": "same_event", "reason": "同月 1月 + 同动作 去", "split": "dev"}
+{"id": "朱自清_荷塘月色+鲁迅_阿Q正傳", "left": "朱自清_荷塘月色", "right": "鲁迅_阿Q正傳", "label": "same_event", "reason": "同月 1月 + 同动作 去", "split": "blind"}
+{"id": "楊華_晨光集+鲁迅_故鄉", "left": "楊華_晨光集", "right": "鲁迅_故鄉", "label": "same_object", "reason": "同名型号 作者1936", "split": "blind"}
+{"id": "楊華_晨光集+鲁迅_狂人日記", "left": "楊華_晨光集", "right": "鲁迅_狂人日記", "label": "same_object", "reason": "同名型号 作者1936", "split": "dev"}
+{"id": "楊華_晨光集+鲁迅_社戲", "left": "楊華_晨光集", "right": "鲁迅_社戲", "label": "same_object", "reason": "同名型号 作者1936", "split": "blind"}
+{"id": "楊華_晨光集+鲁迅_阿Q正傳", "left": "楊華_晨光集", "right": "鲁迅_阿Q正傳", "label": "same_object", "reason": "同名型号 作者1936", "split": "dev"}
+{"id": "郁达夫_北平的四季+鲁迅_故鄉", "left": "郁达夫_北平的四季", "right": "鲁迅_故鄉", "label": "same_event", "reason": "同月 一月 + 同动作 写", "split": "dev"}
+{"id": "郁达夫_北平的四季+鲁迅_狂人日記", "left": "郁达夫_北平的四季", "right": "鲁迅_狂人日記", "label": "same_event", "reason": "同月 四月 + 同动作 写", "split": "dev"}
+{"id": "郁达夫_北平的四季+鲁迅_社戲", "left": "郁达夫_北平的四季", "right": "鲁迅_社戲", "label": "same_event", "reason": "同月 十月 + 同动作 写", "split": "dev"}
+{"id": "郁达夫_北平的四季+鲁迅_阿Q正傳", "left": "郁达夫_北平的四季", "right": "鲁迅_阿Q正傳", "label": "same_event", "reason": "同月 八月 + 同动作 写", "split": "blind"}
+{"id": "郁达夫_北平的四季+real-05", "left": "郁达夫_北平的四季", "right": "real-05", "label": "same_event", "reason": "同月 十月 + 同动作 去", "split": "dev"}
+{"id": "郁达夫_北平的四季+real-08", "left": "郁达夫_北平的四季", "right": "real-08", "label": "same_event", "reason": "同月 一月 + 同动作 写", "split": "blind"}
+{"id": "郁达夫_北平的四季+real-14", "left": "郁达夫_北平的四季", "right": "real-14", "label": "same_event", "reason": "同月 一月 + 同动作 学", "split": "blind"}
+{"id": "鲁迅_故鄉+鲁迅_狂人日記", "left": "鲁迅_故鄉", "right": "鲁迅_狂人日記", "label": "same_object", "reason": "同名型号 亡后50", "split": "blind"}
+{"id": "鲁迅_故鄉+鲁迅_社戲", "left": "鲁迅_故鄉", "right": "鲁迅_社戲", "label": "same_object", "reason": "同名型号 亡后50", "split": "dev"}
+{"id": "鲁迅_故鄉+鲁迅_阿Q正傳", "left": "鲁迅_故鄉", "right": "鲁迅_阿Q正傳", "label": "same_object", "reason": "同名型号 亡后50", "split": "dev"}
+{"id": "鲁迅_故鄉+real-08", "left": "鲁迅_故鄉", "right": "real-08", "label": "same_event", "reason": "同月 一月 + 同动作 买", "split": "dev"}
+{"id": "鲁迅_故鄉+real-14", "left": "鲁迅_故鄉", "right": "real-14", "label": "same_event", "reason": "同月 一月 + 同动作 买", "split": "blind"}
+{"id": "鲁迅_狂人日記+鲁迅_社戲", "left": "鲁迅_狂人日記", "right": "鲁迅_社戲", "label": "same_object", "reason": "同名型号 亡后50", "split": "dev"}
+{"id": "鲁迅_狂人日記+鲁迅_阿Q正傳", "left": "鲁迅_狂人日記", "right": "鲁迅_阿Q正傳", "label": "same_object", "reason": "同名型号 亡后50", "split": "blind"}
+{"id": "鲁迅_社戲+鲁迅_阿Q正傳", "left": "鲁迅_社戲", "right": "鲁迅_阿Q正傳", "label": "same_object", "reason": "同名型号 亡后50", "split": "dev"}
+{"id": "鲁迅_社戲+real-05", "left": "鲁迅_社戲", "right": "real-05", "label": "same_event", "reason": "同月 十月 + 同动作 去", "split": "dev"}
+{"id": "real-02+real-05", "left": "real-02", "right": "real-05", "label": "different_object", "reason": "同类型不同型号 DB2 vs Buds2", "split": "blind"}
+{"id": "real-02+real-08", "left": "real-02", "right": "real-08", "label": "different_object", "reason": "同类型不同型号 DB2 vs EM6l", "split": "dev"}
+{"id": "real-02+real-09", "left": "real-02", "right": "real-09", "label": "different_object", "reason": "同类型不同型号 DB2 vs AIDA64", "split": "dev"}
+{"id": "real-02+real-14", "left": "real-02", "right": "real-14", "label": "different_object", "reason": "同类型不同型号 DB2 vs AZ100", "split": "dev"}
+{"id": "real-04+real-07", "left": "real-04", "right": "real-07", "label": "different_object", "reason": "同类型不同型号 AIDA64 vs GT920", "split": "blind"}
+{"id": "real-04+real-09", "left": "real-04", "right": "real-09", "label": "same_object", "reason": "同名型号 AIDA64", "split": "dev"}
+{"id": "real-04+real-10", "left": "real-04", "right": "real-10", "label": "different_object", "reason": "同类型不同型号 AIDA64 vs BV1J", "split": "dev"}
+{"id": "real-04+real-14", "left": "real-04", "right": "real-14", "label": "different_object", "reason": "同类型不同型号 AIDA64 vs AZ100", "split": "dev"}
+{"id": "real-05+real-08", "left": "real-05", "right": "real-08", "label": "different_object", "reason": "同类型不同型号 Buds2 vs EM6l", "split": "dev"}
+{"id": "real-05+real-09", "left": "real-05", "right": "real-09", "label": "different_object", "reason": "同类型不同型号 Buds2 vs AIDA64", "split": "dev"}
+{"id": "real-05+real-14", "left": "real-05", "right": "real-14", "label": "same_object", "reason": "同名型号 Buds2", "split": "dev"}
+{"id": "real-08+real-09", "left": "real-08", "right": "real-09", "label": "different_object", "reason": "同类型不同型号 EM6l vs AIDA64", "split": "blind"}
+{"id": "real-08+real-14", "left": "real-08", "right": "real-14", "label": "different_object", "reason": "同类型不同型号 EM6l vs AZ100", "split": "blind"}
+{"id": "real-09+real-10", "left": "real-09", "right": "real-10", "label": "different_object", "reason": "同类型不同型号 AIDA64 vs BV1J", "split": "dev"}
+{"id": "real-09+real-14", "left": "real-09", "right": "real-14", "label": "different_object", "reason": "同类型不同型号 AIDA64 vs AZ100", "split": "dev"}
+{"id": "real-09+real-17", "left": "real-09", "right": "real-17", "label": "different_object", "reason": "同类型不同型号 AIDA64 vs DX3", "split": "dev"}
+{"id": "real-10+real-14", "left": "real-10", "right": "real-14", "label": "different_object", "reason": "同类型不同型号 BV1J vs AZ100", "split": "blind"}

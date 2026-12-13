@@ -1,0 +1,133 @@
+{"id": "acb0ba101b", "type": "single", "query": "作者1948 是什么时候买的", "targets": ["朱自清_匆匆"], "split": "dev"}
+{"id": "0f911c5cef", "type": "single", "query": "印于1938 是什么时候买的", "targets": ["鲁迅_故鄉"], "split": "blind"}
+{"id": "bb66d351b6", "type": "single", "query": "AIDA64 是什么时候买的", "targets": ["real-04"], "split": "dev"}
+{"id": "4325df6a61", "type": "single", "query": "Buds2 是什么时候买的", "targets": ["real-05"], "split": "dev"}
+{"id": "6ee3833a50", "type": "single", "query": "不是1928 是什么时候买的", "targets": ["朱自清_背影"], "split": "dev"}
+{"id": "fddbb38f78", "type": "single", "query": "作于1933 是什么时候买的", "targets": ["楊華_晨光集"], "split": "dev"}
+{"id": "6625493dd7", "type": "paraphrase", "query": "我那次入手 作者1948 的事", "targets": ["朱自清_匆匆"], "split": "blind"}
+{"id": "481c04fcca", "type": "paraphrase", "query": "我那次入手 印于1938 的事", "targets": ["鲁迅_故鄉"], "split": "blind"}
+{"id": "2bc0ef4051", "type": "paraphrase", "query": "我那次入手 AIDA64 的事", "targets": ["real-04"], "split": "dev"}
+{"id": "5182d5f99f", "type": "paraphrase", "query": "我那次入手 Buds2 的事", "targets": ["real-05"], "split": "blind"}
+{"id": "950e955883", "type": "paraphrase", "query": "我那次入手 不是1928 的事", "targets": ["朱自清_背影"], "split": "dev"}
+{"id": "77a940e7e8", "type": "paraphrase", "query": "我那次入手 作于1933 的事", "targets": ["楊華_晨光集"], "split": "dev"}
+{"id": "50d902f643", "type": "temporal", "query": "1月 我都买了些什么", "targets": ["朱自清_匆匆", "朱自清_背影", "朱自清_荷塘月色", "楊華_晨光集", "鲁迅_故鄉", "鲁迅_狂人日記", "鲁迅_社戲", "鲁迅_阿Q正傳"], "split": "dev"}
+{"id": "3f2e30342d", "type": "temporal", "query": "4月 我都买了些什么", "targets": ["朱自清_匆匆", "鲁迅_狂人日記"], "split": "blind"}
+{"id": "3b69b888d1", "type": "temporal", "query": "10月 我都买了些什么", "targets": ["朱自清_背影", "鲁迅_社戲"], "split": "dev"}
+{"id": "906cbb061a", "type": "temporal", "query": "11月 我都买了些什么", "targets": ["朱自清_背影", "楊華_晨光集"], "split": "blind"}
+{"id": "5581df990a", "type": "temporal", "query": "十月 我都买了些什么", "targets": ["朱自清_背影", "郁达夫_北平的四季", "鲁迅_社戲", "real-05"], "split": "dev"}
+{"id": "00aebbddcc", "type": "temporal", "query": "7月 我都买了些什么", "targets": ["朱自清_荷塘月色", "胡適_少年中國之精神"], "split": "blind"}
+{"id": "e532ddc56d", "type": "temporal", "query": "一月 我都买了些什么", "targets": ["郁达夫_北平的四季", "鲁迅_故鄉", "real-08", "real-14"], "split": "dev"}
+{"id": "1e9ffea2e2", "type": "temporal", "query": "八月 我都买了些什么", "targets": ["郁达夫_北平的四季", "鲁迅_阿Q正傳"], "split": "blind"}
+{"id": "ffa4b81366", "type": "temporal", "query": "四月 我都买了些什么", "targets": ["郁达夫_北平的四季", "鲁迅_狂人日記"], "split": "blind"}
+{"id": "b8024cebff", "type": "temporal", "query": "12月 我都买了些什么", "targets": ["鲁迅_社戲", "鲁迅_阿Q正傳"], "split": "dev"}
+{"id": "3bf7fcca74", "type": "multi", "query": "1月 那几件事分别是什么", "targets": ["朱自清_匆匆", "朱自清_背影"], "split": "dev"}
+{"id": "1ddcf84265", "type": "multi", "query": "4月 那几件事分别是什么", "targets": ["朱自清_匆匆", "鲁迅_狂人日記"], "split": "dev"}
+{"id": "6d7ee38458", "type": "multi", "query": "10月 那几件事分别是什么", "targets": ["朱自清_背影", "鲁迅_社戲"], "split": "dev"}
+{"id": "5f3c5cb34f", "type": "multi", "query": "11月 那几件事分别是什么", "targets": ["朱自清_背影", "楊華_晨光集"], "split": "dev"}
+{"id": "fc88c57a4f", "type": "multi", "query": "十月 那几件事分别是什么", "targets": ["朱自清_背影", "郁达夫_北平的四季"], "split": "blind"}
+{"id": "3b53632509", "type": "multi", "query": "7月 那几件事分别是什么", "targets": ["朱自清_荷塘月色", "胡適_少年中國之精神"], "split": "dev"}
+{"id": "065cea906c", "type": "multi", "query": "一月 那几件事分别是什么", "targets": ["郁达夫_北平的四季", "鲁迅_故鄉"], "split": "blind"}
+{"id": "4e796365fc", "type": "multi", "query": "八月 那几件事分别是什么", "targets": ["郁达夫_北平的四季", "鲁迅_阿Q正傳"], "split": "blind"}
+{"id": "aac9f46c26", "type": "multi", "query": "四月 那几件事分别是什么", "targets": ["郁达夫_北平的四季", "鲁迅_狂人日記"], "split": "dev"}
+{"id": "22ea997cb2", "type": "multi", "query": "12月 那几件事分别是什么", "targets": ["鲁迅_社戲", "鲁迅_阿Q正傳"], "split": "dev"}
+{"id": "74b110ffd1", "type": "single", "query": "《匆匆》写了什么", "targets": ["朱自清_匆匆"], "split": "dev"}
+{"id": "9e816fff51", "type": "single", "query": "《背影》写了什么", "targets": ["朱自清_背影"], "split": "dev"}
+{"id": "e53a108c9d", "type": "single", "query": "《荷塘月色》写了什么", "targets": ["朱自清_荷塘月色"], "split": "dev"}
+{"id": "cedfce63e1", "type": "single", "query": "《故鄉》写了什么", "targets": ["鲁迅_故鄉"], "split": "dev"}
+{"id": "dcd999e193", "type": "single", "query": "《狂人日記》写了什么", "targets": ["鲁迅_狂人日記"], "split": "dev"}
+{"id": "7c15294329", "type": "single", "query": "《社戲》写了什么", "targets": ["鲁迅_社戲"], "split": "dev"}
+{"id": "a471c1e878", "type": "single", "query": "《阿Q正傳》写了什么", "targets": ["鲁迅_阿Q正傳"], "split": "dev"}
+{"id": "fe00915cc4", "type": "single", "query": "关于《匆匆》的记录", "targets": ["朱自清_匆匆"], "split": "dev"}
+{"id": "700c041e11", "type": "paraphrase", "query": "我之前写过 作者1948 的事", "targets": ["朱自清_匆匆"], "split": "dev"}
+{"id": "bed5a0ee93", "type": "single", "query": "关于《背影》的记录", "targets": ["朱自清_背影"], "split": "dev"}
+{"id": "af970ca2df", "type": "paraphrase", "query": "我之前写过 不是1928 的事", "targets": ["朱自清_背影"], "split": "dev"}
+{"id": "2031b4c842", "type": "single", "query": "关于《荷塘月色》的记录", "targets": ["朱自清_荷塘月色"], "split": "dev"}
+{"id": "700c041e11", "type": "paraphrase", "query": "我之前写过 作者1948 的事", "targets": ["朱自清_荷塘月色"], "split": "dev"}
+{"id": "bd6304ec9a", "type": "single", "query": "关于《晨光集》的记录", "targets": ["楊華_晨光集"], "split": "blind"}
+{"id": "241919645c", "type": "paraphrase", "query": "我之前写过 作于1933 的事", "targets": ["楊華_晨光集"], "split": "blind"}
+{"id": "bc0528563b", "type": "single", "query": "关于《少年中國之精神》的记录", "targets": ["胡適_少年中國之精神"], "split": "dev"}
+{"id": "5d9f9b8e3c", "type": "paraphrase", "query": "我之前写过 原载1919 的事", "targets": ["胡適_少年中國之精神"], "split": "blind"}
+{"id": "b64ac46a6b", "type": "single", "query": "关于《北平的四季》的记录", "targets": ["郁达夫_北平的四季"], "split": "dev"}
+{"id": "268cf35e85", "type": "paraphrase", "query": "我之前写过 北平的四季 的事", "targets": ["郁达夫_北平的四季"], "split": "dev"}
+{"id": "5c7b0552b1", "type": "single", "query": "关于《故鄉》的记录", "targets": ["鲁迅_故鄉"], "split": "dev"}
+{"id": "5da4b922c5", "type": "paraphrase", "query": "我之前写过 亡后50 的事", "targets": ["鲁迅_故鄉"], "split": "blind"}
+{"id": "a8e4e045f6", "type": "single", "query": "关于《狂人日記》的记录", "targets": ["鲁迅_狂人日記"], "split": "blind"}
+{"id": "5da4b922c5", "type": "paraphrase", "query": "我之前写过 亡后50 的事", "targets": ["鲁迅_狂人日記"], "split": "blind"}
+{"id": "5f6d132820", "type": "single", "query": "关于《社戲》的记录", "targets": ["鲁迅_社戲"], "split": "dev"}
+{"id": "5da4b922c5", "type": "paraphrase", "query": "我之前写过 亡后50 的事", "targets": ["鲁迅_社戲"], "split": "blind"}
+{"id": "33fed2de23", "type": "single", "query": "关于《阿Q正傳》的记录", "targets": ["鲁迅_阿Q正傳"], "split": "blind"}
+{"id": "5da4b922c5", "type": "paraphrase", "query": "我之前写过 亡后50 的事", "targets": ["鲁迅_阿Q正傳"], "split": "blind"}
+{"id": "f690f33548", "type": "single", "query": "关于《昨天回学校的航班上重》的记录", "targets": ["real-01"], "split": "blind"}
+{"id": "1d01bab085", "type": "paraphrase", "query": "我之前写过 金刚1 的事", "targets": ["real-01"], "split": "dev"}
+{"id": "03abee7e4c", "type": "single", "query": "关于《到手后的外包装比之前》的记录", "targets": ["real-02"], "split": "blind"}
+{"id": "5ea335c086", "type": "paraphrase", "query": "我之前写过 DB2 的事", "targets": ["real-02"], "split": "dev"}
+{"id": "f95da280c8", "type": "single", "query": "关于《因为要参加考国网的培》的记录", "targets": ["real-03"], "split": "blind"}
+{"id": "3cbd297f99", "type": "paraphrase", "query": "我之前写过 因为要参加考国网的培 的事", "targets": ["real-03"], "split": "blind"}
+{"id": "2f1a07a8b2", "type": "single", "query": "关于《写在正文前：这只是一》的记录", "targets": ["real-04"], "split": "dev"}
+{"id": "d42deb9729", "type": "paraphrase", "query": "我之前写过 AIDA64 的事", "targets": ["real-04"], "split": "dev"}
+{"id": "af828718c5", "type": "single", "query": "关于《在开始本文之前，有必》的记录", "targets": ["real-05"], "split": "dev"}
+{"id": "07f9867045", "type": "paraphrase", "query": "我之前写过 Buds2 的事", "targets": ["real-05"], "split": "dev"}
+{"id": "9a54048ae9", "type": "single", "query": "关于《在人工智能高速发展的》的记录", "targets": ["real-06"], "split": "dev"}
+{"id": "0035e2441c", "type": "paraphrase", "query": "我之前写过 在人工智能高速发展的 的事", "targets": ["real-06"], "split": "blind"}
+{"id": "22b8c021a0", "type": "single", "query": "关于《大家在网上找图片的时》的记录", "targets": ["real-07"], "split": "dev"}
+{"id": "8ee24856b6", "type": "paraphrase", "query": "我之前写过 GT920 的事", "targets": ["real-07"], "split": "dev"}
+{"id": "5da550a367", "type": "single", "query": "关于《把现有的耳机升级一下》的记录", "targets": ["real-08"], "split": "blind"}
+{"id": "4d9a5b28ed", "type": "paraphrase", "query": "我之前写过 EM6l 的事", "targets": ["real-08"], "split": "dev"}
+{"id": "b656ce7ac5", "type": "single", "query": "关于《用了两年沉重的游戏本》的记录", "targets": ["real-09"], "split": "dev"}
+{"id": "d42deb9729", "type": "paraphrase", "query": "我之前写过 AIDA64 的事", "targets": ["real-09"], "split": "dev"}
+{"id": "79cd6904c2", "type": "single", "query": "关于《从高三暑假到现在大二》的记录", "targets": ["real-10"], "split": "dev"}
+{"id": "9e5b008540", "type": "paraphrase", "query": "我之前写过 BV1J 的事", "targets": ["real-10"], "split": "dev"}
+{"id": "cd91b889af", "type": "single", "query": "关于《上周末我去了一趟我们》的记录", "targets": ["real-11"], "split": "dev"}
+{"id": "995d23d629", "type": "paraphrase", "query": "我之前写过 ET5t 的事", "targets": ["real-11"], "split": "blind"}
+{"id": "f96770318a", "type": "single", "query": "关于《前很久，我买了两份俄》的记录", "targets": ["real-12"], "split": "blind"}
+{"id": "a92c5a8b44", "type": "paraphrase", "query": "我之前写过 大约15 的事", "targets": ["real-12"], "split": "dev"}
+{"id": "f1cb08ec9e", "type": "single", "query": "关于《作为一个大三的老登，》的记录", "targets": ["real-13"], "split": "dev"}
+{"id": "19eb175986", "type": "paraphrase", "query": "我之前写过 不过3 的事", "targets": ["real-13"], "split": "dev"}
+{"id": "4d2db97327", "type": "single", "query": "关于《一月份手里有了点闲钱》的记录", "targets": ["real-14"], "split": "dev"}
+{"id": "b3d7625c9c", "type": "paraphrase", "query": "我之前写过 AZ100 的事", "targets": ["real-14"], "split": "dev"}
+{"id": "6a7041ce0d", "type": "single", "query": "关于《前不久，在各种机缘巧》的记录", "targets": ["real-15"], "split": "dev"}
+{"id": "0113e42a46", "type": "paraphrase", "query": "我之前写过 需要90 的事", "targets": ["real-15"], "split": "dev"}
+{"id": "6d12f55f3b", "type": "single", "query": "关于《前苏联不可否认（曾）》的记录", "targets": ["real-16"], "split": "dev"}
+{"id": "db18b1085d", "type": "paraphrase", "query": "我之前写过 会于1981 的事", "targets": ["real-16"], "split": "blind"}
+{"id": "e423d44925", "type": "single", "query": "关于《倒腾摄影也有一年多了》的记录", "targets": ["real-17"], "split": "blind"}
+{"id": "dcb8c3c02d", "type": "paraphrase", "query": "我之前写过 DX3 的事", "targets": ["real-17"], "split": "dev"}
+{"id": "e38a2f22cc", "type": "adversarial", "query": "量子计算机的退相干时间是多少", "targets": [], "split": "dev"}
+{"id": "bab1ff036b", "type": "adversarial", "query": "明朝最后一个皇帝是谁", "targets": [], "split": "blind"}
+{"id": "5971cbe593", "type": "adversarial", "query": "股票的市盈率怎么算", "targets": [], "split": "dev"}
+{"id": "bb1eae06ca", "type": "adversarial", "query": "明天上海的天气怎么样", "targets": [], "split": "dev"}
+{"id": "b9d8528a0d", "type": "adversarial", "query": "光在真空中的速度是多少", "targets": [], "split": "dev"}
+{"id": "35dd3d1363", "type": "adversarial", "query": "怎么申请护照", "targets": [], "split": "dev"}
+{"id": "e9278b8afa", "type": "adversarial", "query": "圆周率的前一百位", "targets": [], "split": "dev"}
+{"id": "ae57d7c3e8", "type": "adversarial", "query": "钢琴有多少个琴键", "targets": [], "split": "blind"}
+{"id": "b589e83ea7", "type": "adversarial", "query": "比特币的共识机制", "targets": [], "split": "dev"}
+{"id": "77d357864f", "type": "adversarial", "query": "太阳系有几颗行星", "targets": [], "split": "dev"}
+{"id": "ae23c3fe3d", "type": "adversarial", "query": "零基础怎么学吉他", "targets": [], "split": "blind"}
+{"id": "2653b85395", "type": "adversarial", "query": "光合作用的化学式", "targets": [], "split": "dev"}
+{"id": "2c90cecccf", "type": "adversarial", "query": "联合国安理会常任理事国", "targets": [], "split": "dev"}
+{"id": "ed29af4d55", "type": "adversarial", "query": "人类基因组有多少对染色体", "targets": [], "split": "blind"}
+{"id": "aa56f8b259", "type": "adversarial", "query": "宋朝的首都在哪里", "targets": [], "split": "dev"}
+{"id": "56c62097e7", "type": "adversarial", "query": "咖啡因的半衰期", "targets": [], "split": "dev"}
+{"id": "f7ff24068d", "type": "adversarial", "query": "诺贝尔奖有哪几个奖项", "targets": [], "split": "dev"}
+{"id": "c9e410996e", "type": "adversarial", "query": "世界上最深的海沟", "targets": [], "split": "blind"}
+{"id": "4a89f0daa5", "type": "adversarial", "query": "欧盟有多少个成员国", "targets": [], "split": "dev"}
+{"id": "251a719c46", "type": "adversarial", "query": "微积分的发明者是谁", "targets": [], "split": "dev"}
+{"id": "bda079490e", "type": "adversarial", "query": "恐龙灭绝的原因", "targets": [], "split": "blind"}
+{"id": "e73d2041b2", "type": "adversarial", "query": "第一次世界大战的导火索", "targets": [], "split": "blind"}
+{"id": "3f66556e21", "type": "adversarial", "query": "中国的四大发明", "targets": [], "split": "blind"}
+{"id": "edcd0ac3ef", "type": "adversarial", "query": "人体有多少块骨头", "targets": [], "split": "blind"}
+{"id": "33127e8534", "type": "adversarial", "query": "珠穆朗玛峰的高度", "targets": [], "split": "blind"}
+{"id": "d1b07eadbf", "type": "adversarial", "query": "飞机为什么会飞", "targets": [], "split": "dev"}
+{"id": "6ece1189d2", "type": "adversarial", "query": "海水为什么是咸的", "targets": [], "split": "dev"}
+{"id": "c1c78f8c31", "type": "adversarial", "query": "如何快速学英语", "targets": [], "split": "dev"}
+{"id": "762f8472d4", "type": "adversarial", "query": "通货膨胀是什么意思", "targets": [], "split": "dev"}
+{"id": "b89446d9de", "type": "adversarial", "query": "特斯拉的市值", "targets": [], "split": "dev"}
+{"id": "4b31e0268e", "type": "adversarial", "query": "希腊神话里的宙斯", "targets": [], "split": "blind"}
+{"id": "b700c37782", "type": "adversarial", "query": "莎士比亚的四大悲剧", "targets": [], "split": "blind"}
+{"id": "30527448ec", "type": "adversarial", "query": "元素周期表有多少个元素", "targets": [], "split": "blind"}
+{"id": "d4e820d78b", "type": "adversarial", "query": "黑洞是什么", "targets": [], "split": "dev"}
+{"id": "2629d475f6", "type": "adversarial", "query": "如何养好一盆多肉", "targets": [], "split": "dev"}
+{"id": "2e076ba018", "type": "adversarial", "query": "怎样练习长跑", "targets": [], "split": "dev"}
+{"id": "103c11c7f7", "type": "adversarial", "query": "意大利面的做法", "targets": [], "split": "dev"}
+{"id": "0d6215ea8a", "type": "adversarial", "query": "红酒怎么醒酒", "targets": [], "split": "dev"}
+{"id": "e66ffb030d", "type": "adversarial", "query": "日本的首都是哪里", "targets": [], "split": "dev"}
+{"id": "7267429b46", "type": "adversarial", "query": "地球上最大的沙漠", "targets": [], "split": "blind"}

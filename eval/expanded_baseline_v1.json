@@ -1,0 +1,34 @@
+{
+  "bm25": {
+    "n": 93,
+    "pass": 0.763,
+    "recall": 0.824,
+    "by_type": {
+      "single": 0.9,
+      "paraphrase": 0.939,
+      "temporal": 0.4,
+      "multi": 0.0
+    },
+    "blind_pass": 0.774,
+    "adversarial_refused": "36/40",
+    "clarify_correct": "9/10"
+  },
+  "hybrid": {
+    "n": 93,
+    "pass": 0.753,
+    "recall": 0.816,
+    "by_type": {
+      "single": 0.925,
+      "paraphrase": 0.848,
+      "temporal": 0.1,
+      "multi": 0.4
+    },
+    "blind_pass": 0.839,
+    "adversarial_refused": "36/40",
+    "clarify_correct": "9/10"
+  },
+  "pairs": {
+    "n": 58,
+    "same_object": 17
+  }
+}

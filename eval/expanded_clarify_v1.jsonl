@@ -1,0 +1,10 @@
+{"query": "耳机", "candidates": ["real-02", "real-05", "real-08", "real-09", "real-14"], "kind": "ambiguous"}
+{"query": "笔记本", "candidates": ["real-04", "real-09", "real-10", "real-14"], "kind": "ambiguous"}
+{"query": "桌面", "candidates": ["real-07", "real-10"], "kind": "ambiguous"}
+{"query": "军粮", "candidates": ["real-12", "real-16"], "kind": "ambiguous"}
+{"query": "←\t", "candidates": ["朱自清_匆匆"], "kind": "unique"}
+{"query": "背影", "candidates": ["朱自清_背影"], "kind": "unique"}
+{"query": "荷塘", "candidates": ["朱自清_荷塘月色"], "kind": "unique"}
+{"query": "晨光", "candidates": ["楊華_晨光集"], "kind": "unique"}
+{"query": "少年", "candidates": ["胡適_少年中國之精神"], "kind": "unique"}
+{"query": "北平", "candidates": ["郁达夫_北平的四季"], "kind": "unique"}
