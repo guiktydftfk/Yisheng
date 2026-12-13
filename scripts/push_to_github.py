@@ -103,6 +103,7 @@ INCLUDE_PATTERNS = [
     "docs/F17-混合检索*.md",
     "docs/F17-交叉编码器*.md",
     "docs/答案组装*.md",
+    "docs/阶段总结*.md",
     "docs/未解决*.md",
     "docs/对话*.md",
     "docs/联想*.md",
