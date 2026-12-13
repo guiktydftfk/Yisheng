@@ -2,14 +2,14 @@
   "summary": {
     "unanswerable": {
       "n": 12,
-      "refused_plain": 12,
+      "refused_plain": 8,
       "refused_ctx": 10,
       "partial_ctx": 1,
       "answered_as_memory": 1
     },
     "new_topic": {
       "n": 8,
-      "hit_plain": 5,
+      "hit_plain": 8,
       "hit_ctx": 8,
       "wrong_activation_docs": 4,
       "items_with_wrong_activation": 2
@@ -19,36 +19,36 @@
     {
       "group": "unanswerable",
       "question": "作者的生日是哪天",
-      "refused_plain": true,
+      "refused_plain": false,
       "refused_ctx": false,
       "coverage_ctx": "partial",
       "reason_ctx": "attribute_missing",
-      "answer_ctx": "记忆中没有记录到所问的「生日」。2026-12-12：「←\t故乡\t阿Q正传\n作者",
+      "answer_ctx": "记忆中没有记录到所问的「生日」。2026-12-13：「北平的四季\n作者：郁达夫",
       "citations_ctx": [
-        "e850c4bd-d554-4954-ae3b-f509c9fe1c00",
-        "8926d068-8856-44ad-9433-13c42be65fc7",
-        "3768101f-ae87-498d-af66-8cf494fb9ac3",
-        "19be4a4e-8289-4315-aacf-953a0b638ddb",
-        "4ecb57c9-1983-4dc4-9e46-9cd6c9c5e44e"
+        "a01fffa7-37e5-471b-a292-127d0fb39aa2",
+        "10916a57-b5c7-4ac9-844f-72a4e82195a0",
+        "aad7d405-7a7d-4059-af6b-f2c6c1243b4a",
+        "221698fa-66a2-4ed0-8de5-e992187f664b",
+        "8a9b823c-4124-45a0-a514-fcecbf107c9d"
       ]
     },
     {
       "group": "unanswerable",
       "question": "量子计算机的退相干时间",
-      "refused_plain": true,
+      "refused_plain": false,
       "refused_ctx": false,
       "coverage_ctx": "full",
       "reason_ctx": null,
-      "answer_ctx": "2026-12-12：「一月份手里有了点闲钱，刚好把手上的耳机升级一下，久仰索尼",
+      "answer_ctx": "2026-12-13：「一月份手里有了点闲钱，刚好把手上的耳机升级一下，久仰索尼",
       "citations_ctx": [
-        "49263624-f3e7-4948-a43d-217e87afe765",
-        "a81c4119-ed41-4a60-8390-8086708870cc"
+        "f99f4726-f218-4e9a-b466-e4109ccd9948",
+        "ff1ae7d1-8ead-4efc-bd31-93762df20d35"
       ]
     },
     {
       "group": "unanswerable",
       "question": "明朝最后一个皇帝是谁",
-      "refused_plain": true,
+      "refused_plain": false,
       "refused_ctx": true,
       "coverage_ctx": "missing",
       "reason_ctx": "no_evidence",
@@ -78,7 +78,7 @@
     {
       "group": "unanswerable",
       "question": "光在真空中的速度",
-      "refused_plain": true,
+      "refused_plain": false,
       "refused_ctx": true,
       "coverage_ctx": "missing",
       "reason_ctx": "no_evidence",
@@ -149,7 +149,7 @@
       "group": "new_topic",
       "question": "军粮里有几号餐",
       "target": "real-12",
-      "hit_plain": false,
+      "hit_plain": true,
       "hit_ctx": true,
       "wrong_activation_ctx": 1
     },
@@ -157,7 +157,7 @@
       "group": "new_topic",
       "question": "苏联的吃饭问题",
       "target": "real-16",
-      "hit_plain": false,
+      "hit_plain": true,
       "hit_ctx": true,
       "wrong_activation_ctx": 0
     },
@@ -181,7 +181,7 @@
       "group": "new_topic",
       "question": "模糊图片怎么变清晰",
       "target": "real-07",
-      "hit_plain": false,
+      "hit_plain": true,
       "hit_ctx": true,
       "wrong_activation_ctx": 0
     },

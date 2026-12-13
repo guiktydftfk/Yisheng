@@ -59,7 +59,7 @@
       "unanswerable": false,
       "level": "partial",
       "uncertain": true,
-      "citations": 11,
+      "citations": 12,
       "coverage": "partial",
       "source": "memory",
       "answer": "现有证据不能确认它们是不是同一个（荷塘月色、匆匆、背影）。2026-12-13：「作为一个大三的老登，认识我的人基本上都知道，我不是在贫困线上挣扎就是在贫困线下",
@@ -91,7 +91,7 @@
       "unanswerable": false,
       "level": "partial",
       "uncertain": true,
-      "citations": 11,
+      "citations": 10,
       "coverage": "partial",
       "source": "memory",
       "answer": "现有证据不能确认它们是不是同一个（故鄉、社戲）。2026-12-13：「前苏联不可否认（曾）是一个伟大的国家，它所开创的道路现在依旧有人接棒走着，不过我」；20",
@@ -235,10 +235,10 @@
       "unanswerable": false,
       "level": "full",
       "uncertain": false,
-      "citations": 5,
+      "citations": 4,
       "coverage": "full",
       "source": "memory",
-      "answer": "2026-12-13：「写在正文前：这只是一篇分享，不是教程！不是教程！不是教程！本次测试的数据只是基于」；2026-12-13：「昨天回学校的航班上重温的变形",
+      "answer": "2026-12-13：「写在正文前：这只是一篇分享，不是教程！不是教程！不是教程！本次测试的数据只是基于」；2026-12-13：「←\t风波\t故乡\n作者：鲁迅\n",
       "verbatim": true
     },
     {
@@ -363,10 +363,10 @@
       "unanswerable": false,
       "level": "full",
       "uncertain": false,
-      "citations": 11,
+      "citations": 12,
       "coverage": "full",
       "source": "memory",
-      "answer": "2026-12-13：「前不久，在各种机缘巧合下我下定了决心，搭建了一个个人博客，成为了我们团队中第三个」；2026-12-13：「←\t故乡\t阿Q正传\n作者：鲁",
+      "answer": "2026-12-13：「前不久，在各种机缘巧合下我下定了决心，搭建了一个个人博客，成为了我们团队中第三个」；2026-12-13：「作为一个大三的老登，认识我的",
       "verbatim": true
     },
     {

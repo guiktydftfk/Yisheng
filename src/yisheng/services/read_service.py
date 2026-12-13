@@ -246,16 +246,20 @@ def attribute_gaps(query: str, citations: list[dict[str, Any]]) -> list[str]:
 
 def _rrf_fuse(
     lexical: list[dict[str, Any]],
-    semantic_ids: list[str],
+    semantic: list[dict[str, Any]] | list[str],
     *,
     k: int = 10,
 ) -> list[dict[str, Any]]:
     """倒数排名融合：两路各给名次，按 1/(k+rank) 相加。"""
     by_id = {row["id"]: row for row in lexical}
+    for row in semantic:
+        if isinstance(row, dict):
+            by_id.setdefault(row["id"], row)
     scores: dict[str, float] = {}
     for position, row in enumerate(lexical, 1):
         scores[row["id"]] = scores.get(row["id"], 0.0) + 1.0 / (k + position)
-    for position, experience_id in enumerate(semantic_ids, 1):
+    for position, item in enumerate(semantic, 1):
+        experience_id = item["id"] if isinstance(item, dict) else item
         scores[experience_id] = scores.get(experience_id, 0.0) + 1.0 / (k + position)
     ordered = sorted(scores, key=lambda key: scores[key], reverse=True)
     return [by_id[key] for key in ordered if key in by_id]
@@ -274,15 +278,19 @@ def retrieve(conn: sqlite3.Connection, query: str, *, limit: int = 5) -> list[di
     if config.EMBED_ENABLED:
         from . import embedding
 
+        # 语义排序要在**全库**上做：只在 BM25 命中的子集里排序，
+        # 会让 BM25 漏掉的文档永远进不来（2026-12-13 实测发现）。
+        pool = conn.execute(store_sql.get("exp.all_contents")).fetchall()
+        pool = [dict(row) for row in pool[: config.EMBED_MAX_CORPUS]]
         scores = embedding.similarities(
             query,
-            [" ".join(str(row["content"]).split())[:600] for row in lexical],
+            [" ".join(str(row["content"]).split())[:600] for row in pool],
             config.EMBED_MODEL_DIR or None,
         )
         if scores:
-            order = sorted(range(len(lexical)), key=lambda index: scores[index], reverse=True)
-            semantic_ids = [lexical[index]["id"] for index in order]
-            rows = _rrf_fuse(lexical, semantic_ids, k=config.EMBED_RRF_K)[:limit]
+            order = sorted(range(len(pool)), key=lambda index: scores[index], reverse=True)
+            semantic_rows = [pool[index] for index in order]
+            rows = _rrf_fuse(lexical, semantic_rows, k=config.EMBED_RRF_K)[:limit]
     return rows
 
 
@@ -490,7 +498,10 @@ def ask(
     # 用了上下文就放宽到 1：相关性已由上文的召回建立，但仍要求命中问题自身的词
     # 用了上下文就放宽到 1，但只统计"内容词"——"中的/一个"不能当相关证据
     gate_tokens = _content_tokens(filter_tokens) if use_context else filter_tokens
-    min_hits = 1 if use_context else (2 if len(filter_tokens) >= 6 else 1)
+    if config.GATE_MIN_HITS:
+        min_hits = config.GATE_MIN_HITS
+    else:
+        min_hits = 1 if use_context else (2 if len(filter_tokens) >= 6 else 1)
     # 总是过滤：min_hits=1 时也要"至少有 1 个内容词命中"，否则虚词会把无关引文放进来
     citations = [
         item
@@ -503,7 +514,23 @@ def ask(
     for item in citations:
         start, end = item["span"]
         unique.setdefault(f"{start}:{end}:{item['quote']}", item)
-    ordered = sorted(unique.values(), key=lambda item: str(item["recorded_at"]), reverse=True)[:take]
+    # 先按时间倒序（组内偏好新的），再做**稳定排序**按检索排名——
+    # 引文名额有限，必须优先给检索排名靠前的文档（2026-12-13 实测：按时间排会把相关文档挤掉）。
+    by_time = sorted(unique.values(), key=lambda item: str(item["recorded_at"]), reverse=True)
+    rank_of = {row["id"]: index for index, row in enumerate(experiences)}
+    ranked = sorted(by_time, key=lambda item: rank_of.get(item["experience_id"], 10 ** 6))
+
+    # 每篇最多 N 条（在相关性过滤之后做）：让多篇文档都能进证据包，
+    # 又不让事实特别多的文档占满名额。
+    per_doc: dict[str, int] = {}
+    capped: list[dict[str, Any]] = []
+    for item in ranked:
+        used = per_doc.get(item["experience_id"], 0)
+        if used >= config.ASK_MAX_CITATIONS_PER_DOC:
+            continue
+        per_doc[item["experience_id"]] = used + 1
+        capped.append(item)
+    ordered = capped[:take]
 
     if not ordered:
         return {

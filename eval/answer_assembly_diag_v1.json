@@ -1,0 +1,226 @@
+{
+  "summary": {
+    "n": 27,
+    "gold_total": 56,
+    "cand_total": 54,
+    "cited_total": 38,
+    "miss_reasons": {
+      "no_fact_match": 10,
+      "gate_filtered": 6
+    }
+  },
+  "rows": [
+    {
+      "id": "b01",
+      "gold": 3,
+      "cand": 3,
+      "cited": 2,
+      "reasons": {
+        "no_fact_match": 1
+      }
+    },
+    {
+      "id": "b02",
+      "gold": 4,
+      "cand": 4,
+      "cited": 4,
+      "reasons": {}
+    },
+    {
+      "id": "b03",
+      "gold": 3,
+      "cand": 3,
+      "cited": 3,
+      "reasons": {}
+    },
+    {
+      "id": "b04",
+      "gold": 2,
+      "cand": 2,
+      "cited": 2,
+      "reasons": {}
+    },
+    {
+      "id": "b05",
+      "gold": 2,
+      "cand": 2,
+      "cited": 0,
+      "reasons": {
+        "gate_filtered": 1,
+        "no_fact_match": 1
+      }
+    },
+    {
+      "id": "b06",
+      "gold": 2,
+      "cand": 2,
+      "cited": 1,
+      "reasons": {
+        "gate_filtered": 1
+      }
+    },
+    {
+      "id": "b07",
+      "gold": 2,
+      "cand": 2,
+      "cited": 1,
+      "reasons": {
+        "gate_filtered": 1
+      }
+    },
+    {
+      "id": "b08",
+      "gold": 2,
+      "cand": 2,
+      "cited": 2,
+      "reasons": {}
+    },
+    {
+      "id": "b09",
+      "gold": 2,
+      "cand": 2,
+      "cited": 1,
+      "reasons": {
+        "gate_filtered": 1
+      }
+    },
+    {
+      "id": "b10",
+      "gold": 1,
+      "cand": 1,
+      "cited": 1,
+      "reasons": {}
+    },
+    {
+      "id": "b11",
+      "gold": 1,
+      "cand": 1,
+      "cited": 1,
+      "reasons": {}
+    },
+    {
+      "id": "b12",
+      "gold": 2,
+      "cand": 2,
+      "cited": 1,
+      "reasons": {
+        "gate_filtered": 1
+      }
+    },
+    {
+      "id": "b13",
+      "gold": 2,
+      "cand": 2,
+      "cited": 2,
+      "reasons": {}
+    },
+    {
+      "id": "b14",
+      "gold": 2,
+      "cand": 2,
+      "cited": 2,
+      "reasons": {}
+    },
+    {
+      "id": "b15",
+      "gold": 2,
+      "cand": 2,
+      "cited": 1,
+      "reasons": {
+        "no_fact_match": 1
+      }
+    },
+    {
+      "id": "b16",
+      "gold": 3,
+      "cand": 3,
+      "cited": 1,
+      "reasons": {
+        "no_fact_match": 2
+      }
+    },
+    {
+      "id": "b17",
+      "gold": 3,
+      "cand": 2,
+      "cited": 0,
+      "reasons": {
+        "no_fact_match": 2
+      }
+    },
+    {
+      "id": "b18",
+      "gold": 4,
+      "cand": 4,
+      "cited": 1,
+      "reasons": {
+        "no_fact_match": 3
+      }
+    },
+    {
+      "id": "b19",
+      "gold": 1,
+      "cand": 1,
+      "cited": 1,
+      "reasons": {}
+    },
+    {
+      "id": "b20",
+      "gold": 1,
+      "cand": 1,
+      "cited": 1,
+      "reasons": {}
+    },
+    {
+      "id": "b21",
+      "gold": 2,
+      "cand": 2,
+      "cited": 2,
+      "reasons": {}
+    },
+    {
+      "id": "b22",
+      "gold": 1,
+      "cand": 1,
+      "cited": 1,
+      "reasons": {}
+    },
+    {
+      "id": "b23",
+      "gold": 1,
+      "cand": 1,
+      "cited": 0,
+      "reasons": {
+        "gate_filtered": 1
+      }
+    },
+    {
+      "id": "b24",
+      "gold": 3,
+      "cand": 3,
+      "cited": 3,
+      "reasons": {}
+    },
+    {
+      "id": "b25",
+      "gold": 2,
+      "cand": 2,
+      "cited": 2,
+      "reasons": {}
+    },
+    {
+      "id": "b26",
+      "gold": 2,
+      "cand": 1,
+      "cited": 1,
+      "reasons": {}
+    },
+    {
+      "id": "b27",
+      "gold": 1,
+      "cand": 1,
+      "cited": 1,
+      "reasons": {}
+    }
+  ]
+}
