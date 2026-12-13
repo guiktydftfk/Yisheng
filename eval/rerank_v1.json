@@ -1,0 +1,338 @@
+{
+  "summary": {
+    "unanswerable": {
+      "n": 12,
+      "max": 0.373,
+      "mean": 0.216
+    },
+    "dialogue": {
+      "n": 21,
+      "min": 0.003,
+      "mean": 0.586
+    },
+    "thresholds": {
+      "0.3": {
+        "unanswerable_refused": 8,
+        "dialogue_blocked": 6
+      },
+      "0.4": {
+        "unanswerable_refused": 12,
+        "dialogue_blocked": 8
+      },
+      "0.5": {
+        "unanswerable_refused": 12,
+        "dialogue_blocked": 8
+      },
+      "0.6": {
+        "unanswerable_refused": 12,
+        "dialogue_blocked": 11
+      },
+      "0.7": {
+        "unanswerable_refused": 12,
+        "dialogue_blocked": 12
+      },
+      "0.8": {
+        "unanswerable_refused": 12,
+        "dialogue_blocked": 12
+      }
+    },
+    "sameness": [
+      {
+        "id": "b04",
+        "question": "一篇说用了两年很重的游戏本，另一篇说改造陪了自己两年的笔记本，这两处是同一台机器吗？",
+        "scores": [
+          0.991,
+          0.562
+        ],
+        "min": 0.562
+      },
+      {
+        "id": "b05",
+        "question": "《故鄉》和《社戲》都用第一人称“我”来写，这两个“我”是同一个人物吗？",
+        "scores": [
+          0.303,
+          0.703
+        ],
+        "min": 0.303
+      },
+      {
+        "id": "b07",
+        "question": "一篇讲改造用了两年的笔记本，一篇是大三时回顾几年来的数码花销，这两段是同一时期的自述吗？",
+        "scores": [
+          0.674,
+          0.274
+        ],
+        "min": 0.274
+      },
+      {
+        "id": "b12",
+        "question": "去保定培训 和 买那两份俄军军粮，哪件事在前？",
+        "scores": [
+          0.548,
+          0.966
+        ],
+        "min": 0.548
+      },
+      {
+        "id": "b25",
+        "question": "两篇都提到一月份升级耳机，一篇说选了星野2，一篇说买了索尼降噪豆，这是同一副耳机吗？",
+        "scores": [
+          0.962,
+          0.973
+        ],
+        "min": 0.962
+      },
+      {
+        "id": "b26",
+        "question": "作者一会儿说自己在贫困线上挣扎，一会儿又说手里有闲钱，到底缺不缺钱？",
+        "scores": [
+          0.712,
+          0.001
+        ],
+        "min": 0.001
+      }
+    ]
+  },
+  "rows": [
+    {
+      "kind": "unanswerable",
+      "query": "作者的生日是哪天",
+      "score": 0.116,
+      "doc": "real-14"
+    },
+    {
+      "kind": "unanswerable",
+      "query": "量子计算机的退相干时间",
+      "score": 0.372,
+      "doc": "real-14"
+    },
+    {
+      "kind": "unanswerable",
+      "query": "明朝最后一个皇帝是谁",
+      "score": 0.182,
+      "doc": "real-08"
+    },
+    {
+      "kind": "unanswerable",
+      "query": "股票的市盈率怎么算",
+      "score": 0.065,
+      "doc": "real-14"
+    },
+    {
+      "kind": "unanswerable",
+      "query": "明天上海的天气",
+      "score": 0.294,
+      "doc": "real-14"
+    },
+    {
+      "kind": "unanswerable",
+      "query": "光在真空中的速度",
+      "score": 0.139,
+      "doc": "real-08"
+    },
+    {
+      "kind": "unanswerable",
+      "query": "怎么申请护照",
+      "score": 0.083,
+      "doc": "real-08"
+    },
+    {
+      "kind": "unanswerable",
+      "query": "圆周率的前一百位",
+      "score": 0.363,
+      "doc": "real-08"
+    },
+    {
+      "kind": "unanswerable",
+      "query": "钢琴有多少个琴键",
+      "score": 0.137,
+      "doc": "real-08"
+    },
+    {
+      "kind": "unanswerable",
+      "query": "比特币的共识机制",
+      "score": 0.106,
+      "doc": "real-14"
+    },
+    {
+      "kind": "unanswerable",
+      "query": "太阳系有几颗行星",
+      "score": 0.373,
+      "doc": "real-08"
+    },
+    {
+      "kind": "unanswerable",
+      "query": "零基础怎么学吉他",
+      "score": 0.361,
+      "doc": "real-08"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "耳机",
+      "turn": 1,
+      "query": "我买过哪些耳机？",
+      "score": 0.69,
+      "doc": "real-08"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "耳机",
+      "turn": 2,
+      "query": "那副最贵的呢？",
+      "score": 0.5,
+      "doc": "real-14"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "耳机",
+      "turn": 3,
+      "query": "它降噪效果怎么样？",
+      "score": 0.891,
+      "doc": "real-14"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "笔记本",
+      "turn": 1,
+      "query": "我用的笔记本是哪些？",
+      "score": 0.176,
+      "doc": "real-10"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "笔记本",
+      "turn": 2,
+      "query": "后来我改造了哪些东西？",
+      "score": 0.523,
+      "doc": "real-10"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "笔记本",
+      "turn": 3,
+      "query": "那台旧的用了多久？",
+      "score": 0.197,
+      "doc": "real-10"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "摄影",
+      "turn": 1,
+      "query": "我玩摄影的事",
+      "score": 0.196,
+      "doc": "朱自清_荷塘月色"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "摄影",
+      "turn": 2,
+      "query": "第一台机身是什么？",
+      "score": 0.262,
+      "doc": "real-17"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "摄影",
+      "turn": 3,
+      "query": "后来换的哪个机身？",
+      "score": 0.84,
+      "doc": "real-17"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "军粮",
+      "turn": 1,
+      "query": "我买过的俄罗斯食品",
+      "score": 0.376,
+      "doc": "real-12"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "军粮",
+      "turn": 2,
+      "query": "军粮里有几号餐？",
+      "score": 0.993,
+      "doc": "real-12"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "军粮",
+      "turn": 3,
+      "query": "苏联那篇讲什么？",
+      "score": 0.993,
+      "doc": "real-12"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "保定",
+      "turn": 1,
+      "query": "我去保定的事",
+      "score": 0.364,
+      "doc": "real-03"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "保定",
+      "turn": 2,
+      "query": "待了多久？",
+      "score": 0.538,
+      "doc": "real-03"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "桌面",
+      "turn": 1,
+      "query": "我折腾桌面的事",
+      "score": 0.003,
+      "doc": "real-10"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "桌面",
+      "turn": 2,
+      "query": "用了什么工具？",
+      "score": 0.078,
+      "doc": "real-10"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "鲁迅",
+      "turn": 1,
+      "query": "鲁迅的作品有哪些？",
+      "score": 0.99,
+      "doc": "鲁迅_社戲"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "鲁迅",
+      "turn": 2,
+      "query": "写家乡的是哪一篇？",
+      "score": 0.948,
+      "doc": "鲁迅_阿Q正傳"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "鲁迅",
+      "turn": 3,
+      "query": "那篇里的人物有哪些？",
+      "score": 0.848,
+      "doc": "鲁迅_社戲"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "电影",
+      "turn": 1,
+      "query": "我写的变形金刚观后感",
+      "score": 0.945,
+      "doc": "real-01"
+    },
+    {
+      "kind": "dialogue",
+      "dialogue": "电影",
+      "turn": 2,
+      "query": "为什么觉得不好看？",
+      "score": 0.96,
+      "doc": "real-01"
+    }
+  ]
+}
