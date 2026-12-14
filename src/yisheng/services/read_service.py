@@ -253,6 +253,8 @@ SPECIFIC_ITEM_PATTERN = re.compile(r"([一二三四五六七八九十\d]+号)|([
 OUTCOME_PATTERN = re.compile(
     r"(通过|考过|考上|录取|成功|上岸|及格|毕业)(?:了|与否|没|没有)?(?=吗|没有|与否|？|\?|$)"
 )
+# "X名是什么/叫什么"（歌名/书名/篇名…）——不枚举具体名词，按句式识别
+NAME_QUESTION_PATTERN = re.compile(r"[\u4e00-\u9fa5]{1,3}名(?:是什么|叫什么|是啥|叫啥|呢|？|\?)")
 
 ATTRIBUTE_KINDS = (
     ("date", ("哪年", "哪一年", "什么时候", "何时", "日期", "哪天", "哪个月", "几月", "几号", "星期几", "几点", "生日")),
@@ -306,6 +308,9 @@ def attribute_gaps(query: str, citations: list[dict[str, Any]]) -> list[str]:
         term = match.group(1)
         if term and term not in corpus:
             gaps.append(term)
+    name_question = NAME_QUESTION_PATTERN.search(query)
+    if name_question and not NAME_PATTERN.search(corpus):
+        gaps.append(name_question.group(0).rstrip("是什么叫啥呢？?"))
     # 去重并保持顺序
     seen: set[str] = set()
     return [gap for gap in gaps if not (gap in seen or seen.add(gap))]
