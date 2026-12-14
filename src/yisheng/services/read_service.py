@@ -55,18 +55,24 @@ def _tokens(query: str) -> list[str]:
 
 
 def _search(conn: sqlite3.Connection, tokens: list[str], *, scan_limit: int = 200) -> list[dict[str, Any]]:
-    """粗检索：任意词命中即召回，再按命中词数排序。
+    """粗检索：任意词命中即召回，再按 BM25 排序。
 
-    SQL 保持固定 6 个槽位（不在 Python 里拼语句）；不足时填哨兵值。
+    SQL 固定 6 个槽位（不在 Python 里拼语句）。词多于 6 个时按 6 词窗口
+    **分多次查询再合并**——否则第二个分句的词永远不参与召回
+    （"一会儿说 A，一会儿说 B" 只能找到 A，b12/b26 就是这么失败的）。
     """
     if not tokens:
         return []
-    params = {f"t{index}": f"%{token}%" for index, token in enumerate(tokens[:6])}
-    for index in range(len(tokens), 6):
-        params[f"t{index}"] = "\u0000"
-    params["limit"] = scan_limit
-
-    rows = conn.execute(store_sql.get("read.search"), params).fetchall()
+    windows = [tokens[index:index + 6] for index in range(0, len(tokens), 6)]
+    rows_by_id: dict[str, Any] = {}
+    for window in windows:
+        params = {f"t{index}": f"%{token}%" for index, token in enumerate(window)}
+        for index in range(len(window), 6):
+            params[f"t{index}"] = "\u0000"
+        params["limit"] = scan_limit
+        for row in conn.execute(store_sql.get("read.search"), params).fetchall():
+            rows_by_id.setdefault(row["id"], row)
+    rows = list(rows_by_id.values())
     if not rows:
         return []
 

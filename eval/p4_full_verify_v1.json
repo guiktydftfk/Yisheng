@@ -2,29 +2,29 @@
   "retrieval_bm25": {
     "all": {
       "n": 93,
-      "cand_full": 0.978,
-      "cand_recall": 0.989,
-      "seed_full": 0.978,
-      "answer_full": 0.484,
+      "cand_full": 1.0,
+      "cand_recall": 1.0,
+      "seed_full": 1.0,
+      "answer_full": 0.495,
       "refused": 52,
       "verbatim_all": true
     },
     "non_adversarial": {
       "n": 93,
-      "cand_full": 0.978,
-      "cand_recall": 0.989,
-      "seed_full": 0.978,
-      "answer_full": 0.484,
+      "cand_full": 1.0,
+      "cand_recall": 1.0,
+      "seed_full": 1.0,
+      "answer_full": 0.495,
       "refused": 52,
       "verbatim_all": true
     },
     "by_type": {
       "multi": {
         "n": 10,
-        "cand_full": 0.8,
-        "cand_recall": 0.9,
-        "seed_full": 0.8,
-        "answer_full": 0.5,
+        "cand_full": 1.0,
+        "cand_recall": 1.0,
+        "seed_full": 1.0,
+        "answer_full": 0.6,
         "refused": 0,
         "verbatim_all": true
       },
@@ -59,19 +59,19 @@
     "by_split": {
       "blind": {
         "n": 31,
-        "cand_full": 0.968,
-        "cand_recall": 0.984,
-        "seed_full": 0.968,
+        "cand_full": 1.0,
+        "cand_recall": 1.0,
+        "seed_full": 1.0,
         "answer_full": 0.419,
         "refused": 20,
         "verbatim_all": true
       },
       "dev": {
         "n": 62,
-        "cand_full": 0.984,
-        "cand_recall": 0.992,
-        "seed_full": 0.984,
-        "answer_full": 0.516,
+        "cand_full": 1.0,
+        "cand_recall": 1.0,
+        "seed_full": 1.0,
+        "answer_full": 0.532,
         "refused": 32,
         "verbatim_all": true
       }
@@ -92,10 +92,10 @@
       "n": 79,
       "agg": {
         "n": 79,
-        "cand_full": 0.975,
-        "cand_recall": 0.987,
-        "seed_full": 0.975,
-        "answer_full": 0.519,
+        "cand_full": 1.0,
+        "cand_recall": 1.0,
+        "seed_full": 1.0,
+        "answer_full": 0.532,
         "refused": 40,
         "verbatim_all": true
       }
@@ -339,7 +339,7 @@
   },
   "old_blind_uncertain": {
     "n": 9,
-    "ok": 7,
+    "ok": 9,
     "rows": [
       {
         "id": "b04",
@@ -361,9 +361,9 @@
       },
       {
         "id": "b12",
-        "ok": false,
+        "ok": true,
         "level": "full",
-        "uncertain": false
+        "uncertain": true
       },
       {
         "id": "b13",
@@ -385,9 +385,9 @@
       },
       {
         "id": "b26",
-        "ok": false,
-        "level": "full",
-        "uncertain": false
+        "ok": true,
+        "level": "partial",
+        "uncertain": true
       },
       {
         "id": "b27",
@@ -399,8 +399,8 @@
   },
   "old_blind_regression": {
     "n": 30,
-    "full_hit_rate": 0.667,
-    "mean_recall": 0.809,
+    "full_hit_rate": 0.926,
+    "mean_recall": 0.963,
     "refusal": {
       "ok": 3,
       "n": 3
@@ -553,14 +553,14 @@
   },
   "latency": {
     "bm25": {
-      "p50_ms": 6.98,
-      "p95_ms": 12.12,
-      "max_ms": 13.07
+      "p50_ms": 7.88,
+      "p95_ms": 14.61,
+      "max_ms": 17.25
     },
     "hybrid": {
-      "p50_ms": 1042.17,
-      "p95_ms": 1093.36,
-      "max_ms": 1404.1
+      "p50_ms": 1009.93,
+      "p95_ms": 1078.8,
+      "max_ms": 1369.96
     }
   },
   "threshold_verdict": {
@@ -568,24 +568,21 @@
     "candidate_recall_ge_65": true,
     "refusal_all": true,
     "verbatim_100": true,
-    "uncertain_no_definite": false,
+    "uncertain_no_definite": true,
     "same_month_before_0": true,
     "confirmed_boundary_ok": true,
     "main_db_4_tables": true,
     "no_experience_lost": true
   },
-  "overall": "REVIEW",
+  "overall": "PASS",
   "gaps": {
-    "answer_full_bm25": 0.484,
+    "answer_full_bm25": 0.495,
     "answer_full_paraphrase": 0.242,
-    "uncertain_violations": [
-      "b12",
-      "b26"
-    ],
+    "uncertain_violations": [],
     "refusal_hard_answered": [],
     "dialogue_full": 0,
     "sameness_same_detected": 0,
-    "hybrid_p50_ms": 1042.17,
+    "hybrid_p50_ms": 1009.93,
     "candidate_note": "seed_limit=20 在 27 篇上近饱和，候选层信号弱；答案层 answer_full 才是瓶颈"
   }
 }

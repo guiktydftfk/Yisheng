@@ -225,3 +225,32 @@ def test_memory_question_still_answers_after_gate(db_path):
         sysconn.close()
         conn.close()
 
+
+def test_order_question_with_unspecific_cue_is_uncertain(db_path):
+    """「哪件事在前」也是问先后，没有时间证据时必须说不确定（回归自 b12）。"""
+    conn, _ = _seed(db_path)
+    sysconn = _sys(db_path)
+    try:
+        result = association_read.ask(conn, sysconn, "买耳机和换笔记本哪件事在前")
+        assert result["unanswerable"] is False
+        assert result["uncertain"] is True
+        assert "无法排出先后" in result["answer"] or "无法比较" in result["answer"]
+    finally:
+        sysconn.close()
+        conn.close()
+
+
+def test_conflicting_question_says_contradiction(db_path):
+    """前后不一的说法不能挑一边答，要明确说矛盾（回归自 b26）。"""
+    conn, _ = _seed(db_path)
+    sysconn = _sys(db_path)
+    try:
+        result = association_read.ask(conn, sysconn, "一会儿说买耳机，一会儿说换笔记本，到底哪个")
+        assert result["unanswerable"] is False
+        assert result["uncertain"] is True
+        assert "矛盾" in result["answer"]
+    finally:
+        sysconn.close()
+        conn.close()
+
+

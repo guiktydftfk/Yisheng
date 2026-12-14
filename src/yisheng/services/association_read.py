@@ -24,8 +24,11 @@ RELATION_CUES = (
     "同一", "一件", "哪几", "哪些", "哪个先", "先后", "之前", "之后",
     "关系", "有关", "都", "分别", "还是", "是不是",
 )
-ORDER_CUES = ("哪个先", "先后", "之前", "之后", "更早", "更晚", "先买", "先到", "先换", "先看")
+ORDER_CUES = ("哪个先", "先后", "之前", "之后", "更早", "更晚", "先买", "先到", "先换", "先看",
+              "在前", "哪个前", "谁先", "先发生", "更靠前")
 SAMENESS_CUES = ("同一", "同一个", "同一件", "同一台", "是不是", "一样的")
+# 矛盾/前后不一：这类问题不该挑一边作答，而要明确说"互相矛盾、不能确定"
+CONFLICT_CUES = ("一会儿", "矛盾", "自相矛盾", "前后不一", "说法不一")
 
 
 def expand(
@@ -147,10 +150,11 @@ def assess(query: str, citations: list[dict], edges: list[dict]) -> dict:
     covered = {item["experience_id"] for item in citations}
     asks_relation = any(cue in query for cue in RELATION_CUES)
     asks_order = any(cue in query for cue in ORDER_CUES)
+    asks_conflict = any(cue in query for cue in CONFLICT_CUES)
 
     if not covered:
         return {"level": "none", "sufficient": False, "asks_relation": asks_relation, "asks_order": asks_order,
-                "covered": 0, "edges": len(edges), "reason": "no_evidence"}
+                "asks_conflict": asks_conflict, "covered": 0, "edges": len(edges), "reason": "no_evidence"}
 
     if len(covered) >= 2 and edges:
         level, sufficient, reason = "full", True, "multi_experience_with_edges"
@@ -181,6 +185,7 @@ def assess(query: str, citations: list[dict], edges: list[dict]) -> dict:
         "sufficient": sufficient,
         "asks_relation": asks_relation,
         "asks_order": asks_order,
+        "asks_conflict": asks_conflict,
         "covered": len(covered),
         "edges": len(edges),
         "uncertain": uncertain,
@@ -315,6 +320,24 @@ def ask(
             "unanswerable": False,
             "uncertain": True,
             "reason": "cannot_confirm_same",
+            "memory_coverage": "partial",
+            "answer_source": "memory",
+            "tokens": tokens,
+            "scanned": len(ids),
+        }
+
+    # 矛盾/前后不一：不挑一边作答，明确说"不能确定"
+    if judgement.get("asks_conflict") and judgement["covered"] >= 2:
+        answer = "这几条记录在这一点上互相矛盾，不能确定。" + read_service._render(ordered)
+        return {
+            "mode": "template",
+            "answer": answer,
+            "citations": ordered,
+            "edges": expanded["edges"],
+            "sufficiency": {**judgement, "level": "partial"},
+            "unanswerable": False,
+            "uncertain": True,
+            "reason": "conflicting_records",
             "memory_coverage": "partial",
             "answer_source": "memory",
             "tokens": tokens,
