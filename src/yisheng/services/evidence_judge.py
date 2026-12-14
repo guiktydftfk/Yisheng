@@ -100,7 +100,12 @@ def _parse(raw: str) -> dict[str, Any] | None:
     )
     reason = str(payload.get("reason") or "")[:120]
     # 拒收照抄示例/空泛占位（v1 prompt 实测出现过 "一句话"）
-    if not reason.strip() or reason.strip() in {"一句话", "具体理由", "..."}:
+    placeholders = {"一句话", "具体理由", "...", "具体问的属性"}
+    if not reason.strip() or reason.strip() in placeholders:
+        return None
+    if any(slot["target"].strip() in placeholders for slot in clean_slots):
+        return None
+    if any(item.strip() in placeholders for item in missing):
         return None
     return {
         "slots": clean_slots,

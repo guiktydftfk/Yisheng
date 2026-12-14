@@ -282,7 +282,7 @@ def test_judge_insufficient_downgrades(db_path, monkeypatch):
     try:
         provider = _FakeJudge(
             '{"slots":[{"kind":"attribute","target":"耳机价格"}],"verdict":"insufficient",'
-            '"used":[],"missing":["价格"],"reason":"证据里没有价格"}'
+            '"used":[1],"missing":["价格"],"reason":"证据里没有价格"}'
         )
         result = association_read.ask(conn, sysconn, "一月买耳机花了不少钱", provider=provider)
         assert "记忆中没有记录到所问的" in result["answer"]
@@ -348,6 +348,45 @@ def test_judge_invalid_json_falls_back(db_path, monkeypatch):
         assert result["citations"]
         assert result["memory_coverage"] == "full"
         assert "evidence_judge" not in result["sufficiency"]
+    finally:
+        sysconn.close()
+        conn.close()
+
+
+def test_judge_insufficient_empty_missing_falls_back(db_path, monkeypatch):
+    """insufficient 却没说缺什么（自相矛盾/占位）→ 不可信，回退原逻辑。"""
+    from yisheng import config
+
+    monkeypatch.setattr(config, "LLM_JUDGE_ENABLED", True)
+    conn, _ = _seed(db_path)
+    sysconn = _sys(db_path)
+    try:
+        provider = _FakeJudge(
+            '{"slots":[{"kind":"attribute","target":"颜色"}],"verdict":"insufficient",'
+            '"used":[],"missing":[],"reason":"证据没有颜色"}'
+        )
+        result = association_read.ask(conn, sysconn, "一月买耳机花了不少钱", provider=provider)
+        assert "记忆中没有记录到所问的" not in result["answer"]
+        assert result["memory_coverage"] == "full"
+    finally:
+        sysconn.close()
+        conn.close()
+
+
+def test_judge_insufficient_ignored_for_order_question(db_path, monkeypatch):
+    """比较/先后题不采纳 judge 的 insufficient（交回规则判断）。"""
+    from yisheng import config
+
+    monkeypatch.setattr(config, "LLM_JUDGE_ENABLED", True)
+    conn, _ = _seed(db_path)
+    sysconn = _sys(db_path)
+    try:
+        provider = _FakeJudge(
+            '{"slots":[{"kind":"date","target":"先后"}],"verdict":"insufficient",'
+            '"used":[],"missing":["时间"],"reason":"缺时间"}'
+        )
+        result = association_read.ask(conn, sysconn, "买耳机和换笔记本哪个先", provider=provider)
+        assert "记忆中没有记录到所问的" not in result["answer"]
     finally:
         sysconn.close()
         conn.close()

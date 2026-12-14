@@ -241,7 +241,7 @@ LLM_REQUIRE_UNIQUE_SPAN: bool = os.environ.get("YISHENG_LLM_UNIQUE_SPAN", "1") =
 # 不写答案。默认关闭；打开后只在规则本来会作答时做"收紧"（insufficient/uncertain），
 # 不会把规则的拒答/不确定放宽。模型或 JSON 解析失败 → 回退原逻辑。
 LLM_JUDGE_ENABLED: bool = os.environ.get("YISHENG_LLM_JUDGE", "0") == "1"
-LLM_JUDGE_MAX_EVIDENCE: int = int(os.environ.get("YISHENG_LLM_JUDGE_EVIDENCE", "10"))
+LLM_JUDGE_MAX_EVIDENCE: int = int(os.environ.get("YISHENG_LLM_JUDGE_EVIDENCE", "16"))
 LLM_JUDGE_PROMPT_VERSION = "judge-1/v2"
 
 # 列表返回轻量字段（不返回 content 全文）：

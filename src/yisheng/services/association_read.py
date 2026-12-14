@@ -439,6 +439,17 @@ def ask(
                 except Exception:  # noqa: BLE001 - 模型不可用不影响读路径
                     judge_provider = None
                 judge = evidence_judge.judge(judge_provider, query=q, citations=ordered)
+            # 护栏（2026-12-14）：judge 的 insufficient 只在"它确实说了缺什么、
+            # 且这不是比较/同一性题"时才采纳。比较题（同一台/哪篇更早/两篇是不是）
+            # 往往需要"证据里两样东西不同"就能回答，7B 模型会保守地判 insufficient。
+            if judge is not None and judge["verdict"] == "insufficient":
+                comparison_question = bool(
+                    judgement.get("asks_order")
+                    or asks_sameness
+                    or explicit_compare
+                )
+                if comparison_question or not judge.get("missing") or not judge.get("used"):
+                    judge = None
             if judge is not None:
                 judgement = {**judgement, "evidence_judge": judge}
             if judge is not None and judge["verdict"] == "insufficient":

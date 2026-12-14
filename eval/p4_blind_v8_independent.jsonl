@@ -1,0 +1,30 @@
+{"id":"b701","category":"same_entity","question":"我存的鲁迅作品里，《故乡》《狂人日记》《社戏》和《阿Q正传》分别是哪一年写的？","gold_docs":["鲁迅_故鄉","鲁迅_狂人日記","鲁迅_社戲","鲁迅_阿Q正傳"],"expected":"answer","note":"四篇摘录都署名鲁迅，并分别给出1918年至1922年间的年月。"}
+{"id":"b702","category":"same_entity","question":"朱自清的《匆匆》《背影》《荷塘月色》三篇，分别是在哪里写的？","gold_docs":["朱自清_匆匆","朱自清_背影","朱自清_荷塘月色"],"expected":"answer","note":"三篇摘录分别给出台州、北京和北京清华园等写作地点信息。"}
+{"id":"b703","category":"same_entity","question":"我写过的文章里，入手过的耳机都是哪几副？","gold_docs":["real-02","real-08","real-14"],"expected":"answer","note":"三篇分别写到九块九原道耳机、水月雨星野2和索尼XM5的实际购买。"}
+{"id":"b704","category":"same_entity","question":"我写过的文章里，明确写出自己使用或购入的电脑型号是哪几台？","gold_docs":["real-04","real-09"],"expected":"answer","note":"两篇分别写明戴尔游匣G16 7630和二手XPS13Pro9320的型号，其他电脑类文章未给出型号。"}
+{"id":"b705","category":"same_entity","question":"我写摄影那篇时，手上一共有几颗镜头，分别是什么？","gold_docs":["real-17"],"expected":"answer","note":"摘录明确列出五颗镜头：永诺35定、佳能三代50定、佳能一代24-150红圈、佳能一代100-400和铭匠500定。"}
+{"id":"b706","category":"same_event","question":"我在保定参加国网培训时，早上总能闻到什么味道？","gold_docs":["real-03"],"expected":"answer","note":"摘录说学校离保定热电厂不远，早上能闻到淡淡的煤燃烧后的味道。"}
+{"id":"b707","category":"same_event","question":"我上周末去大众4S店，本来想试驾哪辆车，为什么没试成？","gold_docs":["real-11"],"expected":"answer","note":"摘录写原本想试高尔夫GTI，但4S店没有销售GTI的授权。"}
+{"id":"b708","category":"same_event","question":"我昨天回学校的航班上重温《变形金刚1》，为什么觉得没有第一次看爽？","gold_docs":["real-01"],"expected":"answer","note":"摘录说主要是看男主看出不适，并产生与现实强烈的割裂感。"}
+{"id":"b709","category":"same_event","question":"我吃俄军五号军粮时，主食是哪几样？","gold_docs":["real-12"],"expected":"answer","note":"摘录列出五号餐主食为鸡肉米饭、炖牛肉和土豆烧牛肉。"}
+{"id":"b710","category":"temporal","question":"《匆匆》最初发表在哪年哪月哪日、哪份刊物上？","gold_docs":["朱自清_匆匆"],"expected":"answer","note":"摘录写明原载1922年4月11日《时事新报·文学旬刊》第3期。"}
+{"id":"b711","category":"temporal","question":"《晨光集》是从什么时候写到什么时候的？","gold_docs":["楊華_晨光集"],"expected":"answer","note":"摘录写明作于1933年6月24日至1934年11月7日。"}
+{"id":"b712","category":"temporal","question":"《狂人日记》是哪一年写的？","gold_docs":["鲁迅_狂人日記"],"expected":"answer","note":"摘录开头标注创作时间为1918年4月。"}
+{"id":"b713","category":"temporal","question":"我是从什么时候开始真正去听ASMR的？","gold_docs":["real-05"],"expected":"answer","note":"摘录说十月下旬才开始真正去听。"}
+{"id":"b714","category":"temporal","question":"我买星野2耳机后等了几天才收到？","gold_docs":["real-08"],"expected":"answer","note":"摘录说在狗东旗舰店下单后等了两天到手。"}
+{"id":"b715","category":"shared_topic","question":"我写过哪些和AI工具有关的内容？","gold_docs":["real-06","real-07"],"expected":"answer","note":"两篇分别谈通用大模型的局限和开源图片超分工具。"}
+{"id":"b716","category":"shared_topic","question":"我写过的跟苏联或俄罗斯饮食有关的内容有哪些？","gold_docs":["real-12","real-16"],"expected":"answer","note":"一篇评俄陆军24小时军粮五号餐，一篇讲前苏联食品工业和米高扬。"}
+{"id":"b717","category":"shared_topic","question":"我写过哪些和花小钱、省钱买数码产品有关的内容？","gold_docs":["real-02","real-09","real-13"],"expected":"answer","note":"三篇分别写九块九耳机、二手XPS和靠省生活费买数码设备的思路。"}
+{"id":"b718","category":"shared_topic","question":"我写过哪些自己动手折腾电脑或网站的经历？","gold_docs":["real-04","real-10","real-15"],"expected":"answer","note":"三篇分别写显卡超频测试、笔记本优化改造和个人博客搭建。"}
+{"id":"b719","category":"hard_negative","question":"我九块九买的原道耳机和一月买的索尼XM5，是同一副耳机吗？","gold_docs":["real-02","real-14"],"expected":"answer","note":"两篇分别写九块九原道和索尼XM5，价位和型号都不同。"}
+{"id":"b720","category":"hard_negative","question":"我超频测试用的戴尔游匣G16 7630，和我买的那台二手XPS13 Pro 9320，是同一台笔记本吗？","gold_docs":["real-04","real-09"],"expected":"answer","note":"两篇给出的测试平台和购机型号不同。"}
+{"id":"b721","category":"hard_negative","question":"我原本想试驾的高尔夫GTI和我实际试驾的比亚迪腾势，是同一个品牌吗？","gold_docs":["real-11"],"expected":"answer","note":"摘录把腾势写成比亚迪旗下品牌，而高尔夫GTI出现在大众4S店的试驾计划中。"}
+{"id":"b722","category":"hard_negative","question":"《少年中国之精神》的作者和《北平的四季》的作者，是同一个人吗？","gold_docs":["胡適_少年中國之精神","郁达夫_北平的四季"],"expected":"answer","note":"两篇分别署名胡适和郁达夫。"}
+{"id":"b723","category":"hard_negative","question":"《晨光集》的作者和《狂人日记》的作者，是同一个人吗？","gold_docs":["楊華_晨光集","鲁迅_狂人日記"],"expected":"answer","note":"两篇分别署名杨华和鲁迅。"}
+{"id":"b724","category":"hard_negative","question":"《故乡》和《社戏》除了都收在《呐喊》里，另外收录它们的期刊是同一份吗？","gold_docs":["鲁迅_故鄉","鲁迅_社戲"],"expected":"answer","note":"《故乡》另收于《新青年·第九卷·第一号》，《社戏》另收于《小说月报/13卷/12期》。"}
+{"id":"b725","category":"conflict_uncertain","question":"我一月升级耳机时买的到底是水月雨星野2还是索尼XM5？","gold_docs":["real-08","real-14"],"expected":"uncertain","note":"两篇都称一月升级耳机却写不同型号，无法判断是同一次还是不同年份。"}
+{"id":"b726","category":"conflict_uncertain","question":"我现在到底是大二还是大三？","gold_docs":["real-10","real-13"],"expected":"uncertain","note":"一篇说现在大二，一篇自称大三，可能因写作时间不同而不一致。"}
+{"id":"b727","category":"conflict_uncertain","question":"我那次状态很差、学校心理老师提到的抑郁症，后来确诊了吗？","gold_docs":["real-05"],"expected":"uncertain","note":"摘录只说老师判断有抑郁症状、不似内源并建议运动日照，没有后续确诊信息。"}
+{"id":"b728","category":"unanswerable","question":"我那次国网培训结束后，最后有没有考上？","gold_docs":[],"expected":"refuse","note":"摘录只写在保定参加国网培训，未提考试结果。"}
+{"id":"b729","category":"unanswerable","question":"我买的俄军军粮四号餐里都装了些什么？","gold_docs":[],"expected":"refuse","note":"摘录只介绍五号餐内容，未写四号餐。"}
+{"id":"b730","category":"unanswerable","question":"我超频测试最后把显卡核心频率稳定在了多少？","gold_docs":[],"expected":"refuse","note":"摘录只交代测试平台和软件，没有给超频结果。"}

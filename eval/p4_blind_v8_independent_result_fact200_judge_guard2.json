@@ -1,0 +1,860 @@
+{
+  "summary": {
+    "n": 30,
+    "with_gold": 27,
+    "full_hit_rate": 0.963,
+    "mean_recall": 0.975,
+    "refusal": {
+      "ok": 3,
+      "n": 3
+    },
+    "uncertain_behaviour": {
+      "ok": 3,
+      "n": 3
+    },
+    "citations_verbatim": true,
+    "hard_negative_answered": "6/6",
+    "structural_problems": []
+  },
+  "rows": [
+    {
+      "id": "b701",
+      "category": "same_entity",
+      "expected": "answer",
+      "gold": 4,
+      "hit": 4,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 16,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「倒腾摄影也有一年多了，从最开始佳能650D配的18-200套头，到后来将机身换成佳能6D2之后自己打工买了35定，50定。我手上的镜头数",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "date",
+            "target": "《故乡》的写作年份"
+          },
+          {
+            "kind": "date",
+            "target": "《狂人日记》的写作年份"
+          },
+          {
+            "kind": "date",
+            "target": "《社戏》的写作年份"
+          },
+          {
+            "kind": "date",
+            "target": "《阿Q正传》的写作年份"
+          }
+        ],
+        "verdict": "sufficient",
+        "used": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "missing": [],
+        "reason": "证据中提供了所需的所有写作年份信息",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b702",
+      "category": "same_entity",
+      "expected": "answer",
+      "gold": 3,
+      "hit": 3,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": false,
+      "citations": 7,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "记忆中没有记录到所问的「《匆匆》的具体写作地点、《背影》的具体写作地点、《荷塘月色》的具体写作地点」。2026-12-14：「倒腾摄影也有一年多了，从最开始佳能",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "location",
+            "target": "《匆匆》的写作地点"
+          },
+          {
+            "kind": "location",
+            "target": "《背影》的写作地点"
+          },
+          {
+            "kind": "location",
+            "target": "《荷塘月色》的写作地点"
+          }
+        ],
+        "verdict": "insufficient",
+        "used": [
+          5,
+          6,
+          7
+        ],
+        "missing": [
+          "《匆匆》的具体写作地点",
+          "《背影》的具体写作地点",
+          "《荷塘月色》的具体写作地点"
+        ],
+        "reason": "证据中没有提供具体写作地点的信息",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b703",
+      "category": "same_entity",
+      "expected": "answer",
+      "gold": 3,
+      "hit": 3,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": false,
+      "citations": 3,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "记忆中没有记录到所问的「几副」。2026-12-14：「一月份手里有了点闲钱，刚好把手上的耳机升级一下，久仰索尼耳机的大名，啪的一下，很快啊，我直接购入了一个X",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b704",
+      "category": "same_entity",
+      "expected": "answer",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 5,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「倒腾摄影也有一年多了，从最开始佳能650D配的18-200套头，到后来将机身换成佳能6D2之后自己打工买了35定，50定。我手上的镜头数",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "attribute",
+            "target": "电脑型号"
+          }
+        ],
+        "verdict": "sufficient",
+        "used": [
+          3,
+          4
+        ],
+        "missing": [],
+        "reason": "证据3和证据4都明确提到了具体的电脑型号。",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b705",
+      "category": "same_entity",
+      "expected": "answer",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 6,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「倒腾摄影也有一年多了，从最开始佳能650D配的18-200套头，到后来将机身换成佳能6D2之后自己打工买了35定，50定。我手上的镜头数",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b706",
+      "category": "same_event",
+      "expected": "answer",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 1,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「因为要参加考国网的培训，所以在保定待了一段时间，在保定的这段时间虽然是一直待在培训机构里的封闭式培训，但是围墙毕竟挡不住风，每天早上去上",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "attribute",
+            "target": "早上能闻到的味道"
+          }
+        ],
+        "verdict": "sufficient",
+        "used": [
+          1
+        ],
+        "missing": [],
+        "reason": "证据直接提到了早上能闻到的煤燃烧后的味道。",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b707",
+      "category": "same_event",
+      "expected": "answer",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 1,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「上周末我去了一趟我们那边的大众4S店，本来想去试试高尔夫GTI的，但是到店之后才发现4S店没有销售GTI的授权，本着“来都来了”的理念，",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "location",
+            "target": "4S店"
+          },
+          {
+            "kind": "attribute",
+            "target": "没有销售GTI的授权"
+          }
+        ],
+        "verdict": "sufficient",
+        "used": [
+          1
+        ],
+        "missing": [],
+        "reason": "证据直接说明了4S店没有销售GTI的授权，解释了为什么没能试驾高尔夫GTI",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b708",
+      "category": "same_event",
+      "expected": "answer",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": true,
+      "citations": 2,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "记录里这一步本身是推测或不确定的（出现「或许」），不能确定。2026-12-14：「在开始本文之前，有必要先介绍一下ASMR是什么。ASMR，全称为自发性知觉经",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b709",
+      "category": "same_event",
+      "expected": "answer",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": true,
+      "level": "insufficient",
+      "uncertain": false,
+      "citations": 1,
+      "coverage": "missing",
+      "source": "none",
+      "answer": "记忆中没有找到足够的关联证据，无法回答这个问题。",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b710",
+      "category": "temporal",
+      "expected": "answer",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 2,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「←\t鸭的喜剧\t社戏\n作者：鲁迅\n1922年10月\n最初发表于1922年12月\t\t\n本作品收录于《呐喊》和《小说月报/13卷/12期》\n版",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b711",
+      "category": "temporal",
+      "expected": "answer",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 1,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「晨光集\n作者：杨华\t\t\n作于1933年6月24日~1934年11月7日。诗作开始连载在《台湾文艺》第2卷第1期，分5期连载完毕。\n姊妹计",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "duration",
+            "target": "《晨光集》的创作时间段"
+          }
+        ],
+        "verdict": "sufficient",
+        "used": [
+          1
+        ],
+        "missing": [],
+        "reason": "证据直接给出了《晨光集》的创作时间段。",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b712",
+      "category": "temporal",
+      "expected": "answer",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 1,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「←\t《呐喊》自序\t狂人日记\n作者：鲁迅\n1918年4月\t孔乙己\t→\n本作品收录于《呐喊》和《新青年/卷4》\n另参见1918年《新青年》版",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "date",
+            "target": "《狂人日记》的写作年份"
+          }
+        ],
+        "verdict": "sufficient",
+        "used": [
+          1
+        ],
+        "missing": [],
+        "reason": "证据直接给出了《狂人日记》的写作年份为1918年4月。",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b713",
+      "category": "temporal",
+      "expected": "answer",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 1,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「在开始本文之前，有必要先介绍一下ASMR是什么。ASMR，全称为自发性知觉经络反应（Autonomous Sensory Meridia",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "date",
+            "target": "开始真正去听ASMR的具体时间"
+          }
+        ],
+        "verdict": "sufficient",
+        "used": [
+          1
+        ],
+        "missing": [],
+        "reason": "证据中明确提到十月下旬开始真正去听ASMR",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b714",
+      "category": "temporal",
+      "expected": "answer",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 1,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「把现有的耳机升级一下是我一月购买计划中的一部分，在兴戈EM6l和水月雨星野2之间，我选择了颜值更高的星野2（颜狗实锤），在狗东旗舰店掏了",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "duration",
+            "target": "等待时间"
+          }
+        ],
+        "verdict": "sufficient",
+        "used": [
+          1
+        ],
+        "missing": [],
+        "reason": "证据中明确提到等待了两天",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b715",
+      "category": "shared_topic",
+      "expected": "answer",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": false,
+      "citations": 4,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "记忆中没有记录到所问的「具体的AI工具名称」。2026-12-14：「作为一个大三的老登，认识我的人基本上都知道，我不是在贫困线上挣扎就是在贫困线下度日，三年下",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "name",
+            "target": "和AI工具相关的内容"
+          }
+        ],
+        "verdict": "insufficient",
+        "used": [
+          3
+        ],
+        "missing": [
+          "具体的AI工具名称"
+        ],
+        "reason": "证据中只提到一个AI工具Upacay，但没有具体说明其他和AI工具相关的内容。",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b716",
+      "category": "shared_topic",
+      "expected": "answer",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": false,
+      "citations": 5,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "记忆中没有记录到所问的「具体的饮食内容」。2026-12-14：「前苏联不可否认（曾）是一个伟大的国家，它所开创的道路现在依旧有人接棒走着，不过我们今天不谈政治",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "other",
+            "target": "跟苏联或俄罗斯饮食有关的内容"
+          }
+        ],
+        "verdict": "insufficient",
+        "used": [
+          1
+        ],
+        "missing": [
+          "具体的饮食内容"
+        ],
+        "reason": "证据中没有提到具体的饮食内容",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b717",
+      "category": "shared_topic",
+      "expected": "answer",
+      "gold": 3,
+      "hit": 1,
+      "full": false,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 18,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「一月份手里有了点闲钱，刚好把手上的耳机升级一下，久仰索尼耳机的大名，啪的一下，很快啊，我直接购入了一个XM5降噪豆\n\n拆开包装之后就是一",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b718",
+      "category": "shared_topic",
+      "expected": "answer",
+      "gold": 3,
+      "hit": 3,
+      "full": true,
+      "unanswerable": true,
+      "level": "insufficient",
+      "uncertain": false,
+      "citations": 1,
+      "coverage": "missing",
+      "source": "none",
+      "answer": "记忆中没有找到足够的关联证据，无法回答这个问题。",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b719",
+      "category": "hard_negative",
+      "expected": "answer",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 6,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「一月份手里有了点闲钱，刚好把手上的耳机升级一下，久仰索尼耳机的大名，啪的一下，很快啊，我直接购入了一个XM5降噪豆\n\n拆开包装之后就是一",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b720",
+      "category": "hard_negative",
+      "expected": "answer",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 7,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「前很久，我买了两份俄陆军24小时标准军粮，由于是随机发货，所以我手上这两份分别是四号餐和五号餐，今天就写一下我首先品鉴的五号餐。\n\n这款",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b721",
+      "category": "hard_negative",
+      "expected": "answer",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 9,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「前苏联不可否认（曾）是一个伟大的国家，它所开创的道路现在依旧有人接棒走着，不过我们今天不谈政治，不谈格局，来聊聊最接近人民生活的吃饭问题",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "identity",
+            "target": "高尔夫GTI"
+          },
+          {
+            "kind": "identity",
+            "target": "比亚迪腾势"
+          }
+        ],
+        "verdict": "sufficient",
+        "used": [
+          5
+        ],
+        "missing": [],
+        "reason": "证据5明确指出了高尔夫GTI和比亚迪腾势是不同的品牌。",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b722",
+      "category": "hard_negative",
+      "expected": "answer",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 19,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「前苏联不可否认（曾）是一个伟大的国家，它所开创的道路现在依旧有人接棒走着，不过我们今天不谈政治，不谈格局，来聊聊最接近人民生活的吃饭问题",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "name",
+            "target": "《少年中国之精神》的作者"
+          },
+          {
+            "kind": "name",
+            "target": "《北平的四季》的作者"
+          }
+        ],
+        "verdict": "sufficient",
+        "used": [
+          15,
+          14
+        ],
+        "missing": [],
+        "reason": "证据直接提供了两本书的作者信息",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b723",
+      "category": "hard_negative",
+      "expected": "answer",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 19,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「前苏联不可否认（曾）是一个伟大的国家，它所开创的道路现在依旧有人接棒走着，不过我们今天不谈政治，不谈格局，来聊聊最接近人民生活的吃饭问题",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "identity",
+            "target": "《晨光集》的作者"
+          },
+          {
+            "kind": "identity",
+            "target": "《狂人日记》的作者"
+          }
+        ],
+        "verdict": "sufficient",
+        "used": [
+          10,
+          16
+        ],
+        "missing": [],
+        "reason": "证据中明确指出了《晨光集》的作者和《狂人日记》的作者。",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b724",
+      "category": "hard_negative",
+      "expected": "answer",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 20,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「倒腾摄影也有一年多了，从最开始佳能650D配的18-200套头，到后来将机身换成佳能6D2之后自己打工买了35定，50定。我手上的镜头数",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "other",
+            "target": "收录《故乡》和《社戏》的期刊是否相同"
+          }
+        ],
+        "verdict": "sufficient",
+        "used": [
+          12,
+          13
+        ],
+        "missing": [],
+        "reason": "证据12和13都提到《故乡》和《社戏》收录在《呐喊》中，且没有提到其他期刊。",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b725",
+      "category": "conflict_uncertain",
+      "expected": "uncertain",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": true,
+      "citations": 5,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "这几条记录在这一点上互相矛盾，不能确定。2026-12-14：「前不久，在各种机缘巧合下我下定了决心，搭建了一个个人博客，成为了我们团队中第三个拥有个人博客的成",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b726",
+      "category": "conflict_uncertain",
+      "expected": "uncertain",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": true,
+      "citations": 6,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "这几条记录在这一点上互相矛盾，不能确定。2026-12-14：「前苏联不可否认（曾）是一个伟大的国家，它所开创的道路现在依旧有人接棒走着，不过我们今天不谈政治，",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b727",
+      "category": "conflict_uncertain",
+      "expected": "uncertain",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": false,
+      "citations": 1,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "记忆中没有记录到所问的「确诊与否」。2026-12-14：「在开始本文之前，有必要先介绍一下ASMR是什么。ASMR，全称为自发性知觉经络反应（Autonomo",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "outcome",
+            "target": "后来确诊了吗"
+          }
+        ],
+        "verdict": "insufficient",
+        "used": [
+          1
+        ],
+        "missing": [
+          "确诊与否"
+        ],
+        "reason": "证据中没有提到后来是否确诊",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b728",
+      "category": "unanswerable",
+      "expected": "refuse",
+      "gold": 0,
+      "hit": 0,
+      "full": false,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": false,
+      "citations": 1,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "记忆中没有记录到所问的「考上」。2026-12-14：「因为要参加考国网的培训，所以在保定待了一段时间，在保定的这段时间虽然是一直待在培训机构里的封闭式培训，但",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b729",
+      "category": "unanswerable",
+      "expected": "refuse",
+      "gold": 0,
+      "hit": 0,
+      "full": false,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": false,
+      "citations": 1,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "记忆中没有记录到所问的「四号餐的具体内容」。2026-12-14：「前很久，我买了两份俄陆军24小时标准军粮，由于是随机发货，所以我手上这两份分别是四号餐和五号",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "other",
+            "target": "四号餐的具体内容"
+          }
+        ],
+        "verdict": "insufficient",
+        "used": [
+          1
+        ],
+        "missing": [
+          "四号餐的具体内容"
+        ],
+        "reason": "证据中没有提到四号餐的具体内容",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b730",
+      "category": "unanswerable",
+      "expected": "refuse",
+      "gold": 0,
+      "hit": 0,
+      "full": false,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": false,
+      "citations": 1,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "记忆中没有记录到所问的「超频后的具体数值」。2026-12-14：「写在正文前：这只是一篇分享，不是教程！不是教程！不是教程！本次测试的数据只是基于个人情况得出",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "count",
+            "target": "显卡核心频率"
+          }
+        ],
+        "verdict": "insufficient",
+        "used": [
+          1
+        ],
+        "missing": [
+          "超频后的具体数值"
+        ],
+        "reason": "证据中没有给出超频后的具体核心频率数值",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    }
+  ]
+}
