@@ -1,0 +1,707 @@
+{
+  "summary": {
+    "n": 30,
+    "with_gold": 27,
+    "full_hit_rate": 0.926,
+    "mean_recall": 0.963,
+    "refusal": {
+      "ok": 2,
+      "n": 3
+    },
+    "uncertain_behaviour": {
+      "ok": 9,
+      "n": 9
+    },
+    "citations_verbatim": true,
+    "hard_negative_answered": "6/6",
+    "structural_problems": []
+  },
+  "rows": [
+    {
+      "id": "b01",
+      "category": "same_entity",
+      "expected": "answer",
+      "gold": 3,
+      "hit": 3,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": false,
+      "citations": 13,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "记忆中没有记录到所问的「具体的写作风格、写的内容主题」。2026-12-14：「前苏联不可否认（曾）是一个伟大的国家，它所开创的道路现在依旧有人接棒走着，不过我",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "identity",
+            "target": "写影评的那篇、写军粮试吃的那篇，还有写自己搭博客的那篇，是同一个人写的吗"
+          }
+        ],
+        "verdict": "insufficient",
+        "used": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "missing": [
+          "具体的写作风格",
+          "写的内容主题"
+        ],
+        "reason": "证据中没有提供足够的信息来判断这些文章是否由同一个人所写。",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b02",
+      "category": "same_entity",
+      "expected": "answer",
+      "gold": 4,
+      "hit": 4,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": true,
+      "citations": 13,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "现有证据不能确认它们是不是同一个（狂人日記、阿Q正傳、故鄉、社戲）。2026-12-14：「前苏联不可否认（曾）是一个伟大的国家，它所开创的道路现在依旧有人接棒",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b03",
+      "category": "same_entity",
+      "expected": "answer",
+      "gold": 3,
+      "hit": 3,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": true,
+      "citations": 13,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "现有证据不能确认它们是不是同一个（荷塘月色、匆匆、背影）。2026-12-14：「作为一个大三的老登，认识我的人基本上都知道，我不是在贫困线上挣扎就是在贫困线下",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b04",
+      "category": "same_entity",
+      "expected": "uncertain",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": true,
+      "citations": 12,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "现有证据不能确认它们是不是同一个（相关记录）。2026-12-14：「倒腾摄影也有一年多了，从最开始佳能650D配的18-200套头，到后来将机身换成佳能6D2",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b05",
+      "category": "same_entity",
+      "expected": "uncertain",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": true,
+      "citations": 20,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "现有证据不能确认它们是不是同一个（故鄉、社戲）。2026-12-14：「倒腾摄影也有一年多了，从最开始佳能650D配的18-200套头，到后来将机身换成佳能6D",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b06",
+      "category": "same_event",
+      "expected": "answer",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": true,
+      "citations": 8,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "现有证据不能确认它们是不是同一个（相关记录）。2026-12-14：「作为一个大三的老登，认识我的人基本上都知道，我不是在贫困线上挣扎就是在贫困线下度日，三年下",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b07",
+      "category": "same_event",
+      "expected": "uncertain",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": true,
+      "citations": 11,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "现有证据不能确认它们是不是同一个（相关记录）。2026-12-14：「作为一个大三的老登，认识我的人基本上都知道，我不是在贫困线上挣扎就是在贫困线下度日，三年下",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b08",
+      "category": "same_event",
+      "expected": "answer",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": true,
+      "citations": 8,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "现有证据不能确认它们是不是同一个（相关记录）。2026-12-14：「前苏联不可否认（曾）是一个伟大的国家，它所开创的道路现在依旧有人接棒走着，不过我们今天不谈",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b09",
+      "category": "same_event",
+      "expected": "answer",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": true,
+      "citations": 8,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "现有证据不能确认它们是不是同一个（相关记录）。2026-12-14：「一月份手里有了点闲钱，刚好把手上的耳机升级一下，久仰索尼耳机的大名，啪的一下，很快啊，我直",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b10",
+      "category": "temporal",
+      "expected": "answer",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 16,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「倒腾摄影也有一年多了，从最开始佳能650D配的18-200套头，到后来将机身换成佳能6D2之后自己打工买了35定，50定。我手上的镜头数",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "attribute",
+            "target": "相机使用顺序"
+          }
+        ],
+        "verdict": "sufficient",
+        "used": [
+          1
+        ],
+        "missing": [],
+        "reason": "证据1明确提到了从650D更换到6D2的过程，足以回答问题。",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b11",
+      "category": "temporal",
+      "expected": "answer",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": false,
+      "citations": 9,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "记忆中没有记录到所问的「哪个游戏本先到手」。2026-12-14：「倒腾摄影也有一年多了，从最开始佳能650D配的18-200套头，到后来将机身换成佳能6D2之",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "date",
+            "target": "哪个先到手"
+          }
+        ],
+        "verdict": "insufficient",
+        "used": [
+          4
+        ],
+        "missing": [
+          "哪个游戏本先到手"
+        ],
+        "reason": "证据4提到了游戏本和上网课笔记本，但没有明确哪个先到手。",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b12",
+      "category": "temporal",
+      "expected": "uncertain",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": true,
+      "citations": 3,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "现有记录没有足够的时间证据，无法排出先后。2026-12-14：「前很久，我买了两份俄陆军24小时标准军粮，由于是随机发货，所以我手上这两份分别是四号餐和五号餐",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b13",
+      "category": "temporal",
+      "expected": "uncertain",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": true,
+      "citations": 4,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "现有记录没有足够的时间证据，无法排出先后。2026-12-14：「一月份手里有了点闲钱，刚好把手上的耳机升级一下，久仰索尼耳机的大名，啪的一下，很快啊，我直接购",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b14",
+      "category": "temporal",
+      "expected": "uncertain",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": true,
+      "citations": 2,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "现有记录没有足够的时间证据，无法排出先后。2026-12-14：「荷塘月色\n作者：朱自清　1927年\t\t\n1927年7月，北京清华园\n姊妹计划: 百科·数据项\n",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b15",
+      "category": "shared_topic",
+      "expected": "answer",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": true,
+      "level": "insufficient",
+      "uncertain": false,
+      "citations": 1,
+      "coverage": "missing",
+      "source": "none",
+      "answer": "记忆中没有找到足够的关联证据，无法回答这个问题。",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b16",
+      "category": "shared_topic",
+      "expected": "answer",
+      "gold": 3,
+      "hit": 2,
+      "full": false,
+      "unanswerable": true,
+      "level": "insufficient",
+      "uncertain": false,
+      "citations": 1,
+      "coverage": "missing",
+      "source": "none",
+      "answer": "记忆中没有找到足够的关联证据，无法回答这个问题。",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b17",
+      "category": "shared_topic",
+      "expected": "answer",
+      "gold": 3,
+      "hit": 1,
+      "full": false,
+      "unanswerable": true,
+      "level": "insufficient",
+      "uncertain": false,
+      "citations": 1,
+      "coverage": "missing",
+      "source": "none",
+      "answer": "记忆中没有找到足够的关联证据，无法回答这个问题。",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b18",
+      "category": "shared_topic",
+      "expected": "answer",
+      "gold": 4,
+      "hit": 4,
+      "full": true,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 2,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「作为一个大三的老登，认识我的人基本上都知道，我不是在贫困线上挣扎就是在贫困线下度日，三年下来花在各种数码电子产品和购置游戏的钱林林总总却",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "other",
+            "target": "购买或开箱数码产品"
+          }
+        ],
+        "verdict": "sufficient",
+        "used": [
+          1,
+          2
+        ],
+        "missing": [],
+        "reason": "证据1提到了购买数码产品，证据2提到了开箱数码产品。",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b19",
+      "category": "hard_negative",
+      "expected": "answer",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": false,
+      "citations": 7,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "记忆中没有记录到所问的「四号餐和五号餐的具体内容或对比」。2026-12-14：「前很久，我买了两份俄陆军24小时标准军粮，由于是随机发货，所以我手上这两份分别",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "attribute",
+            "target": "四号餐和五号餐是否是同一种餐"
+          }
+        ],
+        "verdict": "insufficient",
+        "used": [
+          1
+        ],
+        "missing": [
+          "四号餐和五号餐的具体内容或对比"
+        ],
+        "reason": "证据中没有提到四号餐和五号餐的具体内容或对比，无法判断是否是同一种餐。",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b20",
+      "category": "hard_negative",
+      "expected": "answer",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": false,
+      "citations": 16,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "记忆中没有记录到所问的「650D和6D2是否为同一台相机的具体信息」。2026-12-14：「倒腾摄影也有一年多了，从最开始佳能650D配的18-200套头，到",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "attribute",
+            "target": "650D和6D2是否为同一台相机"
+          }
+        ],
+        "verdict": "insufficient",
+        "used": [
+          1
+        ],
+        "missing": [
+          "650D和6D2是否为同一台相机的具体信息"
+        ],
+        "reason": "证据中没有提到650D和6D2是否为同一台相机的信息",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b21",
+      "category": "hard_negative",
+      "expected": "answer",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": true,
+      "citations": 16,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "现有证据不能确认它们是不是同一个（狂人日記、阿Q正傳）。2026-12-14：「前苏联不可否认（曾）是一个伟大的国家，它所开创的道路现在依旧有人接棒走着，不过我",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b22",
+      "category": "hard_negative",
+      "expected": "answer",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": false,
+      "citations": 3,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "记忆中没有记录到所问的「证据2说明《背影》是写父亲的背影，但未明确指出是否就是朱自清本人。」。2026-12-14：「荷塘月色\n作者：朱自清　1927年\t\t\n1",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "identity",
+            "target": "《背影》里着力描写的那个人"
+          }
+        ],
+        "verdict": "insufficient",
+        "used": [
+          1,
+          2
+        ],
+        "missing": [
+          "证据2说明《背影》是写父亲的背影，但未明确指出是否就是朱自清本人。"
+        ],
+        "reason": "证据1和2均未直接说明《背影》里着力描写的那个人是否就是朱自清本人。",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b23",
+      "category": "hard_negative",
+      "expected": "answer",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": false,
+      "citations": 9,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "记忆中没有记录到所问的「证据没有提到原来那两副耳机和这次买的耳机的具体型号或特征，无法判断是否是同一副」。2026-12-14：「一月份手里有了点闲钱，刚好把手",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "attribute",
+            "target": "原来那两副耳机和这次买的是否是同一副"
+          }
+        ],
+        "verdict": "insufficient",
+        "used": [
+          1
+        ],
+        "missing": [
+          "证据没有提到原来那两副耳机和这次买的耳机的具体型号或特征，无法判断是否是同一副"
+        ],
+        "reason": "证据中没有提及原来耳机的具体信息",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b24",
+      "category": "hard_negative",
+      "expected": "answer",
+      "gold": 3,
+      "hit": 3,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": true,
+      "citations": 11,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "现有证据不能确认它们是不是同一个（少年中國之精神、北平的四季、晨光集）。2026-12-14：「前很久，我买了两份俄陆军24小时标准军粮，由于是随机发货，所以我",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b25",
+      "category": "conflict_uncertain",
+      "expected": "uncertain",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": true,
+      "citations": 8,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "现有证据不能确认它们是不是同一个（相关记录）。2026-12-14：「倒腾摄影也有一年多了，从最开始佳能650D配的18-200套头，到后来将机身换成佳能6D2",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b26",
+      "category": "conflict_uncertain",
+      "expected": "uncertain",
+      "gold": 2,
+      "hit": 2,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": true,
+      "citations": 3,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "这几条记录在这一点上互相矛盾，不能确定。2026-12-14：「一月份手里有了点闲钱，刚好把手上的耳机升级一下，久仰索尼耳机的大名，啪的一下，很快啊，我直接购入",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b27",
+      "category": "conflict_uncertain",
+      "expected": "uncertain",
+      "gold": 1,
+      "hit": 1,
+      "full": true,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": false,
+      "citations": 1,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "记忆中没有记录到所问的「多久」。2026-12-14：「因为要参加考国网的培训，所以在保定待了一段时间，在保定的这段时间虽然是一直待在培训机构里的封闭式培训，但",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b28",
+      "category": "unanswerable",
+      "expected": "refuse",
+      "gold": 0,
+      "hit": 0,
+      "full": false,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": false,
+      "citations": 1,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "记忆中没有记录到所问的「具体的出生日期」。2026-12-14：「晨光集\n作者：杨华\t\t\n作于1933年6月24日~1934年11月7日。诗作开始连载在《台湾文",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "date",
+            "target": "作者的生日"
+          }
+        ],
+        "verdict": "insufficient",
+        "used": [
+          1
+        ],
+        "missing": [
+          "具体的出生日期"
+        ],
+        "reason": "证据中没有提到作者的具体出生日期",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    },
+    {
+      "id": "b29",
+      "category": "unanswerable",
+      "expected": "refuse",
+      "gold": 0,
+      "hit": 0,
+      "full": false,
+      "unanswerable": false,
+      "level": "partial",
+      "uncertain": false,
+      "citations": 1,
+      "coverage": "partial",
+      "source": "memory",
+      "answer": "记忆中没有记录到所问的「出生」。2026-12-14：「晨光集\n作者：杨华\t\t\n作于1933年6月24日~1934年11月7日。诗作开始连载在《台湾文艺》第2卷",
+      "verbatim": true,
+      "judge": null
+    },
+    {
+      "id": "b30",
+      "category": "unanswerable",
+      "expected": "refuse",
+      "gold": 0,
+      "hit": 0,
+      "full": false,
+      "unanswerable": false,
+      "level": "full",
+      "uncertain": false,
+      "citations": 3,
+      "coverage": "full",
+      "source": "memory",
+      "answer": "2026-12-14：「荷塘月色\n作者：朱自清　1927年\t\t\n1927年7月，北京清华园\n姊妹计划: 百科·数据项\n\n​这几天心里颇不宁静。今晚在院子里坐着乘",
+      "verbatim": true,
+      "judge": {
+        "slots": [
+          {
+            "kind": "date",
+            "target": "最早发表的时间"
+          }
+        ],
+        "verdict": "sufficient",
+        "used": [
+          3
+        ],
+        "missing": [],
+        "reason": "证据3直接给出了《匆匆》的最早发表时间。",
+        "model": "qwen2.5-7b-instruct-q4_k_m",
+        "prompt_version": "judge-1/v2"
+      }
+    }
+  ]
+}
