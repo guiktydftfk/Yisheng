@@ -15,7 +15,7 @@ from __future__ import annotations
 from typing import Any
 
 from yisheng import config
-from yisheng.services import read_service
+from yisheng.services import evidence_judge, read_service
 from yisheng.system import associations, entity_rules, type_rules
 from yisheng.system import sql as store_sql
 
@@ -215,6 +215,7 @@ def ask(
     limit: int | None = None,
     max_hops: int = 1,
     history: list[str] | None = None,
+    provider: Any = None,
 ) -> dict:
     """带关联扩展的读路径（模板回答；不新增端点，供 /ask 内部复用）。"""
     q = (query or "").strip()
@@ -405,6 +406,7 @@ def ask(
                 "scanned": len(ids),
             }
 
+    reason: str | None = None
     if judgement["uncertain"]:
         if judgement["edges"] and all(
             edge["relation"] == "temporal_overlap" for edge in expanded["edges"]
@@ -427,8 +429,34 @@ def ask(
             judgement["level"] = "partial"
             coverage = "partial"
         else:
-            answer = read_service._render(ordered)
-            coverage = "full"
+            # 证据充分性判定（B 方案）：只收紧、不放宽；失败/关闭 → 原模板
+            judge = None
+            if config.LLM_JUDGE_ENABLED:
+                try:
+                    from ..llm.provider import build_default_provider
+
+                    judge_provider = provider if provider is not None else build_default_provider()
+                except Exception:  # noqa: BLE001 - 模型不可用不影响读路径
+                    judge_provider = None
+                judge = evidence_judge.judge(judge_provider, query=q, citations=ordered)
+            if judge is not None:
+                judgement = {**judgement, "evidence_judge": judge}
+            if judge is not None and judge["verdict"] == "insufficient":
+                missing = "、".join(judge.get("missing") or []) or "所问信息"
+                answer = f"记忆中没有记录到所问的「{missing}」。" + read_service._render(ordered)
+                judgement = {**judgement, "level": "partial", "reason": "judge_insufficient"}
+                coverage = "partial"
+                reason = "judge_insufficient"
+            elif judge is not None and judge["verdict"] == "uncertain":
+                answer = "现有证据不足以确定答案。" + read_service._render(ordered)
+                judgement = {
+                    **judgement, "level": "partial", "uncertain": True, "reason": "judge_uncertain",
+                }
+                coverage = "partial"
+                reason = "judge_uncertain"
+            else:
+                answer = read_service._render(ordered)
+                coverage = "full"
 
     return {
         "mode": "template",
@@ -440,7 +468,7 @@ def ask(
         "uncertain": judgement["uncertain"],
         "memory_coverage": coverage,
         "answer_source": "memory",
-        "reason": None,
+        "reason": reason,
         "tokens": tokens,
         "scanned": len(ids),
     }

@@ -237,6 +237,13 @@ INTERPRETATION_MAX_DROP_RATIO: float = float(
 # 不唯一 → 该条被丢弃（计入 dropped_items），而不是随便取第一处。
 LLM_REQUIRE_UNIQUE_SPAN: bool = os.environ.get("YISHENG_LLM_UNIQUE_SPAN", "1") == "1"
 
+# 证据充分性判定（B 方案，2026-12-14）：让模型只做「问题→属性槽位 + 证据是否足够」，
+# 不写答案。默认关闭；打开后只在规则本来会作答时做"收紧"（insufficient/uncertain），
+# 不会把规则的拒答/不确定放宽。模型或 JSON 解析失败 → 回退原逻辑。
+LLM_JUDGE_ENABLED: bool = os.environ.get("YISHENG_LLM_JUDGE", "0") == "1"
+LLM_JUDGE_MAX_EVIDENCE: int = int(os.environ.get("YISHENG_LLM_JUDGE_EVIDENCE", "10"))
+LLM_JUDGE_PROMPT_VERSION = "judge-1/v2"
+
 # 列表返回轻量字段（不返回 content 全文）：
 # 完整 content 只能通过 GET /experiences/{id} 获取。
 # 为什么：最坏情况下单页 limit=100 × 100,000 字符 = 1,000 万字符（UTF-8 可达 ~40MB）。

@@ -254,3 +254,103 @@ def test_conflicting_question_says_contradiction(db_path):
         conn.close()
 
 
+class _FakeJudge:
+    """假 provider：只返回固定 JSON，不依赖真实模型。"""
+
+    def __init__(self, text: str):
+        self.text = text
+
+    def generate(self, request):
+        from types import SimpleNamespace
+
+        return SimpleNamespace(text=self.text, model="fake", provider="fake", latency_ms=0)
+
+
+def test_evidence_judge_disabled_or_missing(db_path):
+    from yisheng.services import evidence_judge
+
+    assert evidence_judge.judge(None, query="q", citations=[{"quote": "x"}]) is None
+    assert evidence_judge.judge(_FakeJudge("{}"), query="q", citations=[]) is None
+
+
+def test_judge_insufficient_downgrades(db_path, monkeypatch):
+    from yisheng import config
+
+    monkeypatch.setattr(config, "LLM_JUDGE_ENABLED", True)
+    conn, _ = _seed(db_path)
+    sysconn = _sys(db_path)
+    try:
+        provider = _FakeJudge(
+            '{"slots":[{"kind":"attribute","target":"耳机价格"}],"verdict":"insufficient",'
+            '"used":[],"missing":["价格"],"reason":"证据里没有价格"}'
+        )
+        result = association_read.ask(conn, sysconn, "一月买耳机花了不少钱", provider=provider)
+        assert "记忆中没有记录到所问的" in result["answer"]
+        assert result["memory_coverage"] == "partial"
+        assert result["uncertain"] is False
+        assert result["sufficiency"]["evidence_judge"]["verdict"] == "insufficient"
+    finally:
+        sysconn.close()
+        conn.close()
+
+
+def test_judge_uncertain_marks_uncertain(db_path, monkeypatch):
+    from yisheng import config
+
+    monkeypatch.setattr(config, "LLM_JUDGE_ENABLED", True)
+    conn, _ = _seed(db_path)
+    sysconn = _sys(db_path)
+    try:
+        provider = _FakeJudge(
+            '{"slots":[{"kind":"identity","target":"耳机"}],"verdict":"uncertain",'
+            '"used":[1],"missing":[],"reason":"两条记录指代不同"}'
+        )
+        result = association_read.ask(conn, sysconn, "一月买耳机花了不少钱", provider=provider)
+        assert result["uncertain"] is True
+        assert "不足以确定" in result["answer"]
+        assert result["memory_coverage"] == "partial"
+    finally:
+        sysconn.close()
+        conn.close()
+
+
+def test_judge_sufficient_keeps_answer(db_path, monkeypatch):
+    from yisheng import config
+
+    monkeypatch.setattr(config, "LLM_JUDGE_ENABLED", True)
+    conn, _ = _seed(db_path)
+    sysconn = _sys(db_path)
+    try:
+        provider = _FakeJudge(
+            '{"slots":[{"kind":"date","target":"购买时间"}],"verdict":"sufficient",'
+            '"used":[1],"missing":[],"reason":"证据明确"}'
+        )
+        result = association_read.ask(conn, sysconn, "一月买耳机花了不少钱", provider=provider)
+        assert result["citations"]
+        assert result["memory_coverage"] == "full"
+        assert result["reason"] is None
+        assert result["sufficiency"]["evidence_judge"]["verdict"] == "sufficient"
+    finally:
+        sysconn.close()
+        conn.close()
+
+
+def test_judge_invalid_json_falls_back(db_path, monkeypatch):
+    from yisheng import config
+
+    monkeypatch.setattr(config, "LLM_JUDGE_ENABLED", True)
+    conn, _ = _seed(db_path)
+    sysconn = _sys(db_path)
+    try:
+        result = association_read.ask(
+            conn, sysconn, "一月买耳机花了不少钱", provider=_FakeJudge("这不是 JSON")
+        )
+        assert result["citations"]
+        assert result["memory_coverage"] == "full"
+        assert "evidence_judge" not in result["sufficiency"]
+    finally:
+        sysconn.close()
+        conn.close()
+
+
+

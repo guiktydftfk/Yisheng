@@ -1,0 +1,413 @@
+{
+  "prompt_v1": {
+    "p4_blind_v1": {
+      "full_hit_rate": 0.926,
+      "mean_recall": 0.963,
+      "refusal": {
+        "ok": 3,
+        "n": 3
+      },
+      "uncertain_behaviour": {
+        "ok": 9,
+        "n": 9
+      },
+      "hard_negative_answered": "6/6",
+      "verdicts": {
+        "insufficient": 5,
+        "null": 25
+      },
+      "answer_downgraded_count": 5,
+      "answer_downgraded_ids": [
+        "b01",
+        "b10",
+        "b20",
+        "b22",
+        "b23"
+      ]
+    },
+    "p4_blind_v2_independent": {
+      "full_hit_rate": 0.926,
+      "mean_recall": 0.975,
+      "refusal": {
+        "ok": 3,
+        "n": 3
+      },
+      "uncertain_behaviour": {
+        "ok": 3,
+        "n": 3
+      },
+      "hard_negative_answered": "6/6",
+      "verdicts": {
+        "null": 10,
+        "sufficient": 9,
+        "insufficient": 11
+      },
+      "answer_downgraded_count": 11,
+      "answer_downgraded_ids": [
+        "b104",
+        "b105",
+        "b109",
+        "b110",
+        "b117",
+        "b118",
+        "b119",
+        "b120",
+        "b121",
+        "b122",
+        "b123"
+      ]
+    },
+    "p4_blind_v3_independent": {
+      "full_hit_rate": 1.0,
+      "mean_recall": 1.0,
+      "refusal": {
+        "ok": 3,
+        "n": 3
+      },
+      "uncertain_behaviour": {
+        "ok": 3,
+        "n": 3
+      },
+      "hard_negative_answered": "6/6",
+      "verdicts": {
+        "null": 14,
+        "sufficient": 3,
+        "insufficient": 13
+      },
+      "answer_downgraded_count": 12,
+      "answer_downgraded_ids": [
+        "b205",
+        "b209",
+        "b210",
+        "b212",
+        "b213",
+        "b214",
+        "b216",
+        "b217",
+        "b218",
+        "b219",
+        "b221",
+        "b224"
+      ]
+    },
+    "p4_blind_v4_independent": {
+      "full_hit_rate": 1.0,
+      "mean_recall": 1.0,
+      "refusal": {
+        "ok": 3,
+        "n": 3
+      },
+      "uncertain_behaviour": {
+        "ok": 3,
+        "n": 3
+      },
+      "hard_negative_answered": "6/6",
+      "verdicts": {
+        "null": 17,
+        "insufficient": 9,
+        "sufficient": 4
+      },
+      "answer_downgraded_count": 7,
+      "answer_downgraded_ids": [
+        "b305",
+        "b309",
+        "b310",
+        "b313",
+        "b317",
+        "b322",
+        "b323"
+      ]
+    },
+    "p4_blind_v5_independent": {
+      "full_hit_rate": 1.0,
+      "mean_recall": 1.0,
+      "refusal": {
+        "ok": 3,
+        "n": 3
+      },
+      "uncertain_behaviour": {
+        "ok": 3,
+        "n": 3
+      },
+      "hard_negative_answered": "6/6",
+      "verdicts": {
+        "insufficient": 6,
+        "null": 17,
+        "sufficient": 7
+      },
+      "answer_downgraded_count": 6,
+      "answer_downgraded_ids": [
+        "b401",
+        "b417",
+        "b420",
+        "b422",
+        "b423",
+        "b424"
+      ]
+    },
+    "p4_blind_v6_independent": {
+      "full_hit_rate": 1.0,
+      "mean_recall": 1.0,
+      "refusal": {
+        "ok": 3,
+        "n": 3
+      },
+      "uncertain_behaviour": {
+        "ok": 3,
+        "n": 3
+      },
+      "hard_negative_answered": "6/6",
+      "verdicts": {
+        "sufficient": 6,
+        "insufficient": 10,
+        "null": 14
+      },
+      "answer_downgraded_count": 10,
+      "answer_downgraded_ids": [
+        "b502",
+        "b503",
+        "b507",
+        "b508",
+        "b509",
+        "b510",
+        "b513",
+        "b515",
+        "b516",
+        "b517"
+      ]
+    },
+    "p4_blind_v7_independent": {
+      "full_hit_rate": 1.0,
+      "mean_recall": 1.0,
+      "refusal": {
+        "ok": 3,
+        "n": 3
+      },
+      "uncertain_behaviour": {
+        "ok": 1,
+        "n": 3
+      },
+      "hard_negative_answered": "6/6",
+      "verdicts": {
+        "null": 14,
+        "sufficient": 5,
+        "insufficient": 11
+      },
+      "answer_downgraded_count": 10,
+      "answer_downgraded_ids": [
+        "b604",
+        "b605",
+        "b607",
+        "b609",
+        "b610",
+        "b616",
+        "b618",
+        "b620",
+        "b621",
+        "b623"
+      ]
+    }
+  },
+  "prompt_v2": {
+    "p4_blind_v1": {
+      "full_hit_rate": 0.926,
+      "mean_recall": 0.963,
+      "refusal": {
+        "ok": 3,
+        "n": 3
+      },
+      "uncertain_behaviour": {
+        "ok": 9,
+        "n": 9
+      },
+      "hard_negative_answered": "6/6",
+      "verdicts": {
+        "insufficient": 3,
+        "null": 25,
+        "sufficient": 2
+      },
+      "answer_downgraded_count": 3,
+      "answer_downgraded_ids": [
+        "b01",
+        "b22",
+        "b23"
+      ]
+    },
+    "p4_blind_v2_independent": {
+      "full_hit_rate": 0.926,
+      "mean_recall": 0.975,
+      "refusal": {
+        "ok": 3,
+        "n": 3
+      },
+      "uncertain_behaviour": {
+        "ok": 3,
+        "n": 3
+      },
+      "hard_negative_answered": "6/6",
+      "verdicts": {
+        "null": 10,
+        "sufficient": 8,
+        "insufficient": 12
+      },
+      "answer_downgraded_count": 12,
+      "answer_downgraded_ids": [
+        "b104",
+        "b105",
+        "b109",
+        "b110",
+        "b117",
+        "b118",
+        "b119",
+        "b120",
+        "b121",
+        "b122",
+        "b123",
+        "b124"
+      ]
+    },
+    "p4_blind_v3_independent": {
+      "full_hit_rate": 1.0,
+      "mean_recall": 1.0,
+      "refusal": {
+        "ok": 3,
+        "n": 3
+      },
+      "uncertain_behaviour": {
+        "ok": 3,
+        "n": 3
+      },
+      "hard_negative_answered": "6/6",
+      "verdicts": {
+        "null": 14,
+        "insufficient": 12,
+        "sufficient": 4
+      },
+      "answer_downgraded_count": 11,
+      "answer_downgraded_ids": [
+        "b203",
+        "b205",
+        "b209",
+        "b210",
+        "b212",
+        "b213",
+        "b216",
+        "b218",
+        "b219",
+        "b221",
+        "b224"
+      ]
+    },
+    "p4_blind_v4_independent": {
+      "full_hit_rate": 1.0,
+      "mean_recall": 1.0,
+      "refusal": {
+        "ok": 3,
+        "n": 3
+      },
+      "uncertain_behaviour": {
+        "ok": 3,
+        "n": 3
+      },
+      "hard_negative_answered": "6/6",
+      "verdicts": {
+        "null": 17,
+        "insufficient": 7,
+        "sufficient": 6
+      },
+      "answer_downgraded_count": 5,
+      "answer_downgraded_ids": [
+        "b305",
+        "b309",
+        "b313",
+        "b317",
+        "b323"
+      ]
+    },
+    "p4_blind_v5_independent": {
+      "full_hit_rate": 1.0,
+      "mean_recall": 1.0,
+      "refusal": {
+        "ok": 3,
+        "n": 3
+      },
+      "uncertain_behaviour": {
+        "ok": 3,
+        "n": 3
+      },
+      "hard_negative_answered": "6/6",
+      "verdicts": {
+        "insufficient": 5,
+        "null": 17,
+        "sufficient": 8
+      },
+      "answer_downgraded_count": 5,
+      "answer_downgraded_ids": [
+        "b401",
+        "b420",
+        "b422",
+        "b423",
+        "b424"
+      ]
+    },
+    "p4_blind_v6_independent": {
+      "full_hit_rate": 1.0,
+      "mean_recall": 1.0,
+      "refusal": {
+        "ok": 3,
+        "n": 3
+      },
+      "uncertain_behaviour": {
+        "ok": 3,
+        "n": 3
+      },
+      "hard_negative_answered": "6/6",
+      "verdicts": {
+        "sufficient": 9,
+        "insufficient": 7,
+        "null": 14
+      },
+      "answer_downgraded_count": 7,
+      "answer_downgraded_ids": [
+        "b502",
+        "b507",
+        "b508",
+        "b509",
+        "b510",
+        "b516",
+        "b517"
+      ]
+    },
+    "p4_blind_v7_independent": {
+      "full_hit_rate": 1.0,
+      "mean_recall": 1.0,
+      "refusal": {
+        "ok": 3,
+        "n": 3
+      },
+      "uncertain_behaviour": {
+        "ok": 2,
+        "n": 3
+      },
+      "hard_negative_answered": "6/6",
+      "verdicts": {
+        "null": 14,
+        "sufficient": 4,
+        "insufficient": 12
+      },
+      "answer_downgraded_count": 10,
+      "answer_downgraded_ids": [
+        "b604",
+        "b605",
+        "b607",
+        "b609",
+        "b614",
+        "b616",
+        "b618",
+        "b620",
+        "b621",
+        "b623"
+      ]
+    }
+  }
+}
