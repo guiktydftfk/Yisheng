@@ -339,7 +339,7 @@
         "id": "b04",
         "ok": true,
         "level": "partial",
-        "uncertain": false
+        "uncertain": true
       },
       {
         "id": "b05",
@@ -351,7 +351,7 @@
         "id": "b07",
         "ok": true,
         "level": "partial",
-        "uncertain": false
+        "uncertain": true
       },
       {
         "id": "b12",
@@ -375,7 +375,7 @@
         "id": "b25",
         "ok": true,
         "level": "partial",
-        "uncertain": false
+        "uncertain": true
       },
       {
         "id": "b26",
@@ -547,14 +547,14 @@
   },
   "latency": {
     "bm25": {
-      "p50_ms": 7.71,
-      "p95_ms": 15.57,
-      "max_ms": 16.74
+      "p50_ms": 8.8,
+      "p95_ms": 16.74,
+      "max_ms": 19.98
     },
     "hybrid": {
-      "p50_ms": 14.27,
-      "p95_ms": 24.79,
-      "max_ms": 761.79
+      "p50_ms": 17.5,
+      "p95_ms": 30.32,
+      "max_ms": 862.34
     }
   },
   "threshold_verdict": {
@@ -576,7 +576,7 @@
     "refusal_hard_answered": [],
     "dialogue_full": 0,
     "sameness_same_detected": 0,
-    "hybrid_p50_ms": 14.27,
+    "hybrid_p50_ms": 17.5,
     "candidate_note": "seed_limit=20 在 27 篇上近饱和，候选层信号弱；答案层 answer_full 才是瓶颈"
   }
 }

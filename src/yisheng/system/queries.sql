@@ -137,7 +137,7 @@ SELECT * FROM associations
  WHERE src_kind = :kind AND src_id = :id
    AND COALESCE(src_item_path, '') = :item_path
    AND retired_at IS NULL AND status IN ('candidate', 'confirmed')
- ORDER BY asserted_at DESC
+ ORDER BY asserted_at DESC, rowid DESC
 
 -- name: assoc.counts
 SELECT status, COUNT(*) AS n FROM associations GROUP BY status
@@ -154,6 +154,7 @@ SELECT e.id AS id, e.content AS content, i.content AS interp
   FROM experiences e
   JOIN interpretation_heads h ON h.experience_id = e.id
   JOIN interpretations i ON i.id = h.interpretation_id
+ ORDER BY e.sequence ASC
 
 -- name: assoc.experience_by_id
 SELECT * FROM experiences WHERE id = :id

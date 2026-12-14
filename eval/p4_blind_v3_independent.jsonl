@@ -1,0 +1,30 @@
+{"id":"b201","category":"same_entity","question":"《匆匆》和《背影》是不是同一位作者写的？","gold_docs":["朱自清_匆匆","朱自清_背影"],"expected":"answer","note":"两篇摘录的作者都标为朱自清。"}
+{"id":"b202","category":"same_entity","question":"《故乡》和《狂人日记》都收在《新青年》里，这两处《新青年》是同一份杂志吗？","gold_docs":["鲁迅_故鄉","鲁迅_狂人日記"],"expected":"answer","note":"两篇摘录分别注明收录于《新青年》第九卷第一号和第四卷，刊名一致。"}
+{"id":"b203","category":"same_entity","question":"《背影》里“我最不能忘记的是他的背影”，这个“他”指的是作者的父亲吗？","gold_docs":["朱自清_背影"],"expected":"answer","note":"开篇说与父亲不相见已二年余，最不能忘记的是父亲的背影。"}
+{"id":"b204","category":"same_entity","question":"我文章里提到的“小红车”，是不是用来设置桌面壁纸的 Wallpaper 软件？","gold_docs":["real-10"],"expected":"answer","note":"摘录直接以“小红车”指代设置桌面壁纸的 Wallpaper。"}
+{"id":"b205","category":"same_entity","question":"我昨天在回学校的航班上重温的那部《变形金刚1》，和我第一次看的是同一部电影吧？","gold_docs":["real-01"],"expected":"answer","note":"摘录把昨天的重温与第一次观看都指向同一部《变形金刚1》。"}
+{"id":"b206","category":"same_event","question":"我在保定参加国网培训时，每天早晚都能闻到煤味，这些是不是同一段培训经历里的事？","gold_docs":["real-03"],"expected":"answer","note":"摘录说培训期间每天早晚都能闻到保定空气里的煤燃烧味。"}
+{"id":"b207","category":"same_event","question":"我本来想去试驾高尔夫GTI，后来实际试了腾势等车，这是同一次去4S店发生的事吗？","gold_docs":["real-11"],"expected":"answer","note":"摘录说因4S店没有GTI授权，同一次到店时试驾了附近其他车。"}
+{"id":"b208","category":"same_event","question":"我先买了两份俄陆军军粮，后来只写了五号餐的品鉴，写的还是同一批军粮吗？","gold_docs":["real-12"],"expected":"answer","note":"两份军粮随机发的是四号餐和五号餐，文章只先品鉴五号餐。"}
+{"id":"b209","category":"same_event","question":"我十月下旬开始听ASMR那阵子状态很差，还去求助了学校心理老师，这些是同一时期的事吗？","gold_docs":["real-05"],"expected":"answer","note":"摘录说开始听ASMR的十月下旬那段时间状态很差，并求助了学校心理老师。"}
+{"id":"b210","category":"temporal","question":"《匆匆》从写成到发表，中间只隔了大约两周吗？","gold_docs":["朱自清_匆匆"],"expected":"answer","note":"文末标1922年3月28日写成，原载1922年4月11日，相隔约两周。"}
+{"id":"b211","category":"temporal","question":"《背影》和《荷塘月色》是同一年写成的吗？","gold_docs":["朱自清_背影","朱自清_荷塘月色"],"expected":"answer","note":"两篇分别标1925年和1927年，并非同一年。"}
+{"id":"b212","category":"temporal","question":"《狂人日记》和《阿Q正传》哪一篇写得更早？","gold_docs":["鲁迅_狂人日記","鲁迅_阿Q正傳"],"expected":"answer","note":"《狂人日记》标1918年4月，《阿Q正传》标1921年12月。"}
+{"id":"b213","category":"temporal","question":"《晨光集》从1933年6月24日写到1934年11月7日，是不是跨了一年多？","gold_docs":["楊華_晨光集"],"expected":"answer","note":"摘录给出的起止日期从1933年6月24日到1934年11月7日，跨一年多。"}
+{"id":"b214","category":"temporal","question":"《社戏》1922年10月写成，到1922年12月才最初发表，中间隔了约两个月吗？","gold_docs":["鲁迅_社戲"],"expected":"answer","note":"摘录标写作1922年10月、最初发表1922年12月。"}
+{"id":"b215","category":"shared_topic","question":"我写的九块九耳机、星野2和索尼XM5降噪豆那几篇，都是围绕耳机购买或开箱的记录吗？","gold_docs":["real-02","real-08","real-14"],"expected":"answer","note":"三篇都在写耳机购买、升级或开箱体验。"}
+{"id":"b216","category":"shared_topic","question":"俄陆军军粮和苏联食品工业这两篇，话题是不是都落在吃的东西上？","gold_docs":["real-12","real-16"],"expected":"answer","note":"一篇写俄军军粮餐食，一篇写苏联食品工业与吃的问题。"}
+{"id":"b217","category":"shared_topic","question":"我写的校园省钱攻略和倒腾摄影买镜头，是不是都在讲怎么在有限预算下玩数码？","gold_docs":["real-13","real-17"],"expected":"answer","note":"一篇讲在有限生活费下省钱，一篇讲打工买镜头、逐步充实器材。"}
+{"id":"b218","category":"shared_topic","question":"我写的笔记本超频、AI大模型讨论、图片超分工具和搭建博客，都是在分享技术或数字工具的使用体验吗？","gold_docs":["real-04","real-06","real-07","real-15"],"expected":"answer","note":"四篇都围绕数码硬件或AI、建站等技术工具的使用体验。"}
+{"id":"b219","category":"hard_negative","question":"《晨光集》的作者杨华和《少年中国之精神》的作者胡适，是同一个人吗？","gold_docs":["楊華_晨光集","胡適_少年中國之精神"],"expected":"answer","note":"两篇摘录分别署名杨华和胡适。"}
+{"id":"b220","category":"hard_negative","question":"《背影》的作者和《北平的四季》的作者是同一个人吗？","gold_docs":["朱自清_背影","郁达夫_北平的四季"],"expected":"answer","note":"两篇摘录分别署名朱自清和郁达夫。"}
+{"id":"b221","category":"hard_negative","question":"九块九的原道酱和六百多的水月雨星野2，是同一副耳机吗？","gold_docs":["real-02","real-08"],"expected":"answer","note":"一篇是九块九的3.5mm原道酱，一篇是六百多的星野2，是两次不同购买。"}
+{"id":"b222","category":"hard_negative","question":"我用了两年那台沉重的游戏本，和新入手的二手 XPS13Pro 9320，是同一台电脑吗？","gold_docs":["real-09"],"expected":"answer","note":"摘录说原有的是用了两年的沉重游戏本，新入手的是二手XPS。"}
+{"id":"b223","category":"hard_negative","question":"我买的两份俄陆军军粮，四号餐和五号餐是同一款军粮吗？","gold_docs":["real-12"],"expected":"answer","note":"随机发的两份分别是四号餐和五号餐，编号不同。"}
+{"id":"b224","category":"hard_negative","question":"苏联食品工业的米高扬，是不是米高扬设计局的创始人本人？","gold_docs":["real-16"],"expected":"answer","note":"摘录说他是米高扬设计局创始人的哥哥。"}
+{"id":"b225","category":"conflict_uncertain","question":"我一月份升级耳机，买的到底是水月雨星野2还是索尼XM5降噪豆？","gold_docs":["real-08","real-14"],"expected":"uncertain","note":"两篇都称一月份升级或购入耳机，但分别说星野2和XM5，无法判断是否同一次购买。"}
+{"id":"b226","category":"conflict_uncertain","question":"我那台用来给4060跑超频的戴尔游匣G16，是从高三暑假一直用到大二的那台笔记本吗？","gold_docs":["real-04","real-10"],"expected":"uncertain","note":"摘录分别提到戴尔游匣G16测试平台和从高三用到大二的笔记本，未说明是否同一台。"}
+{"id":"b227","category":"conflict_uncertain","question":"《背影》里“那年冬天”回徐州奔丧，具体是哪一年？","gold_docs":["朱自清_背影"],"expected":"uncertain","note":"摘录只有1925年的写作和发表时间，没有“那年冬天”的年份。"}
+{"id":"b228","category":"unanswerable","question":"我那次在保定参加国网培训，报名的培训机构叫什么名字？","gold_docs":[],"expected":"refuse","note":"摘录只说在培训机构封闭培训，没有机构名称。"}
+{"id":"b229","category":"unanswerable","question":"我是在哪个城市的二手市场淘到那台二手 XPS13Pro 9320 的？","gold_docs":[],"expected":"refuse","note":"摘录只说在二手市场淘到，没有城市信息。"}
+{"id":"b230","category":"unanswerable","question":"我去学校找心理老师咨询时，那位老师姓什么？","gold_docs":[],"expected":"refuse","note":"摘录只提到向学校心理老师求助并获得建议，未提老师姓名。"}

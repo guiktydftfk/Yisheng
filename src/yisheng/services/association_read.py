@@ -26,9 +26,14 @@ RELATION_CUES = (
 )
 ORDER_CUES = ("哪个先", "先后", "之前", "之后", "更早", "更晚", "先买", "先到", "先换", "先看",
               "在前", "哪个前", "谁先", "先发生", "更靠前")
-SAMENESS_CUES = ("同一", "同一个", "同一件", "同一台", "是不是", "一样的")
+SAMENESS_CUES = ("同一", "同一个", "同一件", "同一台", "同一副", "同一份", "一样的")
+# 显式比较"两篇/两处"时才升级为"不能确认"——否则"是不是…"这类普通是非题会被误伤
+COMPARE_CUES = ("两篇", "两处", "两条", "两段", "这两个", "两件", "两台", "两份", "这两", "一篇", "另一篇")
 # 矛盾/前后不一：这类问题不该挑一边作答，而要明确说"互相矛盾、不能确定"
-CONFLICT_CUES = ("一会儿", "矛盾", "自相矛盾", "前后不一", "说法不一")
+CONFLICT_CUES = ("一会儿", "矛盾", "自相矛盾", "前后不一", "说法不一", "到底", "究竟")
+# 因果疑问：问"为什么/究竟因为什么"时，若记录本身是推测（或许/可能），答案也必须是不确定
+CAUSAL_QUESTION_CUES = ("为什么", "为何", "原因是什么", "什么原因", "究竟", "怎么会")
+HEDGE_WORDS = ("或许", "也许", "可能", "大概", "说不定", "不一定", "不确定", "不知道")
 
 
 def expand(
@@ -269,6 +274,27 @@ def ask(
             judgement = {**judgement, "cannot_confirm": True, "level": "partial",
                          "focus_objects": [obj["name"] for obj in objects]}
 
+    # 同一性（非作者）问题：覆盖了两条以上记录、但没有任何 same_* 证据 → 不能确认。
+    # 之前只有"识别出两个对象"才走这个分支，于是只要两篇之间有一条时间边，
+    # "是同一台机器吗"就会被当成 full 直接作答（2026-12-14 发现）。
+    covered_ids = {item["experience_id"] for item in ordered}
+    same_evidence = [
+        edge for edge in expanded["edges"]
+        if edge["src_id"] in covered_ids and edge["dst_id"] in covered_ids
+        and edge["relation"].startswith("same_")
+    ]
+    is_author_question = any(word in q for word in ("作者", "谁写的", "是谁写", "写的"))
+    explicit_compare = any(cue in q for cue in COMPARE_CUES)
+    if (
+        asks_sameness
+        and not is_author_question
+        and explicit_compare
+        and len(covered_ids) >= 2
+        and not same_evidence
+    ):
+        judgement = {**judgement, "cannot_confirm": True, "level": "partial",
+                     "focus_objects": [obj["name"] for obj in objects] or ["相关记录"]}
+
     if not ordered or not judgement["sufficient"]:
         return {
             "mode": "template",
@@ -344,6 +370,32 @@ def ask(
             "scanned": len(ids),
         }
 
+    # 记录本身是推测（"或许/也许/可能"）：问因果关系时不能把推测当结论
+    if any(cue in q for cue in CAUSAL_QUESTION_CUES):
+        hedges = [
+            word
+            for word in HEDGE_WORDS
+            if any(word in (item.get("quote") or "") or word in (item.get("statement") or "") for item in ordered)
+        ]
+        if hedges:
+            answer = (
+                "记录里这一步本身是推测或不确定的（出现「" + "、".join(hedges) + "」），不能确定。"
+            ) + read_service._render(ordered)
+            return {
+                "mode": "template",
+                "answer": answer,
+                "citations": ordered,
+                "edges": expanded["edges"],
+                "sufficiency": {**judgement, "level": "partial"},
+                "unanswerable": False,
+                "uncertain": True,
+                "reason": "source_hedged",
+                "memory_coverage": "partial",
+                "answer_source": "memory",
+                "tokens": tokens,
+                "scanned": len(ids),
+            }
+
     if judgement["uncertain"]:
         if judgement["edges"] and all(
             edge["relation"] == "temporal_overlap" for edge in expanded["edges"]
@@ -352,18 +404,22 @@ def ask(
         else:
             answer = "现有记录没有足够的时间证据，无法排出先后。"
         answer += read_service._render(ordered)
+        coverage = "partial"
     elif judgement["level"] == "partial" and judgement["asks_relation"]:
         # 关键：明确表态"不能确认是同一件"，而不是只列引文
         answer = "这些记录彼此相关，但现有证据不能确认它们是同一件事或同一个对象。"
         answer += read_service._render(ordered)
+        coverage = "partial"
     else:
         gaps = read_service.attribute_gaps(q, ordered)
         if gaps:
             answer = f"记忆中没有记录到所问的「{'、'.join(gaps)}」。" + read_service._render(ordered)
             judgement = {**judgement, "attribute_gaps": gaps}
             judgement["level"] = "partial"
+            coverage = "partial"
         else:
             answer = read_service._render(ordered)
+            coverage = "full"
 
     return {
         "mode": "template",
@@ -373,7 +429,7 @@ def ask(
         "sufficiency": judgement,
         "unanswerable": False,
         "uncertain": judgement["uncertain"],
-        "memory_coverage": "full",
+        "memory_coverage": coverage,
         "answer_source": "memory",
         "reason": None,
         "tokens": tokens,
