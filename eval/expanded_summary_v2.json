@@ -1,0 +1,16 @@
+{
+  "retrieval": 139,
+  "by_type": {
+    "single": 43,
+    "paraphrase": 36,
+    "temporal": 10,
+    "multi": 10,
+    "adversarial": 40
+  },
+  "by_split": {
+    "dev": 98,
+    "blind": 41
+  },
+  "clarify": 10,
+  "dialogues": 3
+}

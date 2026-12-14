@@ -10,11 +10,27 @@
 
 from __future__ import annotations
 
+import hashlib
 import os
+from collections import OrderedDict
 from functools import lru_cache
 from typing import Any
 
 MODEL_FILES = ("model_quantized.onnx", "tokenizer.json")
+
+# 文档向量缓存：避免每次查询都重新编码全语料（实测混合检索 p50 从 ~1s 降下来）。
+# 键 = (模型目录, 语料文本哈希)。语料变了哈希就变，不会读到旧向量。
+_CACHE: "OrderedDict[tuple[str, str], Any]" = OrderedDict()
+_CACHE_MAX = 8
+
+
+def _cache_key(model_dir: str, texts: list[str]) -> tuple[str, str]:
+    digest = hashlib.sha256("\x1f".join(texts).encode("utf-8")).hexdigest()
+    return (model_dir, digest)
+
+
+def clear_cache() -> None:
+    _CACHE.clear()
 
 
 class Embedder:
@@ -66,13 +82,24 @@ def available(model_dir: str | None = None) -> bool:
 
 
 def similarities(query: str, texts: list[str], model_dir: str | None = None) -> list[float] | None:
-    """返回 query 与每条文本的余弦；不可用时返回 None。"""
+    """返回 query 与每条文本的余弦；不可用时返回 None。
+
+    文档矩阵按 (模型目录, 语料哈希) 缓存：同一批文档重复查询只编码一次语料。
+    """
     embedder = _load(model_dir or "")
     if embedder is None or not texts:
         return None
-    matrix = embedder.encode(texts)
+    key = _cache_key(model_dir or "", texts)
+    matrix = _CACHE.get(key)
+    if matrix is None:
+        matrix = embedder.encode(texts)
+        _CACHE[key] = matrix
+        if len(_CACHE) > _CACHE_MAX:
+            _CACHE.popitem(last=False)
+    else:
+        _CACHE.move_to_end(key)
     vector = embedder.encode([query])[0]
     return [float(value) for value in matrix @ vector]
 
 
-__all__ = ["Embedder", "available", "similarities"]
+__all__ = ["Embedder", "available", "clear_cache", "similarities"]

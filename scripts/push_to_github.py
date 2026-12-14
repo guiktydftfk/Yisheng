@@ -132,6 +132,8 @@ INCLUDE_PATTERNS = [
     "eval/rerank_v1.json",
     "eval/expanded_*.jsonl",
     "eval/expanded_*.json",
+    "eval/expanded_*_v2*",
+    "eval/p4_full_verify_v2.json",
     "eval/expanded_pairs_v2.jsonl",
     "eval/llm_interpretations_v1.json",
     "eval/f18_llm_v1.json",

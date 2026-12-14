@@ -553,14 +553,14 @@
   },
   "latency": {
     "bm25": {
-      "p50_ms": 7.88,
-      "p95_ms": 14.61,
-      "max_ms": 17.25
+      "p50_ms": 7.69,
+      "p95_ms": 14.89,
+      "max_ms": 16.5
     },
     "hybrid": {
-      "p50_ms": 1009.93,
-      "p95_ms": 1078.8,
-      "max_ms": 1369.96
+      "p50_ms": 15.73,
+      "p95_ms": 27.16,
+      "max_ms": 792.35
     }
   },
   "threshold_verdict": {
@@ -582,7 +582,7 @@
     "refusal_hard_answered": [],
     "dialogue_full": 0,
     "sameness_same_detected": 0,
-    "hybrid_p50_ms": 1009.93,
+    "hybrid_p50_ms": 15.73,
     "candidate_note": "seed_limit=20 在 27 篇上近饱和，候选层信号弱；答案层 answer_full 才是瓶颈"
   }
 }

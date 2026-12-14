@@ -73,3 +73,38 @@ def test_retrieve_falls_back_when_model_missing(db_path, monkeypatch):
         assert rows
     finally:
         conn.close()
+
+
+class _FakeMatrix:
+    def __matmul__(self, vector):
+        return [0.5, 0.5]
+
+
+class _FakeEmbedder:
+    def __init__(self):
+        self.corpus_calls = 0
+        self.query_calls = 0
+
+    def encode(self, texts):
+        if len(texts) == 1:
+            self.query_calls += 1
+            return [0.25]
+        self.corpus_calls += 1
+        return _FakeMatrix()
+
+
+def test_similarities_caches_corpus_matrix(monkeypatch):
+    """同一批文档重复查询只编码一次语料（否则混合检索每次 1 秒）。"""
+    from yisheng.services import embedding as embedding_module
+
+    fake = _FakeEmbedder()
+    embedding_module.clear_cache()
+    monkeypatch.setattr(embedding_module, "_load", lambda model_dir: fake)
+    first = embedding_module.similarities("问题", ["文档一", "文档二"], "dir")
+    second = embedding_module.similarities("问题二", ["文档一", "文档二"], "dir")
+    assert fake.corpus_calls == 1, "语料矩阵应被缓存"
+    assert len(first) == 2 and len(second) == 2
+    embedding_module.clear_cache()
+    embedding_module.similarities("问题", ["文档一", "文档二"], "dir")
+    assert fake.corpus_calls == 2, "clear_cache 后应重新编码"
+

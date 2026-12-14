@@ -1,0 +1,582 @@
+{
+  "retrieval_bm25": {
+    "all": {
+      "n": 99,
+      "cand_full": 1.0,
+      "cand_recall": 1.0,
+      "seed_full": 1.0,
+      "answer_full": 0.505,
+      "refused": 58,
+      "verbatim_all": true
+    },
+    "non_adversarial": {
+      "n": 99,
+      "cand_full": 1.0,
+      "cand_recall": 1.0,
+      "seed_full": 1.0,
+      "answer_full": 0.505,
+      "refused": 58,
+      "verbatim_all": true
+    },
+    "by_type": {
+      "multi": {
+        "n": 10,
+        "cand_full": 1.0,
+        "cand_recall": 1.0,
+        "seed_full": 1.0,
+        "answer_full": 0.6,
+        "refused": 0,
+        "verbatim_all": true
+      },
+      "paraphrase": {
+        "n": 36,
+        "cand_full": 1.0,
+        "cand_recall": 1.0,
+        "seed_full": 1.0,
+        "answer_full": 0.333,
+        "refused": 35,
+        "verbatim_all": true
+      },
+      "single": {
+        "n": 43,
+        "cand_full": 1.0,
+        "cand_recall": 1.0,
+        "seed_full": 1.0,
+        "answer_full": 0.674,
+        "refused": 16,
+        "verbatim_all": true
+      },
+      "temporal": {
+        "n": 10,
+        "cand_full": 1.0,
+        "cand_recall": 1.0,
+        "seed_full": 1.0,
+        "answer_full": 0.3,
+        "refused": 7,
+        "verbatim_all": true
+      }
+    },
+    "by_split": {
+      "blind": {
+        "n": 27,
+        "cand_full": 1.0,
+        "cand_recall": 1.0,
+        "seed_full": 1.0,
+        "answer_full": 0.481,
+        "refused": 16,
+        "verbatim_all": true
+      },
+      "dev": {
+        "n": 72,
+        "cand_full": 1.0,
+        "cand_recall": 1.0,
+        "seed_full": 1.0,
+        "answer_full": 0.514,
+        "refused": 42,
+        "verbatim_all": true
+      }
+    },
+    "contamination": {
+      "n": 0,
+      "agg": {
+        "n": 0
+      }
+    },
+    "clean_subset": {
+      "n": 99,
+      "agg": {
+        "n": 99,
+        "cand_full": 1.0,
+        "cand_recall": 1.0,
+        "seed_full": 1.0,
+        "answer_full": 0.505,
+        "refused": 58,
+        "verbatim_all": true
+      }
+    }
+  },
+  "retrieval_hybrid": {
+    "available": true,
+    "all": {
+      "n": 99,
+      "cand_full": 0.99,
+      "cand_recall": 0.99,
+      "seed_full": 0.99,
+      "answer_full": 0.505,
+      "refused": 58,
+      "verbatim_all": true
+    },
+    "non_adversarial": {
+      "n": 99,
+      "cand_full": 0.99,
+      "cand_recall": 0.99,
+      "seed_full": 0.99,
+      "answer_full": 0.505,
+      "refused": 58,
+      "verbatim_all": true
+    },
+    "by_type": {
+      "multi": {
+        "n": 10,
+        "cand_full": 1.0,
+        "cand_recall": 1.0,
+        "seed_full": 1.0,
+        "answer_full": 0.6,
+        "refused": 0,
+        "verbatim_all": true
+      },
+      "paraphrase": {
+        "n": 36,
+        "cand_full": 0.972,
+        "cand_recall": 0.972,
+        "seed_full": 0.972,
+        "answer_full": 0.333,
+        "refused": 35,
+        "verbatim_all": true
+      },
+      "single": {
+        "n": 43,
+        "cand_full": 1.0,
+        "cand_recall": 1.0,
+        "seed_full": 1.0,
+        "answer_full": 0.674,
+        "refused": 16,
+        "verbatim_all": true
+      },
+      "temporal": {
+        "n": 10,
+        "cand_full": 1.0,
+        "cand_recall": 1.0,
+        "seed_full": 1.0,
+        "answer_full": 0.3,
+        "refused": 7,
+        "verbatim_all": true
+      }
+    },
+    "by_split": {
+      "blind": {
+        "n": 27,
+        "cand_full": 1.0,
+        "cand_recall": 1.0,
+        "seed_full": 1.0,
+        "answer_full": 0.481,
+        "refused": 16,
+        "verbatim_all": true
+      },
+      "dev": {
+        "n": 72,
+        "cand_full": 0.986,
+        "cand_recall": 0.986,
+        "seed_full": 0.986,
+        "answer_full": 0.514,
+        "refused": 42,
+        "verbatim_all": true
+      }
+    }
+  },
+  "refusal_adversarial": {
+    "bm25": {
+      "refused": 40,
+      "n": 40,
+      "hard_answered": []
+    },
+    "hybrid": {
+      "refused": 40,
+      "n": 40,
+      "hard_answered": []
+    }
+  },
+  "sameness_pairs_v2": {
+    "n": 17,
+    "same_object_n": 2,
+    "same_detected": 0,
+    "different_n": 15,
+    "different_wrongly_same": 0,
+    "rows": [
+      {
+        "id": "real-02+real-05",
+        "label": "different_object",
+        "split": "blind",
+        "verdict": "unconfirmable",
+        "confidence": "low",
+        "asserts_same": false
+      },
+      {
+        "id": "real-02+real-08",
+        "label": "different_object",
+        "split": "dev",
+        "verdict": "unconfirmable",
+        "confidence": "low",
+        "asserts_same": false
+      },
+      {
+        "id": "real-02+real-09",
+        "label": "different_object",
+        "split": "dev",
+        "verdict": "unconfirmable",
+        "confidence": "low",
+        "asserts_same": false
+      },
+      {
+        "id": "real-02+real-14",
+        "label": "different_object",
+        "split": "dev",
+        "verdict": "unconfirmable",
+        "confidence": "low",
+        "asserts_same": false
+      },
+      {
+        "id": "real-04+real-07",
+        "label": "different_object",
+        "split": "blind",
+        "verdict": "unconfirmable",
+        "confidence": "low",
+        "asserts_same": false
+      },
+      {
+        "id": "real-04+real-09",
+        "label": "same_object",
+        "split": "dev",
+        "verdict": "unconfirmable",
+        "confidence": "low",
+        "asserts_same": false
+      },
+      {
+        "id": "real-04+real-10",
+        "label": "different_object",
+        "split": "dev",
+        "verdict": "unconfirmable",
+        "confidence": "low",
+        "asserts_same": false
+      },
+      {
+        "id": "real-04+real-14",
+        "label": "different_object",
+        "split": "dev",
+        "verdict": "unconfirmable",
+        "confidence": "low",
+        "asserts_same": false
+      },
+      {
+        "id": "real-05+real-08",
+        "label": "different_object",
+        "split": "dev",
+        "verdict": "unconfirmable",
+        "confidence": "low",
+        "asserts_same": false
+      },
+      {
+        "id": "real-05+real-09",
+        "label": "different_object",
+        "split": "dev",
+        "verdict": "unconfirmable",
+        "confidence": "low",
+        "asserts_same": false
+      },
+      {
+        "id": "real-05+real-14",
+        "label": "same_object",
+        "split": "dev",
+        "verdict": "unconfirmable",
+        "confidence": "low",
+        "asserts_same": false
+      },
+      {
+        "id": "real-08+real-09",
+        "label": "different_object",
+        "split": "blind",
+        "verdict": "unconfirmable",
+        "confidence": "low",
+        "asserts_same": false
+      },
+      {
+        "id": "real-08+real-14",
+        "label": "different_object",
+        "split": "blind",
+        "verdict": "unconfirmable",
+        "confidence": "low",
+        "asserts_same": false
+      },
+      {
+        "id": "real-09+real-10",
+        "label": "different_object",
+        "split": "dev",
+        "verdict": "unconfirmable",
+        "confidence": "low",
+        "asserts_same": false
+      },
+      {
+        "id": "real-09+real-14",
+        "label": "different_object",
+        "split": "dev",
+        "verdict": "unconfirmable",
+        "confidence": "low",
+        "asserts_same": false
+      },
+      {
+        "id": "real-09+real-17",
+        "label": "different_object",
+        "split": "dev",
+        "verdict": "unconfirmable",
+        "confidence": "low",
+        "asserts_same": false
+      },
+      {
+        "id": "real-10+real-14",
+        "label": "different_object",
+        "split": "blind",
+        "verdict": "unconfirmable",
+        "confidence": "low",
+        "asserts_same": false
+      }
+    ]
+  },
+  "old_blind_uncertain": {
+    "n": 9,
+    "ok": 9,
+    "rows": [
+      {
+        "id": "b04",
+        "ok": true,
+        "level": "partial",
+        "uncertain": false
+      },
+      {
+        "id": "b05",
+        "ok": true,
+        "level": "partial",
+        "uncertain": true
+      },
+      {
+        "id": "b07",
+        "ok": true,
+        "level": "partial",
+        "uncertain": false
+      },
+      {
+        "id": "b12",
+        "ok": true,
+        "level": "full",
+        "uncertain": true
+      },
+      {
+        "id": "b13",
+        "ok": true,
+        "level": "full",
+        "uncertain": true
+      },
+      {
+        "id": "b14",
+        "ok": true,
+        "level": "partial",
+        "uncertain": true
+      },
+      {
+        "id": "b25",
+        "ok": true,
+        "level": "partial",
+        "uncertain": false
+      },
+      {
+        "id": "b26",
+        "ok": true,
+        "level": "partial",
+        "uncertain": true
+      },
+      {
+        "id": "b27",
+        "ok": true,
+        "level": "partial",
+        "uncertain": false
+      }
+    ]
+  },
+  "old_blind_regression": {
+    "n": 30,
+    "full_hit_rate": 0.926,
+    "mean_recall": 0.963,
+    "refusal": {
+      "ok": 3,
+      "n": 3
+    },
+    "hard_negative_answered": "6/6"
+  },
+  "clarify": {
+    "n": 10,
+    "ok": 9,
+    "rows": [
+      {
+        "query": "耳机",
+        "kind": "ambiguous",
+        "clarify": true,
+        "ok": true
+      },
+      {
+        "query": "笔记本",
+        "kind": "ambiguous",
+        "clarify": true,
+        "ok": true
+      },
+      {
+        "query": "桌面",
+        "kind": "ambiguous",
+        "clarify": true,
+        "ok": true
+      },
+      {
+        "query": "军粮",
+        "kind": "ambiguous",
+        "clarify": true,
+        "ok": true
+      },
+      {
+        "query": "←\t",
+        "kind": "unique",
+        "clarify": false,
+        "ok": true
+      },
+      {
+        "query": "背影",
+        "kind": "unique",
+        "clarify": false,
+        "ok": true
+      },
+      {
+        "query": "荷塘",
+        "kind": "unique",
+        "clarify": false,
+        "ok": true
+      },
+      {
+        "query": "晨光",
+        "kind": "unique",
+        "clarify": false,
+        "ok": true
+      },
+      {
+        "query": "少年",
+        "kind": "unique",
+        "clarify": true,
+        "ok": false
+      },
+      {
+        "query": "北平",
+        "kind": "unique",
+        "clarify": false,
+        "ok": true
+      }
+    ]
+  },
+  "dialogue": {
+    "n": 6,
+    "full": 0,
+    "rows": [
+      {
+        "topic": "耳机",
+        "query": "我买过的耳机",
+        "full": false,
+        "unanswerable": false
+      },
+      {
+        "topic": "耳机",
+        "query": "那最早的是哪个？",
+        "full": false,
+        "unanswerable": true
+      },
+      {
+        "topic": "笔记本",
+        "query": "我买过的笔记本",
+        "full": false,
+        "unanswerable": false
+      },
+      {
+        "topic": "笔记本",
+        "query": "那最早的是哪个？",
+        "full": false,
+        "unanswerable": true
+      },
+      {
+        "topic": "军粮",
+        "query": "我买过的军粮",
+        "full": false,
+        "unanswerable": false
+      },
+      {
+        "topic": "军粮",
+        "query": "那最早的是哪个？",
+        "full": false,
+        "unanswerable": true
+      }
+    ]
+  },
+  "temporal_audit": {
+    "generated": {
+      "with_time": 10,
+      "pairs": 45,
+      "written": 45,
+      "skipped_duplicate": 0
+    },
+    "live_edges": 45,
+    "by_relation": {
+      "temporal_overlap": 9,
+      "temporal_before": 36
+    },
+    "by_status": {
+      "candidate": 9,
+      "confirmed": 36
+    },
+    "same_month_before": 0,
+    "confirmed_nonconfirmable": 0,
+    "problems": []
+  },
+  "structural": {
+    "main_tables": [
+      "experiences",
+      "interpretation_heads",
+      "interpretations",
+      "schema_version"
+    ],
+    "main_is_4": true,
+    "side_has_associations": true,
+    "experiences": 27,
+    "expected_experiences": 27,
+    "assoc_counts": {
+      "candidate": 9,
+      "confirmed": 36
+    }
+  },
+  "latency": {
+    "bm25": {
+      "p50_ms": 7.71,
+      "p95_ms": 15.57,
+      "max_ms": 16.74
+    },
+    "hybrid": {
+      "p50_ms": 14.27,
+      "p95_ms": 24.79,
+      "max_ms": 761.79
+    }
+  },
+  "threshold_verdict": {
+    "candidate_full_ge_50": true,
+    "candidate_recall_ge_65": true,
+    "refusal_all": true,
+    "verbatim_100": true,
+    "uncertain_no_definite": true,
+    "same_month_before_0": true,
+    "confirmed_boundary_ok": true,
+    "main_db_4_tables": true,
+    "no_experience_lost": true
+  },
+  "overall": "PASS",
+  "gaps": {
+    "answer_full_bm25": 0.505,
+    "answer_full_paraphrase": 0.333,
+    "uncertain_violations": [],
+    "refusal_hard_answered": [],
+    "dialogue_full": 0,
+    "sameness_same_detected": 0,
+    "hybrid_p50_ms": 14.27,
+    "candidate_note": "seed_limit=20 在 27 篇上近饱和，候选层信号弱；答案层 answer_full 才是瓶颈"
+  }
+}
