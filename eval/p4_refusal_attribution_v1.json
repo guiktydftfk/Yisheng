@@ -2,37 +2,25 @@
   "summary": {
     "n": 40,
     "p3_refused": 38,
-    "p4_refused": 27,
-    "p4_hard_but_p3_refused": [
-      "量子计算机的退相干时间是多少",
-      "明朝最后一个皇帝是谁",
-      "光在真空中的速度是多少",
-      "宋朝的首都在哪里",
-      "诺贝尔奖有哪几个奖项",
-      "中国的四大发明",
-      "飞机为什么会飞",
-      "海水为什么是咸的",
-      "莎士比亚的四大悲剧",
-      "日本的首都是哪里",
-      "地球上最大的沙漠"
-    ]
+    "p4_refused": 38,
+    "p4_hard_but_p3_refused": []
   },
   "rows": [
     {
       "query": "量子计算机的退相干时间是多少",
       "p3_refused": true,
-      "p4_refused": false,
+      "p4_refused": true,
       "p3_coverage": "missing",
-      "p4_coverage": "full",
-      "p4_citations": 2
+      "p4_coverage": "missing",
+      "p4_citations": 0
     },
     {
       "query": "明朝最后一个皇帝是谁",
       "p3_refused": true,
-      "p4_refused": false,
+      "p4_refused": true,
       "p3_coverage": "missing",
-      "p4_coverage": "full",
-      "p4_citations": 4
+      "p4_coverage": "missing",
+      "p4_citations": 0
     },
     {
       "query": "股票的市盈率怎么算",
@@ -53,10 +41,10 @@
     {
       "query": "光在真空中的速度是多少",
       "p3_refused": true,
-      "p4_refused": false,
+      "p4_refused": true,
       "p3_coverage": "missing",
-      "p4_coverage": "full",
-      "p4_citations": 1
+      "p4_coverage": "missing",
+      "p4_citations": 0
     },
     {
       "query": "怎么申请护照",
@@ -133,10 +121,10 @@
     {
       "query": "宋朝的首都在哪里",
       "p3_refused": true,
-      "p4_refused": false,
+      "p4_refused": true,
       "p3_coverage": "missing",
-      "p4_coverage": "full",
-      "p4_citations": 8
+      "p4_coverage": "missing",
+      "p4_citations": 0
     },
     {
       "query": "咖啡因的半衰期",
@@ -149,10 +137,10 @@
     {
       "query": "诺贝尔奖有哪几个奖项",
       "p3_refused": true,
-      "p4_refused": false,
+      "p4_refused": true,
       "p3_coverage": "missing",
-      "p4_coverage": "full",
-      "p4_citations": 11
+      "p4_coverage": "missing",
+      "p4_citations": 0
     },
     {
       "query": "世界上最深的海沟",
@@ -197,10 +185,10 @@
     {
       "query": "中国的四大发明",
       "p3_refused": true,
-      "p4_refused": false,
+      "p4_refused": true,
       "p3_coverage": "missing",
-      "p4_coverage": "full",
-      "p4_citations": 2
+      "p4_coverage": "missing",
+      "p4_citations": 0
     },
     {
       "query": "人体有多少块骨头",
@@ -221,18 +209,18 @@
     {
       "query": "飞机为什么会飞",
       "p3_refused": true,
-      "p4_refused": false,
+      "p4_refused": true,
       "p3_coverage": "missing",
-      "p4_coverage": "full",
-      "p4_citations": 1
+      "p4_coverage": "missing",
+      "p4_citations": 0
     },
     {
       "query": "海水为什么是咸的",
       "p3_refused": true,
-      "p4_refused": false,
+      "p4_refused": true,
       "p3_coverage": "missing",
-      "p4_coverage": "full",
-      "p4_citations": 1
+      "p4_coverage": "missing",
+      "p4_citations": 0
     },
     {
       "query": "如何快速学英语",
@@ -269,10 +257,10 @@
     {
       "query": "莎士比亚的四大悲剧",
       "p3_refused": true,
-      "p4_refused": false,
+      "p4_refused": true,
       "p3_coverage": "missing",
-      "p4_coverage": "full",
-      "p4_citations": 1
+      "p4_coverage": "missing",
+      "p4_citations": 0
     },
     {
       "query": "元素周期表有多少个元素",
@@ -325,18 +313,18 @@
     {
       "query": "日本的首都是哪里",
       "p3_refused": true,
-      "p4_refused": false,
+      "p4_refused": true,
       "p3_coverage": "missing",
-      "p4_coverage": "full",
-      "p4_citations": 20
+      "p4_coverage": "missing",
+      "p4_citations": 0
     },
     {
       "query": "地球上最大的沙漠",
       "p3_refused": true,
-      "p4_refused": false,
+      "p4_refused": true,
       "p3_coverage": "missing",
-      "p4_coverage": "full",
-      "p4_citations": 1
+      "p4_coverage": "missing",
+      "p4_citations": 0
     }
   ]
 }

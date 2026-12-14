@@ -1,0 +1,35 @@
+{
+  "N": {
+    "refused": "3/40",
+    "answer_full": 0.527,
+    "by_type": {
+      "single": 0.7,
+      "paraphrase": 0.636,
+      "temporal": 0.0,
+      "multi": 0.0
+    },
+    "uncertain": "7/9"
+  },
+  "A": {
+    "refused": "25/40",
+    "answer_full": 0.516,
+    "by_type": {
+      "single": 0.825,
+      "paraphrase": 0.364,
+      "temporal": 0.3,
+      "multi": 0.0
+    },
+    "uncertain": "7/9"
+  },
+  "C": {
+    "refused": "6/40",
+    "answer_full": 0.624,
+    "by_type": {
+      "single": 0.825,
+      "paraphrase": 0.697,
+      "temporal": 0.2,
+      "multi": 0.0
+    },
+    "uncertain": "7/9"
+  }
+}

@@ -377,6 +377,40 @@ def _clarify(conn: Any, query: str, experiences: list[dict], tokens: list[str]) 
 
 
 
+def relevance_gate(
+    citations: list[dict[str, Any]],
+    query: str,
+    *,
+    history: list[str] | None = None,
+) -> list[dict[str, Any]]:
+    """按 P3 同一口径过滤引文：内容词命中数必须 ≥ min_hits。
+
+    P4 关联读路径直接复用这个函数——否则它"找到一点引文就作答"，
+    对抗题拒答只有 27/40（P3 是 38/40）。见 docs/P4-全面验证-20261213.md §四。
+    """
+    tokens = _tokens(query)
+    context = [item for item in (history or []) if item][-3:]
+    context_tokens = _tokens(" ".join(context)) if context else []
+    cue_hit = any(cue in query for cue in ("那", "它", "后来", "这个", "那个", "呢", "还", "再"))
+    overlaps_history = bool(set(tokens) & set(context_tokens))
+    context_only = bool(context) and not cue_hit and not overlaps_history
+    use_context = bool(context) and (cue_hit or context_only)
+
+    filter_tokens = tokens
+    if use_context and cue_hit:
+        filter_tokens = tokens + [word for word in context_tokens if word not in tokens]
+    gate_tokens = _content_tokens(filter_tokens) if use_context else filter_tokens
+    if config.GATE_MIN_HITS:
+        min_hits = config.GATE_MIN_HITS
+    else:
+        min_hits = 1 if use_context else (2 if len(filter_tokens) >= 6 else 1)
+    return [
+        item
+        for item in citations
+        if sum(1 for token in gate_tokens if token in item["quote"] or token in item["statement"]) >= min_hits
+    ]
+
+
 def ask(
     conn: sqlite3.Connection,
     query: str,

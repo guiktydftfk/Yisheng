@@ -1,0 +1,46 @@
+{
+  "A": {
+    "refused": "38/40",
+    "answer_full": 0.473,
+    "by_type": {
+      "single": 0.75,
+      "paraphrase": 0.152,
+      "temporal": 0.3,
+      "multi": 0.6
+    },
+    "uncertain": "4/9"
+  },
+  "B": {
+    "refused": "39/40",
+    "answer_full": 0.462,
+    "by_type": {
+      "single": 0.725,
+      "paraphrase": 0.152,
+      "temporal": 0.3,
+      "multi": 0.6
+    },
+    "uncertain": "4/9"
+  },
+  "C": {
+    "refused": "34/40",
+    "answer_full": 0.624,
+    "by_type": {
+      "single": 0.825,
+      "paraphrase": 0.394,
+      "temporal": 0.6,
+      "multi": 0.6
+    },
+    "uncertain": "3/9"
+  },
+  "D": {
+    "refused": "39/40",
+    "answer_full": 0.462,
+    "by_type": {
+      "single": 0.725,
+      "paraphrase": 0.152,
+      "temporal": 0.3,
+      "multi": 0.6
+    },
+    "uncertain": "4/9"
+  }
+}

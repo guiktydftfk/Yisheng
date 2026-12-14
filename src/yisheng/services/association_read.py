@@ -223,6 +223,16 @@ def ask(
         if len({item["experience_id"] for item in wider}) > len({item["experience_id"] for item in citations}):
             citations = wider
 
+    # 非关系问题：套用 P3 的内容词门槛。关系问题问的是"它们之间什么关系"，
+    # 问题词本来就很少出现在引文里，套门槛会误杀，所以只对非关系问题生效。
+    #
+    # 但 RELATION_CUES 里的弱线索（"都""哪几"）会把普通问题误判成关系问题
+    # （"首都""哪几个奖项"），从而跳过门槛。所以只有**强关系线索**才保留
+    # 原行为（不做门槛）；弱线索/无线索一律按 P3 门槛走。
+    STRONG_RELATION_CUES = ("同一", "一件", "哪个先", "先后", "关系", "有关", "是不是", "还是", "分别")
+    if not (asks_relation and any(cue in q for cue in STRONG_RELATION_CUES)):
+        citations = read_service.relevance_gate(citations, q, history=history)
+
     unique: dict[str, dict] = {}
     for item in citations:
         start, end = item["span"]

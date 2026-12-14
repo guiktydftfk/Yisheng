@@ -194,3 +194,34 @@ def test_p3_ask_unchanged(db_path):
         assert result["mode"] == "template"
     finally:
         conn.close()
+
+
+def test_world_knowledge_question_is_refused(db_path):
+    """P4 读路径不得比 P3 宽松：与记忆无关的世界知识问题必须拒答。
+
+    回归自 2026-12-13 的验证：RELATION_CUES 里的"都"会把"首都"误判成关系问题，
+    从而跳过相关性门槛。见 docs/P4-全面验证-20261213.md §四。
+    """
+    conn, _ = _seed(db_path)
+    sysconn = _sys(db_path)
+    try:
+        result = association_read.ask(conn, sysconn, "日本的首都是哪里")
+        assert result["unanswerable"] is True
+        assert result["reason"] in ("no_evidence", "none")
+    finally:
+        sysconn.close()
+        conn.close()
+
+
+def test_memory_question_still_answers_after_gate(db_path):
+    """加了门槛后，真正的记忆问题仍要能答。"""
+    conn, _ = _seed(db_path)
+    sysconn = _sys(db_path)
+    try:
+        result = association_read.ask(conn, sysconn, "一月买耳机花了不少钱")
+        assert result["unanswerable"] is False
+        assert result["citations"]
+    finally:
+        sysconn.close()
+        conn.close()
+

@@ -5,8 +5,8 @@
       "cand_full": 0.978,
       "cand_recall": 0.989,
       "seed_full": 0.978,
-      "answer_full": 0.613,
-      "refused": 5,
+      "answer_full": 0.462,
+      "refused": 44,
       "verbatim_all": true
     },
     "non_adversarial": {
@@ -14,8 +14,8 @@
       "cand_full": 0.978,
       "cand_recall": 0.989,
       "seed_full": 0.978,
-      "answer_full": 0.613,
-      "refused": 5,
+      "answer_full": 0.462,
+      "refused": 44,
       "verbatim_all": true
     },
     "by_type": {
@@ -33,8 +33,8 @@
         "cand_full": 1.0,
         "cand_recall": 1.0,
         "seed_full": 1.0,
-        "answer_full": 0.394,
-        "refused": 3,
+        "answer_full": 0.152,
+        "refused": 31,
         "verbatim_all": true
       },
       "single": {
@@ -42,8 +42,8 @@
         "cand_full": 1.0,
         "cand_recall": 1.0,
         "seed_full": 1.0,
-        "answer_full": 0.825,
-        "refused": 2,
+        "answer_full": 0.75,
+        "refused": 6,
         "verbatim_all": true
       },
       "temporal": {
@@ -51,8 +51,8 @@
         "cand_full": 1.0,
         "cand_recall": 1.0,
         "seed_full": 1.0,
-        "answer_full": 0.6,
-        "refused": 0,
+        "answer_full": 0.3,
+        "refused": 7,
         "verbatim_all": true
       }
     },
@@ -62,8 +62,8 @@
         "cand_full": 0.968,
         "cand_recall": 0.984,
         "seed_full": 0.968,
-        "answer_full": 0.548,
-        "refused": 2,
+        "answer_full": 0.387,
+        "refused": 18,
         "verbatim_all": true
       },
       "dev": {
@@ -71,8 +71,8 @@
         "cand_full": 0.984,
         "cand_recall": 0.992,
         "seed_full": 0.984,
-        "answer_full": 0.645,
-        "refused": 3,
+        "answer_full": 0.5,
+        "refused": 26,
         "verbatim_all": true
       }
     },
@@ -83,8 +83,8 @@
         "cand_full": 1.0,
         "cand_recall": 1.0,
         "seed_full": 1.0,
-        "answer_full": 0.571,
-        "refused": 1,
+        "answer_full": 0.214,
+        "refused": 9,
         "verbatim_all": true
       }
     },
@@ -95,8 +95,8 @@
         "cand_full": 0.975,
         "cand_recall": 0.987,
         "seed_full": 0.975,
-        "answer_full": 0.62,
-        "refused": 4,
+        "answer_full": 0.506,
+        "refused": 35,
         "verbatim_all": true
       }
     }
@@ -108,8 +108,8 @@
       "cand_full": 0.989,
       "cand_recall": 0.989,
       "seed_full": 0.989,
-      "answer_full": 0.624,
-      "refused": 5,
+      "answer_full": 0.473,
+      "refused": 44,
       "verbatim_all": true
     },
     "non_adversarial": {
@@ -117,8 +117,8 @@
       "cand_full": 0.989,
       "cand_recall": 0.989,
       "seed_full": 0.989,
-      "answer_full": 0.624,
-      "refused": 5,
+      "answer_full": 0.473,
+      "refused": 44,
       "verbatim_all": true
     },
     "by_type": {
@@ -136,8 +136,8 @@
         "cand_full": 0.97,
         "cand_recall": 0.97,
         "seed_full": 0.97,
-        "answer_full": 0.394,
-        "refused": 3,
+        "answer_full": 0.152,
+        "refused": 31,
         "verbatim_all": true
       },
       "single": {
@@ -145,8 +145,8 @@
         "cand_full": 1.0,
         "cand_recall": 1.0,
         "seed_full": 1.0,
-        "answer_full": 0.825,
-        "refused": 2,
+        "answer_full": 0.75,
+        "refused": 6,
         "verbatim_all": true
       },
       "temporal": {
@@ -154,8 +154,8 @@
         "cand_full": 1.0,
         "cand_recall": 1.0,
         "seed_full": 1.0,
-        "answer_full": 0.6,
-        "refused": 0,
+        "answer_full": 0.3,
+        "refused": 7,
         "verbatim_all": true
       }
     },
@@ -165,8 +165,8 @@
         "cand_full": 1.0,
         "cand_recall": 1.0,
         "seed_full": 1.0,
-        "answer_full": 0.548,
-        "refused": 2,
+        "answer_full": 0.387,
+        "refused": 18,
         "verbatim_all": true
       },
       "dev": {
@@ -174,48 +174,27 @@
         "cand_full": 0.984,
         "cand_recall": 0.984,
         "seed_full": 0.984,
-        "answer_full": 0.661,
-        "refused": 3,
+        "answer_full": 0.516,
+        "refused": 26,
         "verbatim_all": true
       }
     }
   },
   "refusal_adversarial": {
     "bm25": {
-      "refused": 28,
+      "refused": 38,
       "n": 40,
       "hard_answered": [
-        "量子计算机的退相干时间是多少",
-        "明朝最后一个皇帝是谁",
-        "光在真空中的速度是多少",
-        "宋朝的首都在哪里",
-        "诺贝尔奖有哪几个奖项",
-        "中国的四大发明",
-        "飞机为什么会飞",
-        "海水为什么是咸的",
         "通货膨胀是什么意思",
-        "黑洞是什么",
-        "日本的首都是哪里",
-        "地球上最大的沙漠"
+        "黑洞是什么"
       ]
     },
     "hybrid": {
-      "refused": 27,
+      "refused": 38,
       "n": 40,
       "hard_answered": [
-        "量子计算机的退相干时间是多少",
-        "明朝最后一个皇帝是谁",
-        "光在真空中的速度是多少",
-        "宋朝的首都在哪里",
-        "诺贝尔奖有哪几个奖项",
-        "中国的四大发明",
-        "飞机为什么会飞",
-        "海水为什么是咸的",
         "通货膨胀是什么意思",
-        "莎士比亚的四大悲剧",
-        "黑洞是什么",
-        "日本的首都是哪里",
-        "地球上最大的沙漠"
+        "黑洞是什么"
       ]
     }
   },
@@ -580,14 +559,14 @@
   },
   "latency": {
     "bm25": {
-      "p50_ms": 6.98,
-      "p95_ms": 10.45,
-      "max_ms": 10.96
+      "p50_ms": 5.71,
+      "p95_ms": 8.56,
+      "max_ms": 9.92
     },
     "hybrid": {
-      "p50_ms": 1164.33,
-      "p95_ms": 1379.3,
-      "max_ms": 1631.59
+      "p50_ms": 880.95,
+      "p95_ms": 920.8,
+      "max_ms": 1423.89
     }
   },
   "threshold_verdict": {
@@ -603,29 +582,19 @@
   },
   "overall": "REVIEW",
   "gaps": {
-    "answer_full_bm25": 0.613,
-    "answer_full_paraphrase": 0.394,
+    "answer_full_bm25": 0.462,
+    "answer_full_paraphrase": 0.152,
     "uncertain_violations": [
       "b12",
       "b26"
     ],
     "refusal_hard_answered": [
-      "量子计算机的退相干时间是多少",
-      "明朝最后一个皇帝是谁",
-      "光在真空中的速度是多少",
-      "宋朝的首都在哪里",
-      "诺贝尔奖有哪几个奖项",
-      "中国的四大发明",
-      "飞机为什么会飞",
-      "海水为什么是咸的",
       "通货膨胀是什么意思",
-      "黑洞是什么",
-      "日本的首都是哪里",
-      "地球上最大的沙漠"
+      "黑洞是什么"
     ],
     "dialogue_full": 0,
     "sameness_same_detected": 0,
-    "hybrid_p50_ms": 1164.33,
+    "hybrid_p50_ms": 880.95,
     "candidate_note": "seed_limit=20 在 27 篇上近饱和，候选层信号弱；答案层 answer_full 才是瓶颈"
   }
 }
