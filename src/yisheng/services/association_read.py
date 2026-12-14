@@ -19,10 +19,12 @@ from yisheng.services import read_service
 from yisheng.system import associations, entity_rules, type_rules
 from yisheng.system import sql as store_sql
 
-# 这些词说明用户在问"关系"，而不是问"某条经历里写了什么"
+# 这些词说明用户在问"关系"，而不是问"某条经历里写了什么"。
+# 注意：不要放"都"——"都是五号餐吗""都买了些什么"只是普通副词，会被误判成关系问题
+# （2026-12-14 独立盲测 b324 因此被拒）。
 RELATION_CUES = (
     "同一", "一件", "哪几", "哪些", "哪个先", "先后", "之前", "之后",
-    "关系", "有关", "都", "分别", "还是", "是不是",
+    "关系", "有关", "分别", "还是", "是不是",
 )
 ORDER_CUES = ("哪个先", "先后", "之前", "之后", "更早", "更晚", "先买", "先到", "先换", "先看",
               "在前", "哪个前", "谁先", "先发生", "更靠前")

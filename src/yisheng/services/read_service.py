@@ -229,27 +229,78 @@ def expand_query(provider: Any, query: str) -> list[str]:
         return []
 
 
-# 常见"属性词"：问题里出现、但证据里没有，说明记忆缺这项（不是没有实体，是缺属性）
+# 属性缺失判定分两类：
+# ① 疑问词（哪年/多久/叫什么…）——检查"答案值是否存在"（日期/时长/数量/名称模式）。
+#    不能检查疑问词本身是否出现在语料里：那永远不成立 → 系统性误报
+#    （"哪年" 永远不会出现在任何引文里，但引文里明明有 1918年4月）。
+# ② 具体属性名词（型号/价格/ISBN…）——检查它是否出现在证据里。
+DATE_PATTERN = re.compile(
+    r"(\d{1,4}\s*年|\d{1,2}\s*月|\d{1,2}\s*[日号]"
+    r"|[一二三四五六七八九十]{1,3}\s*年|[一二三四五六七八九十]{1,3}\s*月"
+    r"|[一二三四五六七八九十]{1,3}\s*[日号]"
+    r"|今天|昨天|前天|上周|上个月|去年|今年)"
+)
+DURATION_PATTERN = re.compile(
+    r"([一二三四五六七八九十百千万两\d]+\s*(年|个月|月|天|日|周|星期|小时|分钟|秒|载))|很久|多年"
+)
+COUNT_PATTERN = re.compile(
+    r"[一二三四五六七八九十百千万两\d]+\s*(个|首|家|位|次|遍|颗|台|份|期|件|款|条|本|张|支|副|把|套|块|元)"
+)
+NAME_PATTERN = re.compile(r"[A-Za-z][A-Za-z0-9._+-]{1,}|《[^》]{1,20}》|「[^」]{1,12}」|“[^”]{1,12}”")
+# 问到的"具体编号/型号"：三号餐、XPS13Pro、EM6l……证据里没有 → 不能假装在回答它
+SPECIFIC_ITEM_PATTERN = re.compile(r"([一二三四五六七八九十\d]+号)|([A-Za-z][A-Za-z0-9._-]{2,})")
+
+ATTRIBUTE_KINDS = (
+    ("date", ("哪年", "哪一年", "什么时候", "何时", "日期", "哪天", "哪个月", "几月", "几号", "星期几", "几点", "生日")),
+    ("duration", ("多久", "多长时间")),
+    ("count", ("多少", "几首", "几个", "几家", "几位", "几次", "几期", "几部", "几台", "几副")),
+    ("name", ("名字", "叫什么", "哪家", "哪位", "发表在", "发表于", "刊登", "出版", "出版社", "刊物", "地址")),
+)
 ATTRIBUTE_TERMS = (
-    "生日", "出生", "籍贯", "年龄", "身高", "体重", "电话", "地址", "邮箱",
-    "价格", "多少钱", "型号", "品牌", "产地", "成分", "保质期",
-    "发表了", "发表于", "发表在", "刊登", "出版", "出版社", "刊物", "ISBN",
-    "哪年", "哪一年", "什么时候",
-    "多久", "多长时间", "几点", "星期几", "日期",
-    # "叫什么/哪家/多少" 这类问法：材料里没有对应答案时也要说"没记录"
-    "名字", "叫什么", "哪家", "平台", "多少", "几首", "几个", "几家", "几位",
+    "出生", "籍贯", "年龄", "身高", "体重", "电话", "邮箱",
+    "价格", "多少钱", "型号", "品牌", "产地", "成分", "保质期", "ISBN",
 )
 
 
 def attribute_gaps(query: str, citations: list[dict[str, Any]]) -> list[str]:
-    """返回"问题问了、但证据里没有"的属性词。"""
-    asked = [term for term in ATTRIBUTE_TERMS if term in query]
-    if not asked:
-        return []
+    """返回"问题问了、但证据里没有"的属性项。
+
+    疑问词按**答案值模式**判断（日期/时长/数量/名称）；具体属性名词按字面出现判断。
+    """
     corpus = " ".join(
         f"{item.get('quote') or ''} {item.get('statement') or ''}" for item in citations
     )
-    return [term for term in asked if term not in corpus]
+    gaps: list[str] = []
+    for kind, terms in ATTRIBUTE_KINDS:
+        matched = [term for term in terms if term in query]
+        if not matched:
+            continue
+        if kind == "date":
+            present = bool(DATE_PATTERN.search(corpus))
+        elif kind == "duration":
+            present = bool(DURATION_PATTERN.search(corpus))
+        elif kind == "count":
+            unit = re.search(r"(?:多少|几)([个首居家位次遍颗台份期件款条本张支副把套])", query)
+            if unit:
+                present = bool(
+                    re.search(r"[0-9一二三四五六七八九十百千万两]+\s*" + re.escape(unit.group(1)), corpus)
+                )
+            else:
+                present = bool(COUNT_PATTERN.search(corpus))
+        else:
+            present = bool(NAME_PATTERN.search(corpus))
+        if not present:
+            gaps.append(matched[0])
+    for term in ATTRIBUTE_TERMS:
+        if term in query and term not in corpus:
+            gaps.append(term)
+    for match in SPECIFIC_ITEM_PATTERN.finditer(query):
+        term = match.group(0)
+        if term and term not in corpus:
+            gaps.append(term)
+    # 去重并保持顺序
+    seen: set[str] = set()
+    return [gap for gap in gaps if not (gap in seen or seen.add(gap))]
 
 
 def _rrf_fuse(

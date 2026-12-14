@@ -313,12 +313,12 @@
       "hit": 1,
       "full": true,
       "unanswerable": false,
-      "level": "full",
+      "level": "partial",
       "uncertain": false,
       "citations": 2,
-      "coverage": "full",
+      "coverage": "partial",
       "source": "memory",
-      "answer": "2026-12-14：「前很久，我买了两份俄陆军24小时标准军粮，由于是随机发货，所以我手上这两份分别是」；2026-12-14：「北平的四季\n作者：郁达夫\t\t",
+      "answer": "记忆中没有记录到所问的「四号、五号」。2026-12-14：「前很久，我买了两份俄陆军24小时标准军粮，由于是随机发货，所以我手上这两份分别是」；2026-12",
       "verbatim": true
     },
     {
@@ -494,7 +494,7 @@
       "citations": 3,
       "coverage": "partial",
       "source": "memory",
-      "answer": "记忆中没有记录到所问的「发表在、刊物」。2026-12-14：「荷塘月色\n作者：朱自清　1927年\t\t\n1927年7月，北京清华园\n姊妹计划: 」；2026-1",
+      "answer": "记忆中没有记录到所问的「发表在」。2026-12-14：「荷塘月色\n作者：朱自清　1927年\t\t\n1927年7月，北京清华园\n姊妹计划: 」；2026-12-1",
       "verbatim": true
     }
   ]

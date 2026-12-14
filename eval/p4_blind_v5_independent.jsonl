@@ -1,0 +1,30 @@
+{"id":"b401","category":"same_entity","question":"我那次去保定参加国网培训，早上总闻到空气里有一股味道，是什么味道来着？","gold_docs":["real-03"],"expected":"answer","note":"该篇写到在保定培训期间每天早上常闻到煤燃烧后的味道。"}
+{"id":"b402","category":"same_entity","question":"我为了看网课频繁外出，后来二手淘了台笔记本，是什么型号、花了多少钱来着？","gold_docs":["real-09"],"expected":"answer","note":"该篇记录购入二手XPS13Pro9320，花了五千五。"}
+{"id":"b403","category":"same_entity","question":"我为了把糊图变清楚找的那个开源免费图像超分工具，叫什么名字来着？","gold_docs":["real-07"],"expected":"answer","note":"该篇专门推荐这款开源免费图像超分工具并给出下载渠道。"}
+{"id":"b404","category":"same_entity","question":"我那份俄军五号军粮里有哪些主食来着？","gold_docs":["real-12"],"expected":"answer","note":"该篇写明五号餐主食为鸡肉米饭、炖牛肉和土豆烧牛肉。"}
+{"id":"b405","category":"same_entity","question":"我入手的索尼XM5降噪豆选了什么颜色来着？","gold_docs":["real-14"],"expected":"answer","note":"该篇写明选的是黑色。"}
+{"id":"b406","category":"same_event","question":"我上周末去大众4S店，本来想试哪款车，为什么没试成来着？","gold_docs":["real-11"],"expected":"answer","note":"该篇写想试高尔夫GTI，但到店发现4S店没有GTI销售授权。"}
+{"id":"b407","category":"same_event","question":"我最近在回学校的航班上重温了哪部电影，为什么觉得不如第一次爽？","gold_docs":["real-01"],"expected":"answer","note":"该篇写航班上重温《变形金刚1》，并提到看男主看出不适。"}
+{"id":"b408","category":"same_event","question":"我花九块九买的那副耳机是什么接口、带不带麦，我打算拿它当日常主力吗？","gold_docs":["real-02"],"expected":"answer","note":"该篇写选择3.5mm插口不带麦款，且不会加入日常使用耳机选项。"}
+{"id":"b409","category":"same_event","question":"我搭个人博客那会儿，在团队里是第几个有个人博客的来着？","gold_docs":["real-15"],"expected":"answer","note":"该篇自述成为团队中第三个拥有个人博客的成员。"}
+{"id":"b410","category":"temporal","question":"我记得《背影》最早是发表在《文学周报》上的，具体是哪一天、第几期来着？","gold_docs":["朱自清_背影"],"expected":"answer","note":"该篇写明1925年11月22日发表于《文学周报》第200期。"}
+{"id":"b411","category":"temporal","question":"《匆匆》结尾标了写作时间和地点，写的是哪天、哪里来着？","gold_docs":["朱自清_匆匆"],"expected":"answer","note":"文末以“二二，三，二八，台州”标明写作时间和地点。"}
+{"id":"b412","category":"temporal","question":"《晨光集》这组诗我记不清写了多久，从哪天写到哪天来着？","gold_docs":["楊華_晨光集"],"expected":"answer","note":"该篇写明作于1933年6月24日至1934年11月7日。"}
+{"id":"b413","category":"temporal","question":"《狂人日记》标明的写作时间，是1918年的哪个月来着？","gold_docs":["鲁迅_狂人日記"],"expected":"answer","note":"该篇篇首标明1918年4月。"}
+{"id":"b414","category":"temporal","question":"我是从什么时候开始真正听ASMR的，大概是哪个月来着？","gold_docs":["real-05"],"expected":"answer","note":"该篇写此前只略有耳闻，十月下旬才开始真正去听。"}
+{"id":"b415","category":"shared_topic","question":"我这些年买过哪几副耳机来着？","gold_docs":["real-02","real-08","real-14"],"expected":"answer","note":"三篇分别记录九块九原道、六百多星野2和索尼XM5的购买。"}
+{"id":"b416","category":"shared_topic","question":"我记得存过几篇鲁迅作品，其中标着1921年写的有哪几篇来着？","gold_docs":["鲁迅_故鄉","鲁迅_阿Q正傳"],"expected":"answer","note":"两篇分别标1921年1月和1921年12月，其余鲁迅作品年份不同。"}
+{"id":"b417","category":"shared_topic","question":"我存的朱自清散文里，写明写于北京的都有哪几篇来着？","gold_docs":["朱自清_背影","朱自清_荷塘月色"],"expected":"answer","note":"《背影》写1925年10月在北京，《荷塘月色》写1927年7月北京清华园。"}
+{"id":"b418","category":"shared_topic","question":"我对现在的AI工具都有过哪些看法和推荐来着？","gold_docs":["real-06","real-07"],"expected":"answer","note":"一篇谈通用大模型的局限，一篇推荐开源免费图像超分工具。"}
+{"id":"b419","category":"hard_negative","question":"我买的那两份俄军24小时军粮，是同一个号餐吗？","gold_docs":["real-12"],"expected":"answer","note":"不是，随机发货的两份分别是四号餐和五号餐。"}
+{"id":"b420","category":"hard_negative","question":"我九块九买的那副原道耳机，和六百多买的水月雨星野2，是同一副耳机吗？","gold_docs":["real-02","real-08"],"expected":"answer","note":"不是，两篇分别记录九块九原道和六百多星野2两次购买。"}
+{"id":"b421","category":"hard_negative","question":"我二手淘来的XPS13 Pro 9320，和我之前用了两年的那台游戏本，是同一台电脑吗？","gold_docs":["real-09"],"expected":"answer","note":"不是，XPS是替换用了两年的游戏本后另行购入的二手本。"}
+{"id":"b422","category":"hard_negative","question":"我在大众4S店原本想试的高尔夫GTI，和后来实际试驾的腾势，是同一辆车吗？","gold_docs":["real-11"],"expected":"answer","note":"不是，GTI因店内没有销售授权没试成，实际试驾的是腾势等其他车。"}
+{"id":"b423","category":"hard_negative","question":"《少年中国之精神》里讲青年四种弱点的太炎先生，就是作者胡适本人吗？","gold_docs":["胡適_少年中國之精神"],"expected":"answer","note":"不是，太炎先生是文中引述的另一位先生，作者是胡适。"}
+{"id":"b424","category":"hard_negative","question":"我摄影时用过的佳能650D，和后来换的佳能6D2，是同一台机身吗？","gold_docs":["real-17"],"expected":"answer","note":"不是，是把机身从佳能650D换成了佳能6D2。"}
+{"id":"b425","category":"conflict_uncertain","question":"我一月份把耳机升级那次，最后买的到底是水月雨星野2还是索尼XM5来着？","gold_docs":["real-08","real-14"],"expected":"uncertain","note":"两篇都写一月升级耳机，却分别买了星野2和XM5，无法确定“那次”指哪一次或是否两次。"}
+{"id":"b426","category":"conflict_uncertain","question":"水月雨星野2和索尼XM5降噪豆，哪一副买得更贵来着？","gold_docs":["real-08","real-14"],"expected":"uncertain","note":"材料只写了星野2六百多，XM5价格没有出现，无法比较。"}
+{"id":"b427","category":"conflict_uncertain","question":"我从高三暑假到大二一直改造的那台笔记本，就是那台用了两年的沉重游戏本吗？","gold_docs":["real-09","real-10"],"expected":"uncertain","note":"两篇都提到陪伴两年的笔记本，但没有明确说改造的是不是那台游戏本。"}
+{"id":"b428","category":"unanswerable","question":"我二手淘来的那台XPS13 Pro 9320，后来电池续航怎么样？","gold_docs":[],"expected":"refuse","note":"材料只写了选购价格和外观，没有续航表现。"}
+{"id":"b429","category":"unanswerable","question":"我为了考国网去保定参加培训，最后考过了吗？","gold_docs":[],"expected":"refuse","note":"材料只写培训期间的城市见闻，没有考试结果。"}
+{"id":"b430","category":"unanswerable","question":"我自己搭的那个个人博客，最终选了哪家云服务商、域名是什么？","gold_docs":[],"expected":"refuse","note":"材料只列了服务器可选方案，没有说最终选择和域名。"}
