@@ -15,7 +15,7 @@ from __future__ import annotations
 from typing import Any
 
 from yisheng import config
-from yisheng.services import evidence_judge, read_service
+from yisheng.services import evidence_judge, read_policy, read_service
 from yisheng.system import associations, entity_rules, type_rules
 from yisheng.system import sql as store_sql
 
@@ -305,109 +305,84 @@ def ask(
         judgement = {**judgement, "cannot_confirm": True, "level": "partial",
                      "focus_objects": [obj["name"] for obj in objects] or ["相关记录"]}
 
-    if not ordered or not judgement["sufficient"]:
-        return {
-            "mode": "template",
-            "answer": "记忆中没有找到足够的关联证据，无法回答这个问题。"
-            if judgement["level"] != "none"
-            else "没有找到与这个问题相关的记录。",
-            "citations": ordered,
-            "edges": expanded["edges"],
-            "sufficiency": judgement,
-            "unanswerable": True,
-            "reason": judgement["reason"],
-            "uncertain": bool(judgement.get("uncertain")),
-            "memory_coverage": "missing",
-            "answer_source": "none",
-            "tokens": tokens,
-            "scanned": len(ids),
-        }
+    # 契约 v1：问题分析（规则 fallback；模型分析器尚未实现）
+    analysis = read_policy.QuestionAnalysis(
+        asks_relation=asks_relation,
+        asks_order=bool(judgement.get("asks_order")),
+        asks_sameness=asks_sameness,
+        asks_conflict=bool(judgement.get("asks_conflict")),
+        causal=any(cue in q for cue in CAUSAL_QUESTION_CUES),
+        explicit_compare=explicit_compare,
+        source="rule",
+    )
+    hedges = [
+        word
+        for word in HEDGE_WORDS
+        if any(
+            word in (item.get("quote") or "") or word in (item.get("statement") or "")
+            for item in ordered
+        )
+    ]
+    gaps = tuple(read_service.attribute_gaps(q, ordered))
+    signals = dict(
+        has_citations=bool(ordered),
+        sufficient=bool(judgement["sufficient"]),
+        level=str(judgement["level"]),
+        covered=int(judgement["covered"]),
+        structural_uncertain=bool(judgement.get("uncertain")),
+        cannot_confirm=bool(judgement.get("cannot_confirm")),
+        hedged=bool(analysis.causal and hedges),
+        gaps=gaps,
+        structural_reason=judgement.get("reason"),
+    )
+    decision = read_policy.decide(analysis, judge=None, **signals)
 
-    # 问先后但只覆盖到一条经历：无法比较，明确说"不足"而不是给确定先后
-    if judgement["asks_order"] and judgement["covered"] < 2:
-        return {
-            "mode": "template",
-            "answer": "现有记录不足，无法比较先后。" + read_service._render(ordered),
-            "citations": ordered,
-            "edges": expanded["edges"],
-            "sufficiency": judgement,
-            "unanswerable": False,
-            "uncertain": True,
-            "reason": "cannot_compare",
-            "memory_coverage": "partial",
-            "answer_source": "memory",
-            "tokens": tokens,
-            "scanned": len(ids),
-        }
+    judge_raw = None
+    if decision.branch == "answer" and config.LLM_JUDGE_ENABLED:
+        try:
+            from ..llm.provider import build_default_provider
 
-    if judgement.get("cannot_confirm"):
+            judge_provider = provider if provider is not None else build_default_provider()
+        except Exception:  # noqa: BLE001 - 模型不可用不影响读路径
+            judge_provider = None
+        judge_raw = evidence_judge.judge(judge_provider, query=q, citations=ordered)
+        if judge_raw is not None:
+            verdict = read_policy.JudgeVerdict(
+                verdict=str(judge_raw.get("verdict") or ""),
+                used=tuple(int(n) for n in judge_raw.get("used") or []),
+                missing=tuple(str(s) for s in judge_raw.get("missing") or []),
+                reason=str(judge_raw.get("reason") or ""),
+                source="model",
+                prompt_version=str(judge_raw.get("prompt_version") or ""),
+                model=str(judge_raw.get("model") or ""),
+            )
+            if read_policy.accept_judge(analysis, verdict) is not None:
+                judgement = {**judgement, "evidence_judge": judge_raw}
+            decision = read_policy.decide(analysis, judge=verdict, **signals)
+
+    # 由确定性策略决定分支；文本只从固定模板 + 逐字引文组装
+    if decision.branch == "not_sufficient":
+        answer = (
+            "没有找到与这个问题相关的记录。"
+            if decision.level == "none"
+            else "记忆中没有找到足够的关联证据，无法回答这个问题。"
+        )
+    elif decision.branch == "cannot_compare":
+        answer = "现有记录不足，无法比较先后。" + read_service._render(ordered)
+    elif decision.branch == "cannot_confirm":
         answer = (
             "现有证据不能确认它们是不是同一个（"
             + "、".join(judgement.get("focus_objects") or [])
             + "）。"
         )
         answer += read_service._render(ordered)
-        return {
-            "mode": "template",
-            "answer": answer,
-            "citations": ordered,
-            "edges": expanded["edges"],
-            "sufficiency": judgement,
-            "unanswerable": False,
-            "uncertain": True,
-            "reason": "cannot_confirm_same",
-            "memory_coverage": "partial",
-            "answer_source": "memory",
-            "tokens": tokens,
-            "scanned": len(ids),
-        }
-
-    # 矛盾/前后不一：不挑一边作答，明确说"不能确定"
-    if judgement.get("asks_conflict") and judgement["covered"] >= 2:
+    elif decision.branch == "conflict":
         answer = "这几条记录在这一点上互相矛盾，不能确定。" + read_service._render(ordered)
-        return {
-            "mode": "template",
-            "answer": answer,
-            "citations": ordered,
-            "edges": expanded["edges"],
-            "sufficiency": {**judgement, "level": "partial"},
-            "unanswerable": False,
-            "uncertain": True,
-            "reason": "conflicting_records",
-            "memory_coverage": "partial",
-            "answer_source": "memory",
-            "tokens": tokens,
-            "scanned": len(ids),
-        }
-
-    # 记录本身是推测（"或许/也许/可能"）：问因果关系时不能把推测当结论
-    if any(cue in q for cue in CAUSAL_QUESTION_CUES):
-        hedges = [
-            word
-            for word in HEDGE_WORDS
-            if any(word in (item.get("quote") or "") or word in (item.get("statement") or "") for item in ordered)
-        ]
-        if hedges:
-            answer = (
-                "记录里这一步本身是推测或不确定的（出现「" + "、".join(hedges) + "」），不能确定。"
-            ) + read_service._render(ordered)
-            return {
-                "mode": "template",
-                "answer": answer,
-                "citations": ordered,
-                "edges": expanded["edges"],
-                "sufficiency": {**judgement, "level": "partial"},
-                "unanswerable": False,
-                "uncertain": True,
-                "reason": "source_hedged",
-                "memory_coverage": "partial",
-                "answer_source": "memory",
-                "tokens": tokens,
-                "scanned": len(ids),
-            }
-
-    reason: str | None = None
-    if judgement["uncertain"]:
+    elif decision.branch == "hedged":
+        answer = (
+            "记录里这一步本身是推测或不确定的（出现「" + "、".join(hedges) + "」），不能确定。"
+        ) + read_service._render(ordered)
+    elif decision.branch == "order_uncertain":
         if judgement["edges"] and all(
             edge["relation"] == "temporal_overlap" for edge in expanded["edges"]
         ):
@@ -415,59 +390,28 @@ def ask(
         else:
             answer = "现有记录没有足够的时间证据，无法排出先后。"
         answer += read_service._render(ordered)
-        coverage = "partial"
-    elif judgement["level"] == "partial" and judgement["asks_relation"]:
-        # 关键：明确表态"不能确认是同一件"，而不是只列引文
+    elif decision.branch == "partial_relation":
         answer = "这些记录彼此相关，但现有证据不能确认它们是同一件事或同一个对象。"
         answer += read_service._render(ordered)
-        coverage = "partial"
+    elif decision.branch == "attribute_missing":
+        answer = f"记忆中没有记录到所问的「{'、'.join(gaps)}」。" + read_service._render(ordered)
+    elif decision.branch == "judge_insufficient":
+        missing = "、".join(judge_raw.get("missing") or []) if judge_raw else ""
+        answer = f"记忆中没有记录到所问的「{missing or '所问信息'}」。" + read_service._render(ordered)
+    elif decision.branch == "judge_uncertain":
+        answer = "现有证据不足以确定答案。" + read_service._render(ordered)
     else:
-        gaps = read_service.attribute_gaps(q, ordered)
-        if gaps:
-            answer = f"记忆中没有记录到所问的「{'、'.join(gaps)}」。" + read_service._render(ordered)
-            judgement = {**judgement, "attribute_gaps": gaps}
-            judgement["level"] = "partial"
-            coverage = "partial"
-        else:
-            # 证据充分性判定（B 方案）：只收紧、不放宽；失败/关闭 → 原模板
-            judge = None
-            if config.LLM_JUDGE_ENABLED:
-                try:
-                    from ..llm.provider import build_default_provider
+        answer = read_service._render(ordered)
 
-                    judge_provider = provider if provider is not None else build_default_provider()
-                except Exception:  # noqa: BLE001 - 模型不可用不影响读路径
-                    judge_provider = None
-                judge = evidence_judge.judge(judge_provider, query=q, citations=ordered)
-            # 护栏（2026-12-14）：judge 的 insufficient 只在"它确实说了缺什么、
-            # 且这不是比较/同一性题"时才采纳。比较题（同一台/哪篇更早/两篇是不是）
-            # 往往需要"证据里两样东西不同"就能回答，7B 模型会保守地判 insufficient。
-            if judge is not None and judge["verdict"] == "insufficient":
-                comparison_question = bool(
-                    judgement.get("asks_order")
-                    or asks_sameness
-                    or explicit_compare
-                )
-                if comparison_question or not judge.get("missing") or not judge.get("used"):
-                    judge = None
-            if judge is not None:
-                judgement = {**judgement, "evidence_judge": judge}
-            if judge is not None and judge["verdict"] == "insufficient":
-                missing = "、".join(judge.get("missing") or []) or "所问信息"
-                answer = f"记忆中没有记录到所问的「{missing}」。" + read_service._render(ordered)
-                judgement = {**judgement, "level": "partial", "reason": "judge_insufficient"}
-                coverage = "partial"
-                reason = "judge_insufficient"
-            elif judge is not None and judge["verdict"] == "uncertain":
-                answer = "现有证据不足以确定答案。" + read_service._render(ordered)
-                judgement = {
-                    **judgement, "level": "partial", "uncertain": True, "reason": "judge_uncertain",
-                }
-                coverage = "partial"
-                reason = "judge_uncertain"
-            else:
-                answer = read_service._render(ordered)
-                coverage = "full"
+    # 与历史行为保持一致的 sufficiency 更新
+    if decision.branch in ("conflict", "hedged"):
+        judgement = {**judgement, "level": "partial"}
+    elif decision.branch == "attribute_missing":
+        judgement = {**judgement, "attribute_gaps": list(gaps), "level": "partial"}
+    elif decision.branch == "judge_insufficient":
+        judgement = {**judgement, "level": "partial", "reason": "judge_insufficient"}
+    elif decision.branch == "judge_uncertain":
+        judgement = {**judgement, "level": "partial", "uncertain": True, "reason": "judge_uncertain"}
 
     return {
         "mode": "template",
@@ -475,11 +419,11 @@ def ask(
         "citations": ordered,
         "edges": expanded["edges"],
         "sufficiency": judgement,
-        "unanswerable": False,
-        "uncertain": judgement["uncertain"],
-        "memory_coverage": coverage,
-        "answer_source": "memory",
-        "reason": reason,
+        "unanswerable": decision.unanswerable,
+        "uncertain": decision.uncertain,
+        "reason": decision.api_reason,
+        "memory_coverage": decision.coverage,
+        "answer_source": "none" if decision.branch == "not_sufficient" else "memory",
         "tokens": tokens,
         "scanned": len(ids),
     }

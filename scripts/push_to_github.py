@@ -107,6 +107,7 @@ INCLUDE_PATTERNS = [
     "docs/样本集扩容*.md",
     "docs/现状*.md",
     "docs/P4-全面验证*.md",
+    "docs/读路径-*.md",
     "docs/F18-*.md",
     "docs/未解决*.md",
     "docs/对话*.md",

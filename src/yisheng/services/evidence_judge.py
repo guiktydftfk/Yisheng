@@ -116,15 +116,20 @@ def _parse(raw: str) -> dict[str, Any] | None:
     }
 
 
-def judge(provider: Any, *, query: str, citations: list[dict[str, Any]]) -> dict[str, Any] | None:
-    """调用模型判定证据是否充分。失败/不可用/解析不合法 → None。"""
-    if provider is None or not citations:
-        return None
+def build_prompt(query: str, citations: list[dict[str, Any]]) -> str:
+    """构造 judge 的 user prompt（问题 + 引文窗口）。"""
     lines = []
     for index, citation in enumerate(citations[: config.LLM_JUDGE_MAX_EVIDENCE], 1):
         quote = str(citation.get("quote") or "").replace("\n", " ")[:200]
         lines.append(f"{index} : {quote}")
-    prompt = TEMPLATE.format(query=query, evidence="\n".join(lines))
+    return TEMPLATE.format(query=query, evidence="\n".join(lines))
+
+
+def judge(provider: Any, *, query: str, citations: list[dict[str, Any]]) -> dict[str, Any] | None:
+    """调用模型判定证据是否充分。失败/不可用/解析不合法 → None。"""
+    if provider is None or not citations:
+        return None
+    prompt = build_prompt(query, citations)
     try:
         result = provider.generate(
             LLMRequest(system=SYSTEM, user=prompt, max_tokens=300, temperature=0.0)
@@ -145,4 +150,4 @@ def judge(provider: Any, *, query: str, citations: list[dict[str, Any]]) -> dict
     return parsed
 
 
-__all__ = ["judge"]
+__all__ = ["build_prompt", "judge"]
