@@ -382,11 +382,15 @@ def relevance_gate(
     query: str,
     *,
     history: list[str] | None = None,
+    conn: sqlite3.Connection | None = None,
 ) -> list[dict[str, Any]]:
-    """按 P3 同一口径过滤引文：内容词命中数必须 ≥ min_hits。
+    """按"相关性"过滤引文：IDF 加权的命中分（默认），或旧的命中数门槛。
 
-    P4 关联读路径直接复用这个函数——否则它"找到一点引文就作答"，
-    对抗题拒答只有 27/40（P3 是 38/40）。见 docs/P4-全面验证-20261213.md §四。
+    为什么用 IDF：一个稀有词（型号名）比两个常用词（什么/时间）更能证明相关。
+    实测（docs/P4-全面验证-20261213.md §十五）：IDF 阈值 3.5 在"夹具事实"与
+    "全文事实"两种形态下都优于"命中 2 个词"的硬门槛——拒答更高、答案更全。
+
+    兼容：传 `conn=None` 或设 `GATE_MIN_HITS` 时退回旧的命中数逻辑。
     """
     tokens = _tokens(query)
     context = [item for item in (history or []) if item][-3:]
@@ -399,6 +403,10 @@ def relevance_gate(
     filter_tokens = tokens
     if use_context and cue_hit:
         filter_tokens = tokens + [word for word in context_tokens if word not in tokens]
+
+    if conn is not None and not config.GATE_MIN_HITS:
+        return _idf_gate(citations, _content_tokens(filter_tokens), conn)
+
     gate_tokens = _content_tokens(filter_tokens) if use_context else filter_tokens
     if config.GATE_MIN_HITS:
         min_hits = config.GATE_MIN_HITS
@@ -409,6 +417,40 @@ def relevance_gate(
         for item in citations
         if sum(1 for token in gate_tokens if token in item["quote"] or token in item["statement"]) >= min_hits
     ]
+
+
+def _idf_gate(
+    citations: list[dict[str, Any]],
+    gate_tokens: list[str],
+    conn: sqlite3.Connection,
+) -> list[dict[str, Any]]:
+    """保留"命中词 IDF 之和 ≥ 阈值"的引文。df 每次查询内缓存。"""
+    if not gate_tokens or not citations:
+        return []
+    total = conn.execute(store_sql.get("bm25.corpus")).fetchone()["n"] or 1
+    if config.GATE_IDF_THRESHOLD > 0:
+        threshold = config.GATE_IDF_THRESHOLD
+    else:
+        # 自适应：df=1 的词的 idf 是上限，取它的固定比例作阈值。
+        max_idf = math.log((total + 1) / 2) + 1.0
+        threshold = config.GATE_IDF_RATIO * max_idf
+    cache: dict[str, float] = {}
+
+    def idf(token: str) -> float:
+        value = cache.get(token)
+        if value is None:
+            df = conn.execute(store_sql.get("bm25.df"), {"like": f"%{token}%"}).fetchone()["n"] or 0
+            value = math.log((total + 1) / (df + 1)) + 1.0
+            cache[token] = value
+        return value
+
+    kept = []
+    for item in citations:
+        matched = [token for token in gate_tokens if token in item["quote"] or token in item["statement"]]
+        if sum(idf(token) for token in matched) >= threshold:
+            kept.append(item)
+    return kept
+
 
 
 def ask(

@@ -231,7 +231,7 @@ def ask(
     # 原行为（不做门槛）；弱线索/无线索一律按 P3 门槛走。
     STRONG_RELATION_CUES = ("同一", "一件", "哪个先", "先后", "关系", "有关", "是不是", "还是", "分别")
     if not (asks_relation and any(cue in q for cue in STRONG_RELATION_CUES)):
-        citations = read_service.relevance_gate(citations, q, history=history)
+        citations = read_service.relevance_gate(citations, q, history=history, conn=conn)
 
     unique: dict[str, dict] = {}
     for item in citations:

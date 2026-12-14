@@ -139,6 +139,8 @@ INCLUDE_PATTERNS = [
     "eval/p4_refusal_attribution_v1.json",
     "eval/p4_gate_variants_v1.json",
     "eval/p4_gate_fullfacts_v1.json",
+    "eval/p4_idf_gate_*.json",
+    "eval/p4_doc_gate_*.json",
     "eval/f18_*.json",
     "eval/embed_v1.json",
     "eval/wrong_activation_v1.json",

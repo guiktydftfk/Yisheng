@@ -1,0 +1,81 @@
+{
+  "fixture": {
+    "A": {
+      "refused": "38/40",
+      "answer_full": 0.473,
+      "by_type": {
+        "single": 0.75,
+        "paraphrase": 0.152,
+        "temporal": 0.3,
+        "multi": 0.6
+      },
+      "uncertain": "4/9"
+    },
+    "I2.0": {
+      "refused": "35/40",
+      "answer_full": 0.527,
+      "by_type": {
+        "single": 0.8,
+        "paraphrase": 0.242,
+        "temporal": 0.3,
+        "multi": 0.6
+      },
+      "uncertain": "3/9"
+    },
+    "I2.5": {
+      "refused": "39/40",
+      "answer_full": 0.495,
+      "by_type": {
+        "single": 0.725,
+        "paraphrase": 0.242,
+        "temporal": 0.3,
+        "multi": 0.6
+      },
+      "uncertain": "3/9"
+    },
+    "I3.0": {
+      "refused": "40/40",
+      "answer_full": 0.495,
+      "by_type": {
+        "single": 0.725,
+        "paraphrase": 0.242,
+        "temporal": 0.3,
+        "multi": 0.6
+      },
+      "uncertain": "3/9"
+    },
+    "I3.5": {
+      "refused": "40/40",
+      "answer_full": 0.495,
+      "by_type": {
+        "single": 0.725,
+        "paraphrase": 0.242,
+        "temporal": 0.3,
+        "multi": 0.6
+      },
+      "uncertain": "3/9"
+    },
+    "M2.5": {
+      "refused": "39/40",
+      "answer_full": 0.495,
+      "by_type": {
+        "single": 0.725,
+        "paraphrase": 0.242,
+        "temporal": 0.3,
+        "multi": 0.6
+      },
+      "uncertain": "3/9"
+    },
+    "M3.0": {
+      "refused": "40/40",
+      "answer_full": 0.495,
+      "by_type": {
+        "single": 0.725,
+        "paraphrase": 0.242,
+        "temporal": 0.3,
+        "multi": 0.6
+      },
+      "uncertain": "3/9"
+    }
+  }
+}

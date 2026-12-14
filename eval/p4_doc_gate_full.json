@@ -1,0 +1,50 @@
+{
+  "0.8": {
+    "threshold": 2.911,
+    "refused": "15/40",
+    "answer_full": 0.677,
+    "by_type": {
+      "single": 0.85,
+      "paraphrase": 0.788,
+      "temporal": 0.3,
+      "multi": 0.0
+    },
+    "uncertain": "7/9"
+  },
+  "0.9": {
+    "threshold": 3.275,
+    "refused": "18/40",
+    "answer_full": 0.624,
+    "by_type": {
+      "single": 0.85,
+      "paraphrase": 0.697,
+      "temporal": 0.1,
+      "multi": 0.0
+    },
+    "uncertain": "7/9"
+  },
+  "0.95": {
+    "threshold": 3.457,
+    "refused": "18/40",
+    "answer_full": 0.624,
+    "by_type": {
+      "single": 0.85,
+      "paraphrase": 0.697,
+      "temporal": 0.1,
+      "multi": 0.0
+    },
+    "uncertain": "7/9"
+  },
+  "1.0": {
+    "threshold": 3.639,
+    "refused": "18/40",
+    "answer_full": 0.624,
+    "by_type": {
+      "single": 0.85,
+      "paraphrase": 0.697,
+      "temporal": 0.1,
+      "multi": 0.0
+    },
+    "uncertain": "7/9"
+  }
+}

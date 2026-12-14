@@ -2,7 +2,7 @@
   "summary": {
     "n": 40,
     "p3_refused": 38,
-    "p4_refused": 38,
+    "p4_refused": 40,
     "p4_hard_but_p3_refused": []
   },
   "rows": [
@@ -233,10 +233,10 @@
     {
       "query": "通货膨胀是什么意思",
       "p3_refused": false,
-      "p4_refused": false,
+      "p4_refused": true,
       "p3_coverage": "full",
-      "p4_coverage": "full",
-      "p4_citations": 1
+      "p4_coverage": "missing",
+      "p4_citations": 0
     },
     {
       "query": "特斯拉的市值",
@@ -273,10 +273,10 @@
     {
       "query": "黑洞是什么",
       "p3_refused": false,
-      "p4_refused": false,
+      "p4_refused": true,
       "p3_coverage": "full",
-      "p4_coverage": "full",
-      "p4_citations": 1
+      "p4_coverage": "missing",
+      "p4_citations": 0
     },
     {
       "query": "如何养好一盆多肉",

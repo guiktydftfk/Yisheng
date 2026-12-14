@@ -1,0 +1,81 @@
+{
+  "full": {
+    "A": {
+      "refused": "25/40",
+      "answer_full": 0.516,
+      "by_type": {
+        "single": 0.825,
+        "paraphrase": 0.364,
+        "temporal": 0.3,
+        "multi": 0.0
+      },
+      "uncertain": "7/9"
+    },
+    "I2.0": {
+      "refused": "7/40",
+      "answer_full": 0.688,
+      "by_type": {
+        "single": 0.875,
+        "paraphrase": 0.758,
+        "temporal": 0.4,
+        "multi": 0.0
+      },
+      "uncertain": "7/9"
+    },
+    "I2.5": {
+      "refused": "14/40",
+      "answer_full": 0.613,
+      "by_type": {
+        "single": 0.825,
+        "paraphrase": 0.606,
+        "temporal": 0.4,
+        "multi": 0.0
+      },
+      "uncertain": "7/9"
+    },
+    "I3.0": {
+      "refused": "19/40",
+      "answer_full": 0.613,
+      "by_type": {
+        "single": 0.825,
+        "paraphrase": 0.606,
+        "temporal": 0.4,
+        "multi": 0.0
+      },
+      "uncertain": "7/9"
+    },
+    "I3.5": {
+      "refused": "25/40",
+      "answer_full": 0.548,
+      "by_type": {
+        "single": 0.775,
+        "paraphrase": 0.515,
+        "temporal": 0.3,
+        "multi": 0.0
+      },
+      "uncertain": "7/9"
+    },
+    "M2.5": {
+      "refused": "14/40",
+      "answer_full": 0.613,
+      "by_type": {
+        "single": 0.825,
+        "paraphrase": 0.606,
+        "temporal": 0.4,
+        "multi": 0.0
+      },
+      "uncertain": "7/9"
+    },
+    "M3.0": {
+      "refused": "19/40",
+      "answer_full": 0.613,
+      "by_type": {
+        "single": 0.825,
+        "paraphrase": 0.606,
+        "temporal": 0.4,
+        "multi": 0.0
+      },
+      "uncertain": "7/9"
+    }
+  }
+}

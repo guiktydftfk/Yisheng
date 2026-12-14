@@ -5,8 +5,8 @@
       "cand_full": 0.978,
       "cand_recall": 0.989,
       "seed_full": 0.978,
-      "answer_full": 0.462,
-      "refused": 44,
+      "answer_full": 0.484,
+      "refused": 52,
       "verbatim_all": true
     },
     "non_adversarial": {
@@ -14,8 +14,8 @@
       "cand_full": 0.978,
       "cand_recall": 0.989,
       "seed_full": 0.978,
-      "answer_full": 0.462,
-      "refused": 44,
+      "answer_full": 0.484,
+      "refused": 52,
       "verbatim_all": true
     },
     "by_type": {
@@ -33,8 +33,8 @@
         "cand_full": 1.0,
         "cand_recall": 1.0,
         "seed_full": 1.0,
-        "answer_full": 0.152,
-        "refused": 31,
+        "answer_full": 0.242,
+        "refused": 32,
         "verbatim_all": true
       },
       "single": {
@@ -42,8 +42,8 @@
         "cand_full": 1.0,
         "cand_recall": 1.0,
         "seed_full": 1.0,
-        "answer_full": 0.75,
-        "refused": 6,
+        "answer_full": 0.725,
+        "refused": 13,
         "verbatim_all": true
       },
       "temporal": {
@@ -62,8 +62,8 @@
         "cand_full": 0.968,
         "cand_recall": 0.984,
         "seed_full": 0.968,
-        "answer_full": 0.387,
-        "refused": 18,
+        "answer_full": 0.419,
+        "refused": 20,
         "verbatim_all": true
       },
       "dev": {
@@ -71,8 +71,8 @@
         "cand_full": 0.984,
         "cand_recall": 0.992,
         "seed_full": 0.984,
-        "answer_full": 0.5,
-        "refused": 26,
+        "answer_full": 0.516,
+        "refused": 32,
         "verbatim_all": true
       }
     },
@@ -83,8 +83,8 @@
         "cand_full": 1.0,
         "cand_recall": 1.0,
         "seed_full": 1.0,
-        "answer_full": 0.214,
-        "refused": 9,
+        "answer_full": 0.286,
+        "refused": 12,
         "verbatim_all": true
       }
     },
@@ -95,8 +95,8 @@
         "cand_full": 0.975,
         "cand_recall": 0.987,
         "seed_full": 0.975,
-        "answer_full": 0.506,
-        "refused": 35,
+        "answer_full": 0.519,
+        "refused": 40,
         "verbatim_all": true
       }
     }
@@ -108,8 +108,8 @@
       "cand_full": 0.989,
       "cand_recall": 0.989,
       "seed_full": 0.989,
-      "answer_full": 0.473,
-      "refused": 44,
+      "answer_full": 0.495,
+      "refused": 52,
       "verbatim_all": true
     },
     "non_adversarial": {
@@ -117,8 +117,8 @@
       "cand_full": 0.989,
       "cand_recall": 0.989,
       "seed_full": 0.989,
-      "answer_full": 0.473,
-      "refused": 44,
+      "answer_full": 0.495,
+      "refused": 52,
       "verbatim_all": true
     },
     "by_type": {
@@ -136,8 +136,8 @@
         "cand_full": 0.97,
         "cand_recall": 0.97,
         "seed_full": 0.97,
-        "answer_full": 0.152,
-        "refused": 31,
+        "answer_full": 0.242,
+        "refused": 32,
         "verbatim_all": true
       },
       "single": {
@@ -145,8 +145,8 @@
         "cand_full": 1.0,
         "cand_recall": 1.0,
         "seed_full": 1.0,
-        "answer_full": 0.75,
-        "refused": 6,
+        "answer_full": 0.725,
+        "refused": 13,
         "verbatim_all": true
       },
       "temporal": {
@@ -165,8 +165,8 @@
         "cand_full": 1.0,
         "cand_recall": 1.0,
         "seed_full": 1.0,
-        "answer_full": 0.387,
-        "refused": 18,
+        "answer_full": 0.419,
+        "refused": 20,
         "verbatim_all": true
       },
       "dev": {
@@ -174,28 +174,22 @@
         "cand_full": 0.984,
         "cand_recall": 0.984,
         "seed_full": 0.984,
-        "answer_full": 0.516,
-        "refused": 26,
+        "answer_full": 0.532,
+        "refused": 32,
         "verbatim_all": true
       }
     }
   },
   "refusal_adversarial": {
     "bm25": {
-      "refused": 38,
+      "refused": 40,
       "n": 40,
-      "hard_answered": [
-        "通货膨胀是什么意思",
-        "黑洞是什么"
-      ]
+      "hard_answered": []
     },
     "hybrid": {
-      "refused": 38,
+      "refused": 40,
       "n": 40,
-      "hard_answered": [
-        "通货膨胀是什么意思",
-        "黑洞是什么"
-      ]
+      "hard_answered": []
     }
   },
   "sameness_pairs_v2": {
@@ -559,20 +553,20 @@
   },
   "latency": {
     "bm25": {
-      "p50_ms": 5.71,
-      "p95_ms": 8.56,
-      "max_ms": 9.92
+      "p50_ms": 6.98,
+      "p95_ms": 12.12,
+      "max_ms": 13.07
     },
     "hybrid": {
-      "p50_ms": 880.95,
-      "p95_ms": 920.8,
-      "max_ms": 1423.89
+      "p50_ms": 1042.17,
+      "p95_ms": 1093.36,
+      "max_ms": 1404.1
     }
   },
   "threshold_verdict": {
     "candidate_full_ge_50": true,
     "candidate_recall_ge_65": true,
-    "refusal_all": false,
+    "refusal_all": true,
     "verbatim_100": true,
     "uncertain_no_definite": false,
     "same_month_before_0": true,
@@ -582,19 +576,16 @@
   },
   "overall": "REVIEW",
   "gaps": {
-    "answer_full_bm25": 0.462,
-    "answer_full_paraphrase": 0.152,
+    "answer_full_bm25": 0.484,
+    "answer_full_paraphrase": 0.242,
     "uncertain_violations": [
       "b12",
       "b26"
     ],
-    "refusal_hard_answered": [
-      "通货膨胀是什么意思",
-      "黑洞是什么"
-    ],
+    "refusal_hard_answered": [],
     "dialogue_full": 0,
     "sameness_same_detected": 0,
-    "hybrid_p50_ms": 880.95,
+    "hybrid_p50_ms": 1042.17,
     "candidate_note": "seed_limit=20 在 27 篇上近饱和，候选层信号弱；答案层 answer_full 才是瓶颈"
   }
 }

@@ -93,6 +93,12 @@ EMBED_MAX_CORPUS: int = int(os.environ.get("YISHENG_EMBED_MAX_CORPUS", "500"))
 
 # 引文相关性门槛：0 = 按长度启发式（2 或 1）；1 = 一律只要求 1 个内容词
 GATE_MIN_HITS: int = int(os.environ.get("YISHENG_GATE_MIN_HITS", "0"))
+# IDF 加权门槛（推荐）：命中词 idf 之和 ≥ 阈值才保留引文。
+# 阈值默认**随语料规模自适应**：ratio × 最大可能 idf（df=1 的词）。
+# 这样小语料（新用户几条记忆）不会被误拒，大语料下保持"一个稀有词足够"的判别力。
+# 设 GATE_IDF_THRESHOLD>0 可强制使用绝对值（评测复现用）。
+GATE_IDF_RATIO: float = float(os.environ.get("YISHENG_GATE_IDF_RATIO", "0.95"))
+GATE_IDF_THRESHOLD: float = float(os.environ.get("YISHENG_GATE_IDF", "0"))
 
 # --------------------------------------------------------------------------
 # 网络：默认只监听回环地址（总纲要求，不得暴露公网）
