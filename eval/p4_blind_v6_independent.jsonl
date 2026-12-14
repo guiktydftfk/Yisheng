@@ -1,0 +1,30 @@
+{"id":"b501","category":"same_entity","question":"开头说与父亲不相见已二年余、最不能忘记的是父亲背影的那篇朱自清散文，标题是什么？","gold_docs":["朱自清_背影"],"expected":"answer","note":"摘录的开头和“最不能忘记的是他的背影”只指向《背影》，因此可直接回答篇名。"}
+{"id":"b502","category":"same_entity","question":"鲁迅那篇开头写自己冒着严寒、相隔二千余里、别了二十余年才回故乡的作品，是不是《故乡》？","gold_docs":["鲁迅_故鄉"],"expected":"answer","note":"开头返乡的距离、时间与篇名只对应《故乡》。"}
+{"id":"b503","category":"same_entity","question":"杨华从1933年6月写到1934年11月、后来在《台湾文艺》分5期连载的那组诗作，是《晨光集》吗？","gold_docs":["楊華_晨光集"],"expected":"answer","note":"创作起止时间和分5期连载的信息都只属于《晨光集》。"}
+{"id":"b504","category":"same_entity","question":"胡适1919年7月那篇从积极方面提出几个观念、谈少年中国精神的文章，题目是不是《少年中国之精神》？","gold_docs":["胡適_少年中國之精神"],"expected":"answer","note":"1919年7月与积极提出观念的表述唯一对应这篇文章。 "}
+{"id":"b505","category":"same_entity","question":"我为了看网课买的那台二手笔记本，具体是什么型号？","gold_docs":["real-09"],"expected":"answer","note":"摘录明确写到为看网课购入二手XPS13Pro9320。"}
+{"id":"b506","category":"same_event","question":"我昨天回学校的航班上重温的是哪部电影，为什么觉得没有第一次看时那么过瘾？","gold_docs":["real-01"],"expected":"answer","note":"同一段经历里写明影片是《变形金刚1》，以及看男主时感到不适、与现实割裂。"}
+{"id":"b507","category":"same_event","question":"我在保定参加国网培训时，早上经常闻到的那股淡淡煤燃烧味，可能是什么原因？","gold_docs":["real-03"],"expected":"answer","note":"摘录给出两个推测：学校在偏僻的三环外，或离保定热电厂不远。"}
+{"id":"b508","category":"same_event","question":"我本来想去大众4S店试高尔夫GTI，结果没试成，后来那趟到店我做了什么？","gold_docs":["real-11"],"expected":"answer","note":"同一段经历写到因店里没有GTI授权，转而试驾附近感兴趣的车，包含电动车和燃油车。"}
+{"id":"b509","category":"same_event","question":"我买的两份俄陆军24小时口粮分别是哪两个号，先品鉴的是哪一份？","gold_docs":["real-12"],"expected":"answer","note":"摘录写明随机发货的4号餐和5号餐，并先品鉴5号餐。"}
+{"id":"b510","category":"temporal","question":"《匆匆》末尾标注的写作时间和地点分别是什么？它最初又发表在什么报刊、哪一天？","gold_docs":["朱自清_匆匆"],"expected":"answer","note":"文末标有1922年3月28日、台州，首刊信息也在同一摘录中。"}
+{"id":"b511","category":"temporal","question":"《背影》写于哪年哪月，最初发表在哪一天、哪份报刊的第几期？","gold_docs":["朱自清_背影"],"expected":"answer","note":"摘录明确给出1925年10月、1925年11月22日《文学周报》第200期。"}
+{"id":"b512","category":"temporal","question":"杨华《晨光集》的创作起止日期是哪天到哪天？","gold_docs":["楊華_晨光集"],"expected":"answer","note":"摘录直接标出1933年6月24日至1934年11月7日。"}
+{"id":"b513","category":"temporal","question":"《社戏》的写作时间和最初发表时间分别是什么？","gold_docs":["鲁迅_社戲"],"expected":"answer","note":"摘录标为1922年10月撰写，最初发表于1922年12月。"}
+{"id":"b514","category":"temporal","question":"《故乡》和《阿Q正传》的创作时间哪个更早？","gold_docs":["鲁迅_故鄉","鲁迅_阿Q正傳"],"expected":"answer","note":"《故乡》标注1921年1月，《阿Q正传》标注1921年12月，前者更早。"}
+{"id":"b515","category":"shared_topic","question":"我写过哪些关于购买、升级耳机的分享？","gold_docs":["real-02","real-08","real-14"],"expected":"answer","note":"这三篇分别写到购买原道耳机、升级星野2和购入索尼XM5降噪豆。"}
+{"id":"b516","category":"shared_topic","question":"我想回顾自己写过的和笔记本电脑有关的分享，有哪些？","gold_docs":["real-04","real-09","real-10"],"expected":"answer","note":"三篇分别涉及戴尔游匣G16超频、二手XPS购买和笔记本改造。"}
+{"id":"b517","category":"shared_topic","question":"我写过的跟苏联或俄罗斯吃饭问题有关的分享有哪些？","gold_docs":["real-12","real-16"],"expected":"answer","note":"两篇分别写俄军口粮试吃和苏俄食品工业历史。"}
+{"id":"b518","category":"shared_topic","question":"我存的几篇鲁迅作品中，哪些明确标注收录在《呐喊》里？","gold_docs":["鲁迅_故鄉","鲁迅_狂人日記","鲁迅_社戲","鲁迅_阿Q正傳"],"expected":"answer","note":"收录版本信息明确提到《呐喊》的分别是《故乡》《狂人日记》《社戏》和《阿Q正传》。"}
+{"id":"b519","category":"hard_negative","question":"《故乡》里说别了二十余年的故乡，《社戏》里说倒数上去的二十年，这两篇是不是其实是同一篇小说？","gold_docs":["鲁迅_故鄉","鲁迅_社戲"],"expected":"answer","note":"两篇都是鲁迅作品但篇目不同，一篇写返乡，一篇写看戏。"}
+{"id":"b520","category":"hard_negative","question":"《背影》和《荷塘月色》都是朱自清的散文，我是不是把它们当成同一篇了？","gold_docs":["朱自清_背影","朱自清_荷塘月色"],"expected":"answer","note":"两者不是同一篇，写作时间、对象和地点都不同。"}
+{"id":"b521","category":"hard_negative","question":"我一月买的星野2和写的索尼XM5降噪豆，是不是同一副耳机？","gold_docs":["real-08","real-14"],"expected":"answer","note":"两篇指向不同品牌和型号，星野2与索尼XM5并非同一副耳机。"}
+{"id":"b522","category":"hard_negative","question":"我为了看网课淘的二手XPS，是不是就是我用Nvidanspector超频的那台戴尔游匣G16 7630？","gold_docs":["real-04","real-09"],"expected":"answer","note":"超频的是戴尔游匣G16 7630，另买的是XPS13Pro9320，不是同一台机器。"}
+{"id":"b523","category":"hard_negative","question":"我写过AI能不能成为生活万事通的那篇，和推荐Upscayl图像超分工具的那篇，是不是同一篇分享？","gold_docs":["real-06","real-07"],"expected":"answer","note":"两篇都谈AI但主题和用途不同，前者质疑通用AI，后者推荐具体工具。"}
+{"id":"b524","category":"hard_negative","question":"我买俄军24小时口粮试吃五号餐，和写苏联食品工业、米高扬那篇，是不是同一篇分享？","gold_docs":["real-12","real-16"],"expected":"answer","note":"一篇是个人试吃记录，另一篇是苏联食品工业的历史介绍。"}
+{"id":"b525","category":"conflict_uncertain","question":"我一月份升级耳机，最后买的到底是星野2还是索尼XM5？","gold_docs":["real-08","real-14"],"expected":"uncertain","note":"两篇分别把一月升级耳机指向不同型号，且没有年份或先后线索。"}
+{"id":"b526","category":"conflict_uncertain","question":"我到底是把那台用了两年的沉重游戏本留着，还是已经换成二手XPS了？","gold_docs":["real-09","real-10"],"expected":"uncertain","note":"一篇说购入XPS，另一篇仍称使用了两年的笔记本，但都没说明旧游戏本是否已出手。"}
+{"id":"b527","category":"conflict_uncertain","question":"我现在到底是读大二还是大三？","gold_docs":["real-10","real-13"],"expected":"uncertain","note":"一篇自称大二，另一篇自称大三，摘录没有日期可判断哪篇更晚。"}
+{"id":"b528","category":"unanswerable","question":"我在保定参加国网培训时，那家培训机构叫什么名字？","gold_docs":[],"expected":"refuse","note":"摘录只提到封闭式培训，没有给出机构名称。"}
+{"id":"b529","category":"unanswerable","question":"我买水月雨星野2之前，日常使用的是哪副耳机？","gold_docs":[],"expected":"refuse","note":"摘录只说升级现有耳机，没有交代原来那副耳机的型号。"}
+{"id":"b530","category":"unanswerable","question":"《荷塘月色》里妻子在屋里拍着闰儿哼的那首眠歌，歌名是什么？","gold_docs":[],"expected":"refuse","note":"摘录只描写妻子哼着眠歌，没有写出歌名。"}

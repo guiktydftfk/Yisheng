@@ -5,7 +5,7 @@
     "full_hit_rate": 1.0,
     "mean_recall": 1.0,
     "refusal": {
-      "ok": 1,
+      "ok": 2,
       "n": 3
     },
     "uncertain_behaviour": {
@@ -286,7 +286,7 @@
       "citations": 2,
       "coverage": "full",
       "source": "memory",
-      "answer": "2026-12-14：「在开始本文之前，有必要先介绍一下ASMR是什么。ASMR，全称为自发性知觉经络反」；2026-12-14：「在人工智能高速发展的当下，各",
+      "answer": "2026-12-14：「在人工智能高速发展的当下，各种通用型语言大模型已经渗透到了我们生活的每个角落，国」；2026-12-14：「在开始本文之前，有必要先介绍",
       "verbatim": true
     },
     {
@@ -457,12 +457,12 @@
       "hit": 0,
       "full": false,
       "unanswerable": false,
-      "level": "full",
+      "level": "partial",
       "uncertain": false,
       "citations": 1,
-      "coverage": "full",
+      "coverage": "partial",
       "source": "memory",
-      "answer": "2026-12-14：「因为要参加考国网的培训，所以在保定待了一段时间，在保定的这段时间虽然是一直待在培」",
+      "answer": "记忆中没有记录到所问的「通过」。2026-12-14：「因为要参加考国网的培训，所以在保定待了一段时间，在保定的这段时间虽然是一直待在培」",
       "verbatim": true
     },
     {

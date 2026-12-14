@@ -249,6 +249,10 @@ COUNT_PATTERN = re.compile(
 NAME_PATTERN = re.compile(r"[A-Za-z][A-Za-z0-9._+-]{1,}|《[^》]{1,20}》|「[^」]{1,12}」|“[^”]{1,12}”")
 # 问到的"具体编号/型号"：三号餐、XPS13Pro、EM6l……证据里没有 → 不能假装在回答它
 SPECIFIC_ITEM_PATTERN = re.compile(r"([一二三四五六七八九十\d]+号)|([A-Za-z][A-Za-z0-9._-]{2,})")
+# 结果类问法："最后考过了吗/通过了吗"——证据里没有结果，就不能拿过程来回答
+OUTCOME_PATTERN = re.compile(
+    r"(通过|考过|考上|录取|成功|上岸|及格|毕业)(?:了|与否|没|没有)?(?=吗|没有|与否|？|\?|$)"
+)
 
 ATTRIBUTE_KINDS = (
     ("date", ("哪年", "哪一年", "什么时候", "何时", "日期", "哪天", "哪个月", "几月", "几号", "星期几", "几点", "生日")),
@@ -296,6 +300,10 @@ def attribute_gaps(query: str, citations: list[dict[str, Any]]) -> list[str]:
             gaps.append(term)
     for match in SPECIFIC_ITEM_PATTERN.finditer(query):
         term = match.group(0)
+        if term and term not in corpus:
+            gaps.append(term)
+    for match in OUTCOME_PATTERN.finditer(query):
+        term = match.group(1)
         if term and term not in corpus:
             gaps.append(term)
     # 去重并保持顺序
