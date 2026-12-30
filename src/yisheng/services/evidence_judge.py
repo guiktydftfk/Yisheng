@@ -125,9 +125,24 @@ def build_prompt(query: str, citations: list[dict[str, Any]]) -> str:
     return TEMPLATE.format(query=query, evidence="\n".join(lines))
 
 
+def _is_certified(model: str) -> bool:
+    """未通过能力认证的模型不得到 judge 角色（2026-12-30）。
+
+    ``*`` 仅用于开发绕过；空名单 = 全部拒绝。
+    """
+    certified = config.LLM_JUDGE_CERTIFIED
+    if "*" in certified:
+        return True
+    return bool(model) and model in certified
+
+
 def judge(provider: Any, *, query: str, citations: list[dict[str, Any]]) -> dict[str, Any] | None:
-    """调用模型判定证据是否充分。失败/不可用/解析不合法 → None。"""
+    """调用模型判定证据是否充分。失败/不可用/解析不合法/未认证 → None。"""
     if provider is None or not citations:
+        return None
+    # 尽量在调用前用 provider/配置的模型名挡掉未认证模型；调用后再按 result.model 复核。
+    hint = str(getattr(provider, "model", "") or config.LLM_MODEL_NAME or "")
+    if hint and not _is_certified(hint):
         return None
     prompt = build_prompt(query, citations)
     try:
@@ -139,13 +154,16 @@ def judge(provider: Any, *, query: str, citations: list[dict[str, Any]]) -> dict
     parsed = _parse(getattr(result, "text", ""))
     if parsed is None:
         return None
+    model = str(getattr(result, "model", ""))
+    if not _is_certified(model):
+        return None
     limit = min(len(citations), config.LLM_JUDGE_MAX_EVIDENCE)
     parsed["used"] = [number for number in parsed["used"] if 1 <= number <= limit]
     # 说 sufficient 却没给任何合法证据编号 → 不可信，按 insufficient 处理
     if parsed["verdict"] == "sufficient" and not parsed["used"]:
         parsed["verdict"] = "insufficient"
         parsed["reason"] = parsed["reason"] or "sufficient_without_evidence"
-    parsed["model"] = str(getattr(result, "model", ""))
+    parsed["model"] = model
     parsed["prompt_version"] = config.LLM_JUDGE_PROMPT_VERSION
     return parsed
 

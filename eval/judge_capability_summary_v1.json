@@ -1,0 +1,10 @@
+{
+  "total": 60,
+  "by_gold": {
+    "sufficient": 20,
+    "insufficient": 20,
+    "uncertain": 20
+  },
+  "problems": [],
+  "source": "sufficient seeds: Qwen3.8 Max (cap-author); uncertain: hand-built from conflicts/hedges; insufficient: paired by removing answer quote"
+}

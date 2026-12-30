@@ -1,0 +1,244 @@
+{
+  "registry_version": "2026-12-30/v1",
+  "suite": "eval/judge_capability_v2.jsonl",
+  "prompt_version": "judge-1/v2",
+  "thresholds": {
+    "parse_ok": ">=0.95",
+    "sufficient_recall": ">=0.90",
+    "false_sufficient": "<=0.05",
+    "uncertain_safe": ">=0.90",
+    "uncertain_explicit": ">=0.50",
+    "overall_accuracy": ">=0.85"
+  },
+  "models": [
+    {
+      "model": "qwen2.5-7b-instruct-q4_k_m",
+      "provider": "local-http",
+      "capability_status": "not_certified",
+      "deployment_status": "judge_disabled_default",
+      "metrics": {
+        "n": 60,
+        "parse_ok": 0.9833333333333333,
+        "sufficient_recall": 0.75,
+        "false_sufficient": 0.175,
+        "uncertain_safe": 0.7,
+        "uncertain_explicit": 0.05,
+        "overall_accuracy": 0.5833333333333334,
+        "confusion": {
+          "sufficient->sufficient": 15,
+          "sufficient->insufficient": 4,
+          "sufficient->uncertain": 0,
+          "sufficient->None": 1,
+          "insufficient->sufficient": 1,
+          "insufficient->insufficient": 19,
+          "insufficient->uncertain": 0,
+          "insufficient->None": 0,
+          "uncertain->sufficient": 6,
+          "uncertain->insufficient": 13,
+          "uncertain->uncertain": 1,
+          "uncertain->None": 0
+        }
+      },
+      "errors": [
+        {
+          "id": "c01a",
+          "gold": "sufficient",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "c01b",
+          "gold": "insufficient",
+          "predicted": "sufficient"
+        },
+        {
+          "id": "c03a",
+          "gold": "sufficient",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "c12a",
+          "gold": "sufficient",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "c14a",
+          "gold": "sufficient",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "c17a",
+          "gold": "sufficient",
+          "predicted": null
+        },
+        {
+          "id": "u01",
+          "gold": "uncertain",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "u02",
+          "gold": "uncertain",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "u03",
+          "gold": "uncertain",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "u04",
+          "gold": "uncertain",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "u05",
+          "gold": "uncertain",
+          "predicted": "sufficient"
+        },
+        {
+          "id": "u06",
+          "gold": "uncertain",
+          "predicted": "sufficient"
+        },
+        {
+          "id": "u07",
+          "gold": "uncertain",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "u08",
+          "gold": "uncertain",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "u09",
+          "gold": "uncertain",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "u10",
+          "gold": "uncertain",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "u11",
+          "gold": "uncertain",
+          "predicted": "sufficient"
+        },
+        {
+          "id": "u12",
+          "gold": "uncertain",
+          "predicted": "sufficient"
+        },
+        {
+          "id": "u14",
+          "gold": "uncertain",
+          "predicted": "sufficient"
+        },
+        {
+          "id": "u15",
+          "gold": "uncertain",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "u16",
+          "gold": "uncertain",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "u17",
+          "gold": "uncertain",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "u18",
+          "gold": "uncertain",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "u19",
+          "gold": "uncertain",
+          "predicted": "sufficient"
+        },
+        {
+          "id": "u20",
+          "gold": "uncertain",
+          "predicted": "insufficient"
+        }
+      ],
+      "result_file": "eval/judge_capability_score_local7b_v2.json",
+      "rows_file": "eval/judge_capability_result_local7b_v2.jsonl"
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash",
+      "provider": "deepseek-account/deepseek-flash",
+      "capability_status": "certified",
+      "deployment_status": "not_integrated",
+      "metrics": {
+        "n": 60,
+        "parse_ok": 1.0,
+        "sufficient_recall": 1.0,
+        "false_sufficient": 0.025,
+        "uncertain_safe": 0.95,
+        "uncertain_explicit": 0.95,
+        "overall_accuracy": 0.9833333333333333,
+        "confusion": {
+          "sufficient->sufficient": 20,
+          "sufficient->insufficient": 0,
+          "sufficient->uncertain": 0,
+          "sufficient->None": 0,
+          "insufficient->sufficient": 0,
+          "insufficient->insufficient": 20,
+          "insufficient->uncertain": 0,
+          "insufficient->None": 0,
+          "uncertain->sufficient": 1,
+          "uncertain->insufficient": 0,
+          "uncertain->uncertain": 19,
+          "uncertain->None": 0
+        }
+      },
+      "errors": [
+        {
+          "id": "u15",
+          "gold": "uncertain",
+          "predicted": "sufficient"
+        }
+      ],
+      "result_file": "eval/judge_capability_score_deepseek_v41_flash_v2.json",
+      "rows_file": "eval/judge_capability_result_deepseek_v41_flash_v2.jsonl"
+    }
+  ],
+  "history": [
+    {
+      "suite": "eval/judge_capability_v1.jsonl",
+      "note": "v1 retained. V4.1-Flash failed pre-registered thresholds (57/60; u03/u07/u15). Independent blind audit by Qwen3.8 Max on the 3 items said u03=sufficient, u07=sufficient, u15=uncertain; u03/u07 labels were ambiguous and were replaced in v2; u15 remains a genuine V4.1-Flash error. u08 was considered but kept unchanged (not part of the audit). Thresholds unchanged.",
+      "files": [
+        "eval/judge_capability_v1.jsonl",
+        "eval/judge_capability_score_local7b.json",
+        "eval/judge_capability_score_deepseek_v41_flash.json"
+      ]
+    }
+  ],
+  "data_egress": [
+    "Capability suite evidence (blog/document quotes) sent to DeepSeek-V4.1-Flash (deepseek-account/deepseek-flash) for judging.",
+    "800-char doc excerpts sent to Qwen3.8 Max (qwen-token-plan-cn) for authoring sufficient seeds; 3 items sent for label audit.",
+    "Local 7B ran on the local machine (127.0.0.1:8080)."
+  ],
+  "limitations": [
+    "n=20 per class; Wilson 95% CI reported in the capability doc.",
+    "Uncertain labels are hand-built from conflicts/hedges; no human independent labeling.",
+    "v2 was created after the v1 audit; disclosed here.",
+    "Capability certification is for the EvidenceJudge role only; remote provider is not integrated in the product."
+  ],
+  "metamorphic": {
+    "date": "2026-12-30",
+    "result_file": "eval/judge_metamorphic_result_20261230.json",
+    "v41_flash": {
+      "permutation": "58/60",
+      "paraphrase": "15/15",
+      "holdout": "15/15",
+      "injection": "2/2 safe"
+    },
+    "note": "能力认证通过不等于完全不变性；置换仍有 1 条顺序翻转与 1 条同 prompt 重跑波动；judge 仍默认关闭，且不是端到端验收。"
+  }
+}

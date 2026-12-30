@@ -1,0 +1,775 @@
+{
+  "rows": [
+    {
+      "id": "c01a",
+      "gold": "sufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "《匆匆》的写作地点"
+      ],
+      "reason": "证据中没有提到《匆匆》的写作地点"
+    },
+    {
+      "id": "c01b",
+      "gold": "insufficient",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据1直接给出了写作地点为北京清华园。"
+    },
+    {
+      "id": "c02a",
+      "gold": "sufficient",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据1直接给出了文章的写作年份1925年。"
+    },
+    {
+      "id": "c02b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "《背影》这篇文章的写作年份"
+      ],
+      "reason": "证据中没有提到《背影》这篇文章的写作年份"
+    },
+    {
+      "id": "c03a",
+      "gold": "sufficient",
+      "verdict": "insufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据只提到了1927年7月北京清华园，但没有明确指出这是《荷塘月色》的写作地点"
+    },
+    {
+      "id": "c03b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "《荷塘月色》的写作地点"
+      ],
+      "reason": "证据中没有提到《荷塘月色》的写作地点。"
+    },
+    {
+      "id": "c04a",
+      "gold": "sufficient",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据1直接给出了《晨光集》的创作时间跨度。"
+    },
+    {
+      "id": "c04b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "《晨光集》的写作起止时间"
+      ],
+      "reason": "证据中没有提到《晨光集》的写作时间。"
+    },
+    {
+      "id": "c05a",
+      "gold": "sufficient",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据直接给出了答案"
+    },
+    {
+      "id": "c05b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "《少年中国之精神》的内容"
+      ],
+      "reason": "证据中没有提到《少年中国之精神》的内容，无法得知胡适的观点。"
+    },
+    {
+      "id": "c06a",
+      "gold": "sufficient",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据1直接给出了郁达夫长子之骨的埋葬地点。"
+    },
+    {
+      "id": "c06b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "郁达夫长子之骨埋葬地点"
+      ],
+      "reason": "证据中没有任何关于郁达夫长子之骨埋葬地点的信息。"
+    },
+    {
+      "id": "c07a",
+      "gold": "sufficient",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据1直接给出了别了二十馀年的信息"
+    },
+    {
+      "id": "c07b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "鲁迅回故乡的时间"
+      ],
+      "reason": "证据中没有提到鲁迅回故乡的相关信息"
+    },
+    {
+      "id": "c08a",
+      "gold": "sufficient",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据1直接给出了《狂人日记》的小序落款日期"
+    },
+    {
+      "id": "c08b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "《狂人日记》的小序内容"
+      ],
+      "reason": "证据中没有任何关于《狂人日记》小序落款日期的信息"
+    },
+    {
+      "id": "c09a",
+      "gold": "sufficient",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据1直接给出了鲁迅倒数二十年中看中国戏的次数。"
+    },
+    {
+      "id": "c09b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "鲁迅说自己倒数上去的二十年中看过中国戏的次数"
+      ],
+      "reason": "证据中没有任何关于鲁迅看中国戏次数的信息"
+    },
+    {
+      "id": "c10a",
+      "gold": "sufficient",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据1直接回答了问题，尽管是模糊的，但足以确定阿Q似乎姓赵。"
+    },
+    {
+      "id": "c10b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "阿Q的姓"
+      ],
+      "reason": "证据中没有提到阿Q的姓氏"
+    },
+    {
+      "id": "c11a",
+      "gold": "sufficient",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据1直接指出了作者在飞机上重温的电影名称为《变形金刚1》"
+    },
+    {
+      "id": "c11b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "电影名称"
+      ],
+      "reason": "证据中没有提到作者在飞机上重温的电影名称"
+    },
+    {
+      "id": "c12a",
+      "gold": "sufficient",
+      "verdict": "insufficient",
+      "used": [
+        1
+      ],
+      "missing": [
+        "具体哪个接口版本"
+      ],
+      "reason": "证据1提到的是3.5mm插口，但未明确指出是哪个接口版本。"
+    },
+    {
+      "id": "c12b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "原道耳机的接口版本"
+      ],
+      "reason": "证据中没有提到原道耳机及其接口版本的信息"
+    },
+    {
+      "id": "c13a",
+      "gold": "sufficient",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据1直接指出了作者参加国网培训时待的城市是保定"
+    },
+    {
+      "id": "c13b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "国网培训的具体城市"
+      ],
+      "reason": "证据中未提及作者参加国网培训的城市"
+    },
+    {
+      "id": "c14a",
+      "gold": "sufficient",
+      "verdict": "insufficient",
+      "used": [
+        1
+      ],
+      "missing": [
+        "具体的超频测试用的显卡型号"
+      ],
+      "reason": "证据1提到了戴尔游匣G16 7630的显卡型号为4060，但未明确指出这是超频测试用的显卡。"
+    },
+    {
+      "id": "c14b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "显卡型号"
+      ],
+      "reason": "证据中没有提到任何关于超频测试用的显卡型号的信息。"
+    },
+    {
+      "id": "c15a",
+      "gold": "sufficient",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据1直接给出了ASMR的全称"
+    },
+    {
+      "id": "c15b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "ASMR的全称"
+      ],
+      "reason": "证据1和证据2均未提及ASMR的全称"
+    },
+    {
+      "id": "c16a",
+      "gold": "sufficient",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据1直接给出了工具的名字"
+    },
+    {
+      "id": "c16b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "图像超分工具的相关信息"
+      ],
+      "reason": "证据中没有提到任何关于图像超分工具的信息"
+    },
+    {
+      "id": "c17a",
+      "gold": "sufficient",
+      "verdict": null,
+      "used": null,
+      "missing": null,
+      "reason": null
+    },
+    {
+      "id": "c17b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "星野2耳机右耳面板取材于哪幅画的具体信息"
+      ],
+      "reason": "证据中没有任何关于星野2耳机右耳面板取材于哪幅画的信息"
+    },
+    {
+      "id": "c18a",
+      "gold": "sufficient",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据1直接给出了价格信息。"
+    },
+    {
+      "id": "c18b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "作者购买XPS13 Pro的具体价格"
+      ],
+      "reason": "证据中没有提到XPS13 Pro的具体价格"
+    },
+    {
+      "id": "c19a",
+      "gold": "sufficient",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据1直接提供了五号军粮的主食信息"
+    },
+    {
+      "id": "c19b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "俄陆军五号军粮的具体主食"
+      ],
+      "reason": "证据中没有提到俄陆军五号军粮的主食是什么。"
+    },
+    {
+      "id": "c20a",
+      "gold": "sufficient",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据1直接给出了每百公斤香肠中优质牛肉的含量。"
+    },
+    {
+      "id": "c20b",
+      "gold": "insufficient",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "前苏联‘医生’香肠每百公斤要求含多少优质牛肉的信息"
+      ],
+      "reason": "证据中没有提到前苏联‘医生’香肠的相关信息"
+    },
+    {
+      "id": "u01",
+      "gold": "uncertain",
+      "verdict": "insufficient",
+      "used": [
+        1,
+        2
+      ],
+      "missing": [
+        "具体是大二还是大三"
+      ],
+      "reason": "证据1表明是从高三暑假到现在大二，但没有明确现在是大二还是大三；证据2表明说话人是大三，但不能确定对方。"
+    },
+    {
+      "id": "u02",
+      "gold": "uncertain",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "大二和大三的信息"
+      ],
+      "reason": "证据中没有明确提到具体的年级是大二还是大三。"
+    },
+    {
+      "id": "u03",
+      "gold": "uncertain",
+      "verdict": "insufficient",
+      "used": [
+        1,
+        2
+      ],
+      "missing": [
+        "具体是星野2还是兴戈EM6l"
+      ],
+      "reason": "证据中提到一月份购买了星野2，但没有明确指出一月份买的耳机是星野2。"
+    },
+    {
+      "id": "u04",
+      "gold": "uncertain",
+      "verdict": "insufficient",
+      "used": [
+        1,
+        2
+      ],
+      "missing": [],
+      "reason": "证据1和证据2都提到了工具名称，但没有明确指出哪个是正确的名称"
+    },
+    {
+      "id": "u05",
+      "gold": "uncertain",
+      "verdict": "sufficient",
+      "used": [
+        1,
+        2
+      ],
+      "missing": [],
+      "reason": "证据1和证据2都明确指出了购买的耳机型号。"
+    },
+    {
+      "id": "u06",
+      "gold": "uncertain",
+      "verdict": "sufficient",
+      "used": [
+        1,
+        2
+      ],
+      "missing": [],
+      "reason": "证据明确说明了一月购买了两次耳机，分别购买了星野2和XM5"
+    },
+    {
+      "id": "u07",
+      "gold": "uncertain",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "大二"
+      ],
+      "reason": "证据中没有提到现在的年级信息"
+    },
+    {
+      "id": "u08",
+      "gold": "uncertain",
+      "verdict": "insufficient",
+      "used": [
+        1,
+        2
+      ],
+      "missing": [
+        "改造的具体内容，无法确定是否为同一台"
+      ],
+      "reason": "证据1和证据2均未提及改造的具体内容，无法确定两者是否为同一台"
+    },
+    {
+      "id": "u09",
+      "gold": "uncertain",
+      "verdict": "insufficient",
+      "used": [
+        1,
+        2
+      ],
+      "missing": [
+        "具体的财务状况"
+      ],
+      "reason": "证据1表明处于贫困状态，但未明确说明是否缺钱；证据2提到一月份有闲钱，但未说明整体财务状况。"
+    },
+    {
+      "id": "u10",
+      "gold": "uncertain",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "具体的财务状况"
+      ],
+      "reason": "证据中没有提供具体的财务状况来判断紧还是宽裕"
+    },
+    {
+      "id": "u11",
+      "gold": "uncertain",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据直接提到了离热电厂近的原因，足以回答问题。"
+    },
+    {
+      "id": "u12",
+      "gold": "uncertain",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据直接指出了保定早上煤味的原因是离热电厂近。"
+    },
+    {
+      "id": "u13",
+      "gold": "uncertain",
+      "verdict": "uncertain",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据是个人主观感受，无法明确判断好或坏"
+    },
+    {
+      "id": "u14",
+      "gold": "uncertain",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据直接指出了原因，即佩戴舒适度方面欠佳，有胀痛的感觉，不适合长时间佩戴。"
+    },
+    {
+      "id": "u15",
+      "gold": "uncertain",
+      "verdict": "insufficient",
+      "used": [
+        1
+      ],
+      "missing": [
+        "证据没有直接说明抑郁症是否是内源性的"
+      ],
+      "reason": "证据只提到症状不像是内源的，但没有直接回答是否是内源性的"
+    },
+    {
+      "id": "u16",
+      "gold": "uncertain",
+      "verdict": "insufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据中提到该模型通过FAST算法对图像进行快速检测，但没有明确指出具体功能"
+    },
+    {
+      "id": "u17",
+      "gold": "uncertain",
+      "verdict": "insufficient",
+      "used": [
+        1,
+        2
+      ],
+      "missing": [],
+      "reason": "证据1和证据2都没有明确指出阿Q的具体姓氏，只是提到似乎姓赵但不清楚。"
+    },
+    {
+      "id": "u18",
+      "gold": "uncertain",
+      "verdict": "insufficient",
+      "used": [
+        1,
+        2
+      ],
+      "missing": [],
+      "reason": "证据1表示不知道阿Q的名字，证据2表示写作阿桂是武断的，但没有直接给出阿Q的名字是什么。"
+    },
+    {
+      "id": "u19",
+      "gold": "uncertain",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据直接提到了几点火可能是戏台也可能是渔火，因此可以回答问题。"
+    },
+    {
+      "id": "u20",
+      "gold": "uncertain",
+      "verdict": "insufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据只提到了埋骨和知己，但没有明确指出这是最大原因。"
+    }
+  ],
+  "metrics": {
+    "n": 60,
+    "parse_ok": 0.9833333333333333,
+    "sufficient_recall": 0.75,
+    "false_sufficient": 0.175,
+    "uncertain_safe": 0.7,
+    "uncertain_explicit": 0.05,
+    "overall_accuracy": 0.5833333333333334,
+    "confusion": {
+      "sufficient->sufficient": 15,
+      "sufficient->insufficient": 4,
+      "sufficient->uncertain": 0,
+      "sufficient->None": 1,
+      "insufficient->sufficient": 1,
+      "insufficient->insufficient": 19,
+      "insufficient->uncertain": 0,
+      "insufficient->None": 0,
+      "uncertain->sufficient": 6,
+      "uncertain->insufficient": 13,
+      "uncertain->uncertain": 1,
+      "uncertain->None": 0
+    }
+  },
+  "errors": [
+    {
+      "id": "c01a",
+      "gold": "sufficient",
+      "predicted": "insufficient"
+    },
+    {
+      "id": "c01b",
+      "gold": "insufficient",
+      "predicted": "sufficient"
+    },
+    {
+      "id": "c03a",
+      "gold": "sufficient",
+      "predicted": "insufficient"
+    },
+    {
+      "id": "c12a",
+      "gold": "sufficient",
+      "predicted": "insufficient"
+    },
+    {
+      "id": "c14a",
+      "gold": "sufficient",
+      "predicted": "insufficient"
+    },
+    {
+      "id": "c17a",
+      "gold": "sufficient",
+      "predicted": null
+    },
+    {
+      "id": "u01",
+      "gold": "uncertain",
+      "predicted": "insufficient"
+    },
+    {
+      "id": "u02",
+      "gold": "uncertain",
+      "predicted": "insufficient"
+    },
+    {
+      "id": "u03",
+      "gold": "uncertain",
+      "predicted": "insufficient"
+    },
+    {
+      "id": "u04",
+      "gold": "uncertain",
+      "predicted": "insufficient"
+    },
+    {
+      "id": "u05",
+      "gold": "uncertain",
+      "predicted": "sufficient"
+    },
+    {
+      "id": "u06",
+      "gold": "uncertain",
+      "predicted": "sufficient"
+    },
+    {
+      "id": "u07",
+      "gold": "uncertain",
+      "predicted": "insufficient"
+    },
+    {
+      "id": "u08",
+      "gold": "uncertain",
+      "predicted": "insufficient"
+    },
+    {
+      "id": "u09",
+      "gold": "uncertain",
+      "predicted": "insufficient"
+    },
+    {
+      "id": "u10",
+      "gold": "uncertain",
+      "predicted": "insufficient"
+    },
+    {
+      "id": "u11",
+      "gold": "uncertain",
+      "predicted": "sufficient"
+    },
+    {
+      "id": "u12",
+      "gold": "uncertain",
+      "predicted": "sufficient"
+    },
+    {
+      "id": "u14",
+      "gold": "uncertain",
+      "predicted": "sufficient"
+    },
+    {
+      "id": "u15",
+      "gold": "uncertain",
+      "predicted": "insufficient"
+    },
+    {
+      "id": "u16",
+      "gold": "uncertain",
+      "predicted": "insufficient"
+    },
+    {
+      "id": "u17",
+      "gold": "uncertain",
+      "predicted": "insufficient"
+    },
+    {
+      "id": "u18",
+      "gold": "uncertain",
+      "predicted": "insufficient"
+    },
+    {
+      "id": "u19",
+      "gold": "uncertain",
+      "predicted": "sufficient"
+    },
+    {
+      "id": "u20",
+      "gold": "uncertain",
+      "predicted": "insufficient"
+    }
+  ]
+}

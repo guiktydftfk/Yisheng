@@ -244,6 +244,15 @@ LLM_JUDGE_ENABLED: bool = os.environ.get("YISHENG_LLM_JUDGE", "0") == "1"
 LLM_JUDGE_MAX_EVIDENCE: int = int(os.environ.get("YISHENG_LLM_JUDGE_EVIDENCE", "16"))
 LLM_JUDGE_PROMPT_VERSION = "judge-1/v2"
 
+# 能力认证（2026-12-30）：只有通过 judge 能力集的模型才允许启用 judge。
+# 逗号分隔的模型名（与 provider 返回的 model 字段一致）；空 = 全部拒绝；
+# "*" = 开发时绕过认证（不推荐）。当前认证结果为 DeepSeek-V4.1-Flash（见 eval/judge_model_certification_v1.json）。
+LLM_JUDGE_CERTIFIED: tuple[str, ...] = tuple(
+    item.strip()
+    for item in os.environ.get("YISHENG_LLM_JUDGE_CERTIFIED", "DeepSeek-V4.1-Flash").split(",")
+    if item.strip()
+)
+
 # 列表返回轻量字段（不返回 content 全文）：
 # 完整 content 只能通过 GET /experiences/{id} 获取。
 # 为什么：最坏情况下单页 limit=100 × 100,000 字符 = 1,000 万字符（UTF-8 可达 ~40MB）。

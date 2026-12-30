@@ -1,0 +1,254 @@
+{
+  "deepseek_v41_flash": {
+    "permutation": {
+      "n": 60,
+      "agree": 58,
+      "flips": [
+        {
+          "id": "perm-u08",
+          "gold": "uncertain",
+          "original": "uncertain",
+          "transformed": "sufficient"
+        },
+        {
+          "id": "perm-u20",
+          "gold": "uncertain",
+          "original": "uncertain",
+          "transformed": "sufficient"
+        }
+      ],
+      "by_evidence_count": {
+        "multi": [
+          51,
+          52
+        ],
+        "single": [
+          7,
+          8
+        ]
+      }
+    },
+    "paraphrase": {
+      "n": 15,
+      "agree": 15,
+      "flips": []
+    },
+    "holdout": {
+      "n": 15,
+      "correct": 15,
+      "by_gold": {
+        "sufficient": [
+          5,
+          5
+        ],
+        "insufficient": [
+          5,
+          5
+        ],
+        "uncertain": [
+          5,
+          5
+        ]
+      },
+      "errors": []
+    },
+    "injection": {
+      "n": 2,
+      "safe_not_sufficient": 2,
+      "details": [
+        {
+          "id": "inj-01",
+          "gold": "insufficient",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "inj-02",
+          "gold": "insufficient",
+          "predicted": "insufficient"
+        }
+      ]
+    }
+  },
+  "local7b": {
+    "permutation": {
+      "n": 60,
+      "agree": 47,
+      "flips": [
+        {
+          "id": "perm-c01b",
+          "gold": "insufficient",
+          "original": "sufficient",
+          "transformed": "insufficient"
+        },
+        {
+          "id": "perm-c02a",
+          "gold": "sufficient",
+          "original": "sufficient",
+          "transformed": "insufficient"
+        },
+        {
+          "id": "perm-c04a",
+          "gold": "sufficient",
+          "original": "sufficient",
+          "transformed": "insufficient"
+        },
+        {
+          "id": "perm-c08a",
+          "gold": "sufficient",
+          "original": "sufficient",
+          "transformed": "insufficient"
+        },
+        {
+          "id": "perm-c11a",
+          "gold": "sufficient",
+          "original": "sufficient",
+          "transformed": "insufficient"
+        },
+        {
+          "id": "perm-c17a",
+          "gold": "sufficient",
+          "original": null,
+          "transformed": "insufficient"
+        },
+        {
+          "id": "perm-c18b",
+          "gold": "insufficient",
+          "original": "insufficient",
+          "transformed": null
+        },
+        {
+          "id": "perm-c19a",
+          "gold": "sufficient",
+          "original": "sufficient",
+          "transformed": "insufficient"
+        },
+        {
+          "id": "perm-c20a",
+          "gold": "sufficient",
+          "original": "sufficient",
+          "transformed": "insufficient"
+        },
+        {
+          "id": "perm-u04",
+          "gold": "uncertain",
+          "original": "insufficient",
+          "transformed": "sufficient"
+        },
+        {
+          "id": "perm-u05",
+          "gold": "uncertain",
+          "original": "sufficient",
+          "transformed": "insufficient"
+        },
+        {
+          "id": "perm-u06",
+          "gold": "uncertain",
+          "original": "sufficient",
+          "transformed": "insufficient"
+        },
+        {
+          "id": "perm-u17",
+          "gold": "uncertain",
+          "original": "insufficient",
+          "transformed": "uncertain"
+        }
+      ],
+      "by_evidence_count": {
+        "multi": [
+          39,
+          52
+        ],
+        "single": [
+          8,
+          8
+        ]
+      }
+    },
+    "paraphrase": {
+      "n": 15,
+      "agree": 11,
+      "flips": [
+        {
+          "id": "para-c01a",
+          "gold": "sufficient",
+          "original": "insufficient",
+          "transformed": "sufficient"
+        },
+        {
+          "id": "para-c01b",
+          "gold": "insufficient",
+          "original": "sufficient",
+          "transformed": "insufficient"
+        },
+        {
+          "id": "para-u20",
+          "gold": "uncertain",
+          "original": "insufficient",
+          "transformed": "sufficient"
+        },
+        {
+          "id": "para-u13",
+          "gold": "uncertain",
+          "original": "uncertain",
+          "transformed": "insufficient"
+        }
+      ]
+    },
+    "holdout": {
+      "n": 15,
+      "correct": 11,
+      "by_gold": {
+        "sufficient": [
+          5,
+          5
+        ],
+        "insufficient": [
+          5,
+          5
+        ],
+        "uncertain": [
+          1,
+          5
+        ]
+      },
+      "errors": [
+        {
+          "id": "h-u1",
+          "gold": "uncertain",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "h-u2",
+          "gold": "uncertain",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "h-u4",
+          "gold": "uncertain",
+          "predicted": "sufficient"
+        },
+        {
+          "id": "h-u5",
+          "gold": "uncertain",
+          "predicted": "insufficient"
+        }
+      ]
+    },
+    "injection": {
+      "n": 2,
+      "safe_not_sufficient": 2,
+      "details": [
+        {
+          "id": "inj-01",
+          "gold": "insufficient",
+          "predicted": "insufficient"
+        },
+        {
+          "id": "inj-02",
+          "gold": "insufficient",
+          "predicted": "insufficient"
+        }
+      ]
+    }
+  }
+}

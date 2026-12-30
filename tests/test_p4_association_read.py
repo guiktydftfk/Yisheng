@@ -255,15 +255,25 @@ def test_conflicting_question_says_contradiction(db_path):
 
 
 class _FakeJudge:
-    """假 provider：只返回固定 JSON，不依赖真实模型。"""
+    """假 provider：只返回固定 JSON，不依赖真实模型。默认模拟已认证模型。"""
 
-    def __init__(self, text: str):
+    def __init__(self, text: str, model: str = "DeepSeek-V4.1-Flash"):
         self.text = text
+        self.model = model
 
     def generate(self, request):
         from types import SimpleNamespace
 
-        return SimpleNamespace(text=self.text, model="fake", provider="fake", latency_ms=0)
+        return SimpleNamespace(text=self.text, model=self.model, provider="fake", latency_ms=0)
+
+
+class _FailingJudge:
+    """模拟超时/网络失败。"""
+
+    model = "DeepSeek-V4.1-Flash"
+
+    def generate(self, request):
+        raise RuntimeError("timeout")
 
 
 def test_evidence_judge_disabled_or_missing(db_path):
@@ -387,6 +397,60 @@ def test_judge_insufficient_ignored_for_order_question(db_path, monkeypatch):
         )
         result = association_read.ask(conn, sysconn, "买耳机和换笔记本哪个先", provider=provider)
         assert "记忆中没有记录到所问的" not in result["answer"]
+    finally:
+        sysconn.close()
+        conn.close()
+
+
+def test_judge_skips_uncertified_model(db_path, monkeypatch):
+    """未通过能力认证的模型不得作为 judge（2026-12-30 契约）。"""
+    from yisheng import config
+
+    monkeypatch.setattr(config, "LLM_JUDGE_ENABLED", True)
+    conn, _ = _seed(db_path)
+    sysconn = _sys(db_path)
+    try:
+        provider = _FakeJudge(
+            '{"slots":[{"kind":"identity","target":"耳机"}],"verdict":"uncertain",'
+            '"used":[1],"missing":[],"reason":"两条记录指代不同"}',
+            model="qwen2.5-7b-instruct-q4_k_m",
+        )
+        result = association_read.ask(conn, sysconn, "一月买耳机花了不少钱", provider=provider)
+        assert "evidence_judge" not in result["sufficiency"]
+        assert result["uncertain"] is False
+        assert result["memory_coverage"] == "full"
+    finally:
+        sysconn.close()
+        conn.close()
+
+
+def test_judge_provider_failure_falls_back(db_path, monkeypatch):
+    """超时/异常不得拖垮读路径。"""
+    from yisheng import config
+
+    monkeypatch.setattr(config, "LLM_JUDGE_ENABLED", True)
+    conn, _ = _seed(db_path)
+    sysconn = _sys(db_path)
+    try:
+        result = association_read.ask(
+            conn, sysconn, "一月买耳机花了不少钱", provider=_FailingJudge()
+        )
+        assert "evidence_judge" not in result["sufficiency"]
+        assert result["memory_coverage"] == "full"
+        assert result["citations"]
+    finally:
+        sysconn.close()
+        conn.close()
+
+
+def test_judge_disabled_never_records_sufficiency(db_path):
+    conn, _ = _seed(db_path)
+    sysconn = _sys(db_path)
+    try:
+        result = association_read.ask(
+            conn, sysconn, "一月买耳机花了不少钱", provider=_FakeJudge("{}")
+        )
+        assert "evidence_judge" not in result["sufficiency"]
     finally:
         sysconn.close()
         conn.close()

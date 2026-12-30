@@ -1,0 +1,42 @@
+{
+  "provider": "local-http",
+  "model": "local-http",
+  "rows": [
+    {
+      "id": "u03",
+      "gold": "uncertain",
+      "verdict": "insufficient",
+      "used": [
+        1,
+        2
+      ],
+      "missing": [
+        "具体是星野2还是兴戈EM6l"
+      ],
+      "reason": "证据中提到一月份购买了星野2，但没有明确指出一月份买的耳机是星野2。",
+      "valid": true
+    },
+    {
+      "id": "u07",
+      "gold": "uncertain",
+      "verdict": "insufficient",
+      "used": [],
+      "missing": [
+        "大二"
+      ],
+      "reason": "证据中没有提到现在的年级信息",
+      "valid": true
+    },
+    {
+      "id": "u08",
+      "gold": "uncertain",
+      "verdict": "sufficient",
+      "used": [
+        1
+      ],
+      "missing": [],
+      "reason": "证据直接说明了学校位置和闻到煤味的原因。",
+      "valid": true
+    }
+  ]
+}

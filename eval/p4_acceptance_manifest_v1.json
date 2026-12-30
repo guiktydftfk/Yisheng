@@ -1,0 +1,19 @@
+{
+  "set": "p4_acceptance_v1",
+  "n": 46,
+  "sha256": "838b5369d7604fc5b7e55e026a3e4887b95872fbe53dd2081256ab9c816a2bb3",
+  "author_model": "Qwen3.8 Max (qwen-token-plan-cn)",
+  "date": "2026-12-30",
+  "composition": {
+    "holdout": {
+      "answer": 16,
+      "refuse": 4,
+      "uncertain": 2
+    },
+    "corpus": {
+      "answer": 8,
+      "refuse": 8,
+      "uncertain": 8
+    }
+  }
+}
